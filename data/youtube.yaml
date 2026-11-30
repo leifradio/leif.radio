@@ -6,6 +6,12 @@
 #   python3 scripts/add-youtube.py --id ID --date YYYY-MM-DD --title "..." --category morsenovell [--wpm 25 --length 4:51]
 
 videos:
+  - id: kZtHfvaAprs
+    date: 2026-11-30
+    title: "The Candlemaker and the Blackout"
+    category: morsenovell
+    wpm: 25
+    length: 4:48
   - id: TKIUxUmmapE
     date: 2026-11-29
     title: "The Bridge at Millers Crossing"
