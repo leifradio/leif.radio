@@ -6,6 +6,12 @@
 #   python3 scripts/add-youtube.py --id ID --date YYYY-MM-DD --title "..." --category morsenovell [--wpm 25 --length 4:51]
 
 videos:
+  - id: 6VsFVCUtvGQ
+    date: 2026-12-01
+    title: "The Girl Who Counted Stars"
+    category: morsenovell
+    wpm: 25
+    length: 5:15
   - id: kZtHfvaAprs
     date: 2026-11-30
     title: "The Candlemaker and the Blackout"
