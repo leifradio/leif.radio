@@ -6,6 +6,12 @@
 #   python3 scripts/add-youtube.py --id ID --date YYYY-MM-DD --title "..." --category morsenovell [--wpm 25 --length 4:51]
 
 videos:
+  - id: GJ8L36r3vC4
+    date: 2026-12-02
+    title: "The Taxi Driver and the Snowstorm"
+    category: morsenovell
+    wpm: 25
+    length: 5:10
   - id: 6VsFVCUtvGQ
     date: 2026-12-01
     title: "The Girl Who Counted Stars"
