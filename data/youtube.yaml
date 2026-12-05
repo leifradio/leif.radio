@@ -6,6 +6,12 @@
 #   python3 scripts/add-youtube.py --id ID --date YYYY-MM-DD --title "..." --category morsenovell [--wpm 25 --length 4:51]
 
 videos:
+  - id: ZEtz6TsfO-8
+    date: 2026-12-05
+    title: "The Orchard in December"
+    category: morsenovell
+    wpm: 25
+    length: 5:13
   - id: 1fgfEIHfdhk
     date: 2026-12-04
     title: "The Bus Driver Who Sang"
