@@ -8,13 +8,13 @@
 {{- $months := cond $sv (slice "januari" "februari" "mars" "april" "maj" "juni" "juli" "augusti" "september" "oktober" "november" "december") (slice "January" "February" "March" "April" "May" "June" "July" "August" "September" "October" "November" "December") -}}
 <style>
 .cal-list{list-style:none;padding:0;margin:0 0 2rem}
-.cal-item{display:flex;gap:1rem;padding:.75rem 0;border-bottom:1px solid rgba(148,163,184,.3)}
-.cal-date{min-width:4.5rem;text-align:center;border-radius:.5rem;padding:.35rem;background:rgba(37,99,235,.1);line-height:1.2}
+.cal-item{display:flex;gap:1rem;padding:.75rem 0;border-bottom:1px solid #CFC6AC}
+.cal-date{min-width:4.5rem;text-align:center;border-radius:.5rem;padding:.35rem;background:rgba(79,91,58,.12);line-height:1.2}
 .cal-date .d{font-size:1.5rem;font-weight:700}
 .cal-date .m{font-size:.8rem;text-transform:uppercase}
 .cal-body .t{font-weight:600}
-.cal-body .w{font-size:.9rem;color:#64748b}
-.dark .cal-body .w{color:#94a3b8}
+.cal-body .w{font-size:.9rem;color:#5E5B48}
+.dark .cal-body .w{color:#B3AB92}
 </style>
 {{- define "partials/cal-items" -}}
 <ul class="cal-list">

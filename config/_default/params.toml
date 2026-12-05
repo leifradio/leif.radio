@@ -1,6 +1,6 @@
 logo = "img/logo.svg"
 disableTextInHeader = true
-colorScheme = "ocean"
+colorScheme = "radiorum"
 defaultAppearance = "light"
 autoSwitchAppearance = true
 enableSearch = true
