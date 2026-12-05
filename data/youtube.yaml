@@ -18,12 +18,12 @@ videos:
     category: morsenovell
     wpm: 25
     length: 5:13
-  - id: iIdAlk6bUFU
+  - id: NB2zrGZgQK8
     date: 2026-12-05
-    title: "Lyktan vid vägen (25/20 WPM Farnsworth)"
+    title: "Lyktan vid vägen (20 WPM)"
     category: morsenovell
-    wpm: "25/20 Farnsworth"
-    length: 5:44
+    wpm: 20
+    length: 6:38
   - id: 1fgfEIHfdhk
     date: 2026-12-04
     title: "The Bus Driver Who Sang"
