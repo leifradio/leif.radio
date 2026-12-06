@@ -627,7 +627,12 @@
   --rust: #A8321E;
   --surface-dark: #2B2A22;
 }
-.dark { --surface-dark: #22211B; }
+.dark {
+  --surface-dark: #22211B;
+  /* Lifted bakelit mat: readable on both the page (#2B2A22) and dark cards (#22211B). */
+  --photo-frame-bg: #3D3C32;
+  --photo-frame-border: rgba(237, 230, 211, 0.22);
+}
 
 /* ---- Base typography ---- */
 html body {
@@ -930,8 +935,8 @@ body > header .nested-menu > div, body > header [class*="bg-neutral/95"] { backg
 .dark .article-link--simple .thumbnail,
 .dark .thumbnail_card,
 .dark .thumbnail_card_related {
-  background: var(--bakelit-deep);
-  border-color: rgba(237, 230, 211, 0.15);
+  background: var(--photo-frame-bg);
+  border-color: var(--photo-frame-border);
 }
 
 .photo-frame img,
