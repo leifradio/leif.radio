@@ -864,6 +864,12 @@ body > header a, body > header button { color: #EDE6D3; }
 body > header a:hover, body > header button:hover, #site-footer a:hover { color: #E0A030; }
 .logo, .dark .logo { color: #EDE6D3; }
 a:hover .logo { color: #E0A030; }
+/* Wifi glyph: amber on bakelit header/footer, bakelit if the mark sits on paper. */
+.logo .logo-symbol { fill: var(--bakelit); }
+body > header .logo .logo-symbol,
+#site-footer .logo .logo-symbol { fill: var(--amber); }
+body > header a:hover .logo .logo-symbol,
+#site-footer a:hover .logo .logo-symbol { fill: var(--amber); }
 body > header .main-menu a, body > header .main-menu button { font-family: var(--font-sans); font-weight: 500; }
 #site-footer a { color: #EDE6D3; text-decoration: underline; text-underline-offset: 3px; }
 #site-footer p { color: #BDB394; }
