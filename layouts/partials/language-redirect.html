@@ -1,0 +1,49 @@
+{{- /*
+  Language preference for leif.radio.
+  - Click handler on every page: remember sv/en when the visitor uses the
+    language switcher (or other sv/en links) in the header or footer.
+  - Redirect runs only on the Swedish home page (/ or /index.html). Deep
+    links are never redirected. Scandinavian browsers stay; others go to /en/.
+  This site override replaces Blowfish's optional language-redirect partial
+  (which is disabled unless params.languageRedirect.enabled is set).
+*/ -}}
+<script>
+(function () {
+  try {
+    var KEY = 'leifradio-lang';
+
+    document.addEventListener('click', function (e) {
+      var el = e.target;
+      var a = el && el.closest ? el.closest('a') : null;
+      if (!a) return;
+      if (!a.closest('header, footer, #site-footer')) return;
+      var lang = (a.getAttribute('hreflang') || a.getAttribute('lang') || '')
+        .toLowerCase()
+        .split(/[-_]/)[0];
+      if (lang === 'sv' || lang === 'en') {
+        localStorage.setItem(KEY, lang);
+      }
+    });
+
+    {{- if and .IsHome (eq .Language.Lang "sv") }}
+    var path = location.pathname;
+    if (path !== '/' && path !== '/index.html') return;
+    if (/bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent || '')) return;
+
+    var stored = localStorage.getItem(KEY);
+    if (stored === 'sv') return;
+    if (stored === 'en') {
+      location.replace('/en/' + location.search + location.hash);
+      return;
+    }
+
+    var langs = (navigator.languages && navigator.languages.length)
+      ? navigator.languages
+      : [navigator.language || ''];
+    var first = String(langs[0] || '').toLowerCase();
+    if (/^(sv|nb|nn|no|da)([-_]|$)/.test(first)) return;
+    location.replace('/en/' + location.search + location.hash);
+    {{- end }}
+  } catch (err) {}
+})();
+</script>

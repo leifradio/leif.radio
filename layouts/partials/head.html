@@ -44,13 +44,18 @@
     <meta name="robots" content="{{ . }}">
   {{ end }}
   <link rel="canonical" href="{{ .Permalink }}">
-  {{ if .IsTranslated }}
-    {{ range .AllTranslations }}
-      {{ $hreflang := .Language.Locale | default .Language.Lang }}
-      {{ if $hreflang }}
-        <link rel="alternate" hreflang="{{ $hreflang }}" href="{{ .Permalink }}">
-      {{ end }}
+  {{/* hreflang: sv/en for each existing translation; x-default prefers English. */}}
+  {{ $enPermalink := "" }}
+  {{ range .AllTranslations }}
+    {{ $code := .Language.Lang }}
+    {{ if $code }}
+      <link rel="alternate" hreflang="{{ $code }}" href="{{ .Permalink }}">
     {{ end }}
+    {{ if eq $code "en" }}{{ $enPermalink = .Permalink }}{{ end }}
+  {{ end }}
+  {{ if not $enPermalink }}{{ $enPermalink = .Permalink }}{{ end }}
+  {{ if $enPermalink }}
+    <link rel="alternate" hreflang="x-default" href="{{ $enPermalink }}">
   {{ end }}
   {{ range .AlternativeOutputFormats }}
     {{ printf `
