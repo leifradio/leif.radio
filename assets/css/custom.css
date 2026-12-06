@@ -796,6 +796,17 @@ time, .notis-meta, .live-status-meta, .live-status-last, .bands-now-sub, .bands-
 }
 .notiser-box, .notis-sidebar-box { background: var(--card); border: 1px solid var(--line); }
 .dark .notiser-box, .dark .notis-sidebar-box { background: var(--bakelit-deep); border-color: rgba(237, 230, 211, 0.15); }
+/* Blowfish cardView cards default to bg-white/85; use the same card surface as notiser */
+article.article-link--card,
+article.article-link--related {
+  background: var(--card);
+  border-color: var(--line);
+}
+.dark article.article-link--card,
+.dark article.article-link--related {
+  background: var(--bakelit-deep);
+  border-color: rgba(237, 230, 211, 0.15);
+}
 
 /* ---- Buttons: amber fill = primary, olive outline = secondary; text on amber is always bakelit ---- */
 button[class*="border-primary-500"] {
