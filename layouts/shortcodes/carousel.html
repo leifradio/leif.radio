@@ -69,7 +69,7 @@
 <div
   id="{{ $id }}"
   class="relative"
-  style="container-type: inline-size;"
+  style="container-type: inline-size; --carousel-aspect: calc({{ $aspecty }} / {{ $aspectx }});"
   data-twe-carousel-init
   data-twe-ride="carousel"
   data-twe-interval="{{ $interval }}">
@@ -142,6 +142,7 @@
           {{ $jpeg = $resource.Fill $spec }}
           {{ $webp = $resource.Fill (printf "%s webp" $spec) }}
         {{ end }}
+        <div class="photo-frame">
         <div class="single_hero_background relative overflow-hidden" style="aspect-ratio: {{ $aspectx }} / {{ $aspecty }};">
           <picture>
             {{ if $webp }}<source srcset="{{ $webp.RelPermalink }}" type="image/webp">{{ end }}
@@ -150,6 +151,7 @@
               class="block absolute top-0 object-cover w-full h-full not-prose nozoom"
               alt="{{ $alt }}">
           </picture>
+        </div>
         </div>
         {{ if or $caption $captionsParam }}
         <figcaption

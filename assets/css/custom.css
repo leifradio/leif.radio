@@ -885,8 +885,7 @@ body > header .nested-menu > div, body > header [class*="bg-neutral/95"] { backg
 #search-modal { background: var(--card); border-color: var(--line); }
 .dark #search-modal { background: var(--bakelit); border-color: #4A4837; }
 
-/* Thumbnails and article cards: flat, hairline borders */
-.article-link--simple .thumbnail, .thumbnail { border-radius: 0.3rem; }
+/* YouTube list cards; thumbs are dimmed in dark mode (see photo style) but not framed. */
 .yt-card { border-radius: 0.3rem; }
 .yt-thumb { background: #E3DBC4; }
 .dark .yt-thumb { background: #3A392E; }
@@ -903,3 +902,166 @@ body > header .nested-menu > div, body > header [class*="bg-neutral/95"] { backg
 
 /* Mobile menu: solid bakelit panel */
 #mobile-menu-dialog { background: var(--surface-dark); color: #EDE6D3; }
+
+
+/* ---- Content photos: passe-partout frame + dark-mode dimming ---- */
+:root {
+  --photo-mat: 8px;
+  --photo-radius: 0.5rem; /* same as article-link--card rounded-lg */
+  --photo-radius-inner: 0.25rem;
+}
+@media (max-width: 767px) {
+  :root { --photo-mat: 5px; }
+}
+
+.photo-frame,
+.article-link--simple .thumbnail,
+.thumbnail_card,
+.thumbnail_card_related {
+  display: block;
+  box-sizing: border-box;
+  padding: var(--photo-mat);
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--photo-radius);
+  overflow: hidden;
+}
+.dark .photo-frame,
+.dark .article-link--simple .thumbnail,
+.dark .thumbnail_card,
+.dark .thumbnail_card_related {
+  background: var(--bakelit-deep);
+  border-color: rgba(237, 230, 211, 0.15);
+}
+
+.photo-frame img,
+.photo-frame picture,
+.photo-frame .single_hero_background {
+  display: block;
+  width: 100%;
+  border-radius: var(--photo-radius-inner);
+  overflow: hidden;
+}
+.photo-frame .single_hero_background {
+  z-index: auto;
+  width: 100%;
+}
+.photo-frame .single_hero_round {
+  max-height: 50vh;
+  object-fit: cover;
+  /* radius comes from the frame, not a second cut on the hero */
+  border-radius: var(--photo-radius-inner);
+}
+
+/* List/card thumbnails are absolutely positioned; fill the box inside the mat.
+   Replaced elements (img) need explicit width/height, not only inset + auto. */
+.article-link--simple .thumbnail img,
+.thumbnail_card img,
+.thumbnail_card_related img {
+  top: var(--photo-mat);
+  left: var(--photo-mat);
+  right: auto;
+  bottom: auto;
+  width: calc(100% - 2 * var(--photo-mat));
+  height: calc(100% - 2 * var(--photo-mat));
+  border-radius: var(--photo-radius-inner);
+  object-fit: cover;
+}
+
+/* Captions sit under the frame, not inside the mat. */
+.photo-frame + figcaption,
+figure > figcaption {
+  margin-top: 0.55rem;
+  font-size: 0.9rem;
+  line-height: 1.45;
+  color: #5E5B48;
+  text-align: start;
+  text-decoration: none;
+}
+.dark .photo-frame + figcaption,
+.dark figure > figcaption {
+  color: #B3AB92;
+}
+figure:has(> .photo-frame) > figcaption.text-center {
+  text-align: center;
+}
+
+/* Dark mode: slightly calm the photo against bakelit; full strength on hover/focus. */
+.dark .photo-frame img,
+.dark .article-link--simple .thumbnail img,
+.dark .thumbnail_card img,
+.dark .thumbnail_card_related img,
+.dark .yt-thumb {
+  filter: brightness(0.9) contrast(1.04);
+  transition: filter 0.25s ease;
+}
+.dark .photo-frame:hover img,
+.dark .photo-frame:focus-within img,
+.dark [data-twe-carousel-init]:hover .photo-frame img,
+.dark [data-twe-carousel-init]:focus-within .photo-frame img,
+.dark .article-link--simple:hover .thumbnail img,
+.dark .article-link--simple:focus-within .thumbnail img,
+.dark article:hover .thumbnail_card img,
+.dark article:focus-within .thumbnail_card img,
+.dark article:hover .thumbnail_card_related img,
+.dark article:focus-within .thumbnail_card_related img,
+.dark .yt-card:hover .yt-thumb,
+.dark .yt-card:focus-within .yt-thumb {
+  filter: brightness(1) contrast(1);
+}
+@media (prefers-reduced-motion: reduce) {
+  .dark .photo-frame img,
+  .dark .article-link--simple .thumbnail img,
+  .dark .thumbnail_card img,
+  .dark .thumbnail_card_related img,
+  .dark .yt-thumb {
+    transition: none;
+  }
+}
+
+/* Keep carousel arrows and dots aligned with the framed 16:9 (or other) image. */
+[data-twe-carousel-init][style*="--carousel-aspect"] [data-twe-carousel-indicators] {
+  top: calc(
+    var(--photo-mat) + 1px +
+    (100cqi - 2 * var(--photo-mat) - 2px) * var(--carousel-aspect) - 2.5rem
+  ) !important;
+}
+[data-twe-carousel-init][style*="--carousel-aspect"] [data-twe-slide="prev"],
+[data-twe-carousel-init][style*="--carousel-aspect"] [data-twe-slide="next"] {
+  height: calc(
+    2 * var(--photo-mat) + 2px +
+    (100cqi - 2 * var(--photo-mat) - 2px) * var(--carousel-aspect)
+  ) !important;
+}
+
+/* Exclusions: never frame or dim chrome, maps, diagrams, embeds, icons. */
+.logo img,
+.logo svg,
+header img,
+#site-footer img,
+.leaflet-container img,
+.leaflet-marker-icon,
+.leaflet-tile,
+img.emoji,
+img.g-emoji,
+.emoji img,
+.badge img,
+[class*="badge"] img,
+.icon img,
+img.icon,
+img[src$=".svg"],
+img[src*=".svg?"] {
+  filter: none !important;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+/* Author avatar on the home profile stays a plain circle. */
+img.rounded-full {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  filter: none !important;
+  border-radius: 9999px;
+}

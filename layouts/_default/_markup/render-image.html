@@ -1,0 +1,8 @@
+{{- /* Content photos get a passe-partout; SVG diagrams stay unframed. */ -}}
+{{- $dest := .Destination -}}
+{{- $isSvg := strings.Contains (strings.ToLower $dest) ".svg" -}}
+{{- if $isSvg -}}
+<img src="{{ $dest | safeURL }}" alt="{{ .Text }}" {{ with .Title }}title="{{ . }}"{{ end }}>
+{{- else -}}
+<span class="photo-frame"><img src="{{ $dest | safeURL }}" alt="{{ .Text }}" {{ with .Title }}title="{{ . }}"{{ end }}></span>
+{{- end -}}
