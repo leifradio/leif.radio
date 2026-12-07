@@ -45,7 +45,17 @@ def parse_args() -> argparse.Namespace:
         choices=VALID_CATEGORIES,
         help="morsenovell, traning or ovrigt",
     )
-    p.add_argument("--wpm", default=None, help="Speed, e.g. 25 or 30/35/40/50")
+    p.add_argument(
+        "--wpm",
+        default=None,
+        help="Speed in WPM, e.g. 25 or 30/35/40/50. Inferred from the title if omitted.",
+    )
+    p.add_argument(
+        "--lang",
+        default=None,
+        choices=("sv", "en"),
+        help="Spoken/written language of the video (sv or en). Inferred from the title if omitted.",
+    )
     p.add_argument("--length", default=None, help="Duration as M:SS or MM:SS")
     return p.parse_args()
 
@@ -84,11 +94,73 @@ def fetch_oembed_title(video_id: str) -> str:
     return title
 
 
+SV_TITLE_RE = re.compile(
+    r"svenska|siffertr[aä]ning|sp[åa]ret|skogen|lyktan|v[äa]gen|f[åa]gelbordet|"
+    r"f[åa]gel|genom",
+    re.I,
+)
+WPM_IN_TITLE_RE = re.compile(
+    r"(\d+(?:\s*[\/,→\-–]+\s*\d+)*)\s*WPM",
+    re.I,
+)
+
+
+def infer_lang(title: str) -> str | None:
+    """Guess sv/en from the title. Swedish novels say 'svenska' or use å/ä/ö."""
+    title = title or ""
+    if re.search(r"svenska", title, re.I) or SV_TITLE_RE.search(title) or re.search(r"[åäöÅÄÖ]", title):
+        return "sv"
+    if title.strip():
+        return "en"
+    return None
+
+
+def parse_wpm(value: object) -> int | list[int] | None:
+    """Normalize a WPM value to an int or a sorted unique list of ints."""
+    if value is None or value == "":
+        return None
+    if isinstance(value, bool):
+        return None
+    if isinstance(value, int):
+        return value if 5 <= value <= 80 else None
+    if isinstance(value, float):
+        return int(value) if value == int(value) and 5 <= value <= 80 else None
+    if isinstance(value, list):
+        nums = []
+        for item in value:
+            parsed = parse_wpm(item)
+            if isinstance(parsed, int):
+                nums.append(parsed)
+            elif isinstance(parsed, list):
+                nums.extend(parsed)
+        nums = sorted(set(nums))
+        if not nums:
+            return None
+        return nums[0] if len(nums) == 1 else nums
+    text = str(value).strip()
+    nums = [int(n) for n in re.findall(r"\d+", text) if 5 <= int(n) <= 80]
+    if not nums:
+        return None
+    nums = sorted(set(nums))
+    return nums[0] if len(nums) == 1 else nums
+
+
+def infer_wpm(title: str) -> int | list[int] | None:
+    """Read speeds from titles such as '(30 WPM)' or '30/35/40/50 WPM'."""
+    match = WPM_IN_TITLE_RE.search(title or "")
+    if not match:
+        return None
+    return parse_wpm(match.group(1))
+
+
 def yaml_scalar(value: object) -> str:
+
     if value is None:
         return ""
     if isinstance(value, bool):
         return "true" if value else "false"
+    if isinstance(value, list):
+        return "[" + ", ".join(yaml_scalar(item) for item in value) + "]"
     if isinstance(value, (int, float)) and not isinstance(value, bool):
         return str(value)
     text = str(value)
@@ -112,6 +184,20 @@ def unquote(raw: str) -> str:
     return raw
 
 
+def parse_yaml_value(raw: str):
+    raw = raw.strip()
+    if raw.startswith("[") and raw.endswith("]"):
+        inner = raw[1:-1].strip()
+        if not inner:
+            return []
+        return [parse_yaml_value(part.strip()) for part in inner.split(",")]
+    if raw in {"true", "false"}:
+        return raw == "true"
+    if re.fullmatch(r"-?\d+", raw):
+        return int(raw)
+    return unquote(raw)
+
+
 def load_videos(path: Path) -> list[dict]:
     if not path.exists():
         return []
@@ -131,11 +217,11 @@ def load_videos(path: Path) -> list[dict]:
         if m:
             if current:
                 videos.append(current)
-            current = {m.group(1): unquote(m.group(2))}
+            current = {m.group(1): parse_yaml_value(m.group(2))}
             continue
         m = re.match(r"^    (\w+):\s*(.*)$", line)
         if m and current is not None:
-            current[m.group(1)] = unquote(m.group(2))
+            current[m.group(1)] = parse_yaml_value(m.group(2))
             continue
         die(f"{path} line {lineno}: could not parse {line!r}")
     if current:
@@ -148,7 +234,9 @@ HEADER = """# Videos on the @Leifradio YouTube channel (https://www.youtube.com/
 # newest first and groups by category: traning, morsenovell, ovrigt.
 #
 # Add or update an entry with:
-#   python3 scripts/add-youtube.py --id ID --date YYYY-MM-DD --title "..." --category morsenovell [--wpm 25 --length 4:51]
+#   python3 scripts/add-youtube.py --id ID --date YYYY-MM-DD --title "..." --category morsenovell [--lang sv --wpm 25 --length 4:51]
+# lang is sv or en; wpm is a number or a list such as [30, 35, 40, 50] when a
+# video steps through several speeds. Both can be inferred from the title.
 
 videos:
 """
@@ -160,7 +248,7 @@ def dump_videos(path: Path, videos: list[dict]) -> None:
         return (v.get("date") or "", v.get("title") or "", v.get("id") or "")
 
     videos = sorted(videos, key=sort_key, reverse=True)
-    order = ("id", "date", "title", "category", "wpm", "length")
+    order = ("id", "date", "title", "category", "lang", "wpm", "length")
     chunks = [HEADER]
     for v in videos:
         first = True
@@ -194,7 +282,18 @@ def main() -> None:
     length = (args.length or "").strip() or None
     if length and not LENGTH_RE.match(length) and not re.fullmatch(r"\d+:[0-5]\d", length):
         die(f"invalid length {length!r}; expected M:SS or MM:SS")
-    wpm = (args.wpm or "").strip() or None
+
+    videos = load_videos(DATA_FILE)
+    existing = next((v for v in videos if v.get("id") == video_id), None)
+
+    lang = (args.lang or "").strip() or None
+    wpm = parse_wpm((args.wpm or "").strip() or None)
+    if not lang:
+        lang = (existing or {}).get("lang") or infer_lang(title)
+    if wpm is None:
+        wpm = parse_wpm((existing or {}).get("wpm")) or infer_wpm(title)
+    if length is None:
+        length = (existing or {}).get("length") or None
 
     entry: dict = {
         "id": video_id,
@@ -202,13 +301,13 @@ def main() -> None:
         "title": title,
         "category": args.category,
     }
+    if lang:
+        entry["lang"] = lang
     if wpm is not None:
-        entry["wpm"] = maybe_int(wpm)
+        entry["wpm"] = wpm
     if length is not None:
         entry["length"] = length
 
-    videos = load_videos(DATA_FILE)
-    existing = next((v for v in videos if v.get("id") == video_id), None)
     if existing:
         videos = [v for v in videos if v.get("id") != video_id]
         action = "updated"

@@ -1,6 +1,19 @@
 {{- $sv := eq .Page.Language.Lang "sv" -}}
 {{- $videos := default slice site.Data.youtube.videos -}}
 {{- $videos := sort $videos "date" "desc" -}}
+{{- $wpmsToSlice := slice -}}
+{{- range $videos -}}
+  {{- with .wpm -}}
+    {{- if reflect.IsSlice . -}}
+      {{- range . }}{{ $wpmsToSlice = $wpmsToSlice | append (int .) }}{{ end -}}
+    {{- else -}}
+      {{- range (split (replace (replace (printf "%v" .) "/" ",") " " "") ",") -}}
+        {{- with . }}{{ $wpmsToSlice = $wpmsToSlice | append (int .) }}{{ end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $speeds := sort (uniq $wpmsToSlice) -}}
 {{- $groups := slice
       (dict "key" "traning" "sv" "Träning" "en" "Training")
       (dict "key" "morsenovell" "sv" "Morsenoveller" "en" "Morse novels")
@@ -10,7 +23,46 @@
       (slice "jan" "feb" "mars" "apr" "maj" "juni" "juli" "aug" "sep" "okt" "nov" "dec")
       (slice "Jan" "Feb" "Mar" "Apr" "May" "Jun" "Jul" "Aug" "Sep" "Oct" "Nov" "Dec")
 -}}
+{{- $total := len $videos -}}
+<div class="yt-library" data-yt-library data-yt-locale="{{ cond $sv "sv" "en" }}">
+  <div class="yt-toolbar" data-yt-toolbar hidden>
+    <div class="yt-filters">
+      <div class="yt-filter" role="group" aria-label="{{ cond $sv "Språk" "Language" }}">
+        <span class="yt-filter-label" id="yt-lang-label">{{ cond $sv "Språk" "Language" }}</span>
+        <div class="yt-seg" aria-labelledby="yt-lang-label">
+          <button type="button" data-yt-filter="lang" data-yt-value="" aria-pressed="true">{{ cond $sv "Alla" "All" }}</button>
+          <button type="button" data-yt-filter="lang" data-yt-value="sv" aria-pressed="false">{{ cond $sv "Svenska" "Swedish" }}</button>
+          <button type="button" data-yt-filter="lang" data-yt-value="en" aria-pressed="false">{{ cond $sv "Engelska" "English" }}</button>
+        </div>
+      </div>
+      <div class="yt-filter" role="group" aria-label="{{ cond $sv "Hastighet" "Speed" }}">
+        <span class="yt-filter-label" id="yt-wpm-label">{{ cond $sv "Hastighet" "Speed" }}</span>
+        <div class="yt-chips" aria-labelledby="yt-wpm-label">
+          <button type="button" data-yt-filter="wpm" data-yt-value="" aria-pressed="true">{{ cond $sv "Alla" "All" }}</button>
+          {{- range $speeds -}}
+          <button type="button" data-yt-filter="wpm" data-yt-value="{{ . }}" aria-pressed="false">{{ . }}</button>
+          {{- end -}}
+        </div>
+      </div>
+      <div class="yt-filter yt-filter-sort">
+        <label class="yt-filter-label" for="yt-sort">{{ cond $sv "Sortering" "Sort" }}</label>
+        <select id="yt-sort" data-yt-sort>
+          <option value="date">{{ cond $sv "Nyast först" "Newest first" }}</option>
+          <option value="wpm">{{ cond $sv "Hastighet stigande" "Speed, low to high" }}</option>
+          <option value="wpm-desc">{{ cond $sv "Hastighet fallande" "Speed, high to low" }}</option>
+        </select>
+      </div>
+    </div>
+    <p class="yt-count" data-yt-count aria-live="polite" aria-atomic="true">
+      {{- if $sv -}}
+        {{- if eq $total 1 }}1 film{{ else }}{{ $total }} filmer{{ end -}}
+      {{- else -}}
+        {{- if eq $total 1 }}1 video{{ else }}{{ $total }} videos{{ end -}}
+      {{- end -}}
+    </p>
+  </div>
 {{- $any := false -}}
+{{- $index := 0 -}}
 {{- range $groups -}}
   {{- $key := .key -}}
   {{- $items := slice -}}
@@ -19,6 +71,7 @@
   {{- end -}}
   {{- if $items -}}
     {{- $any = true -}}
+    <section class="yt-group" data-yt-group>
     <h2 class="yt-group-title">{{ cond $sv .sv .en }}</h2>
     <ul class="yt-list">
     {{- range $items -}}
@@ -26,10 +79,22 @@
       {{- $href := printf "https://youtu.be/%s" .id -}}
       {{- $thumb := printf "https://i.ytimg.com/vi/%s/mqdefault.jpg" .id -}}
       {{- $dateLabel := printf "%d %s %d" $d.Day (index $months (sub (int $d.Month) 1)) $d.Year -}}
+      {{- $wpmVals := slice -}}
+      {{- with .wpm -}}
+        {{- if reflect.IsSlice . -}}
+          {{- range . }}{{ $wpmVals = $wpmVals | append (int .) }}{{ end -}}
+        {{- else -}}
+          {{- range (split (replace (replace (printf "%v" .) "/" ",") " " "") ",") -}}
+            {{- with . }}{{ $wpmVals = $wpmVals | append (int .) }}{{ end -}}
+          {{- end -}}
+        {{- end -}}
+      {{- end -}}
+      {{- $wpmMin := 0 -}}
+      {{- with $wpmVals }}{{ $wpmMin = index (sort .) 0 }}{{ end -}}
       {{- $meta := slice -}}
-      {{- with .wpm -}}{{- $meta = $meta | append (printf "%s WPM" (printf "%v" .)) -}}{{- end -}}
+      {{- with $wpmVals -}}{{- $meta = $meta | append (printf "%s WPM" (delimit . "/")) -}}{{- end -}}
       {{- with .length -}}{{- $meta = $meta | append . -}}{{- end -}}
-      <li class="yt-item">
+      <li class="yt-item" data-yt-item data-lang="{{ .lang }}" data-wpm="{{ delimit $wpmVals " " }}" data-wpm-min="{{ $wpmMin }}" data-date="{{ .date }}" data-index="{{ $index }}">
         <a class="yt-card" href="{{ $href }}" target="_blank" rel="noopener noreferrer">
           <img class="yt-thumb" src="{{ $thumb }}" alt="{{ .title }}" width="320" height="180" loading="lazy" decoding="async">
           <span class="yt-body">
@@ -39,10 +104,17 @@
           </span>
         </a>
       </li>
+      {{- $index = add $index 1 -}}
     {{- end -}}
     </ul>
+    </section>
   {{- end -}}
 {{- end -}}
 {{- if not $any -}}
 <p class="yt-empty">{{ cond $sv "Inga filmer ännu." "No videos yet." }}</p>
+{{- else -}}
+<p class="yt-empty" data-yt-empty hidden>{{ cond $sv "Inga filmer matchar filtren." "No videos match the filters." }}</p>
 {{- end -}}
+</div>
+{{- $js := resources.Get "js/youtube-filter.js" | resources.Minify | resources.Fingerprint -}}
+<script defer src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}"></script>

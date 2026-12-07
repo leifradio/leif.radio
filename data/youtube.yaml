@@ -3,202 +3,238 @@
 # newest first and groups by category: traning, morsenovell, ovrigt.
 #
 # Add or update an entry with:
-#   python3 scripts/add-youtube.py --id ID --date YYYY-MM-DD --title "..." --category morsenovell [--wpm 25 --length 4:51]
+#   python3 scripts/add-youtube.py --id ID --date YYYY-MM-DD --title "..." --category morsenovell [--lang sv --wpm 25 --length 4:51]
+# lang is sv or en; wpm is a number or a list such as [30, 35, 40, 50] when a
+# video steps through several speeds. Both can be inferred from the title.
 
 videos:
   - id: C7kUxtYnOQ8
     date: 2026-12-07
     title: "THE RED SAIL (30 WPM)"
     category: morsenovell
+    lang: en
     wpm: 30
     length: 4:20
   - id: utgMaHZF2bc
     date: 2026-12-07
     title: "THE RED SAIL"
     category: morsenovell
+    lang: en
     wpm: 25
     length: 5:11
   - id: yngRX4JtnqE
     date: 2026-12-07
     title: "FÅGELBORDET (svenska, 20 WPM)"
     category: morsenovell
+    lang: sv
     wpm: 20
     length: 6:13
   - id: 1Q0CEMBqVA0
     date: 2026-12-06
     title: "The Logbook in the Mountain Hut (30 WPM)"
     category: morsenovell
+    lang: en
     wpm: 30
     length: 4:21
   - id: l41MOR6NaaY
     date: 2026-12-06
     title: "The Logbook in the Mountain Hut"
     category: morsenovell
+    lang: en
     wpm: 25
     length: 5:13
   - id: H1cRaLm4LT4
     date: 2026-12-06
     title: "Spåret genom skogen (svenska, 20 WPM)"
     category: morsenovell
+    lang: sv
     wpm: 20
     length: 6:19
   - id: iQV-rE6dbHY
     date: 2026-12-05
     title: "The Orchard in December (30 WPM)"
     category: morsenovell
+    lang: en
     wpm: 30
     length: 4:21
   - id: ZEtz6TsfO-8
     date: 2026-12-05
     title: "The Orchard in December"
     category: morsenovell
+    lang: en
     wpm: 25
     length: 5:13
   - id: NB2zrGZgQK8
     date: 2026-12-05
     title: "Lyktan vid vägen (20 WPM)"
     category: morsenovell
+    lang: sv
     wpm: 20
     length: 6:38
   - id: 1fgfEIHfdhk
     date: 2026-12-04
     title: "The Bus Driver Who Sang"
     category: morsenovell
+    lang: en
     wpm: 25
     length: 5:12
   - id: zqU_pSQXebI
     date: 2026-12-03
     title: "The Woodcarver and the Winter Wolf"
     category: morsenovell
+    lang: en
     wpm: 25
     length: 5:23
   - id: GJ8L36r3vC4
     date: 2026-12-02
     title: "The Taxi Driver and the Snowstorm"
     category: morsenovell
+    lang: en
     wpm: 25
     length: 5:10
   - id: 6VsFVCUtvGQ
     date: 2026-12-01
     title: "The Girl Who Counted Stars"
     category: morsenovell
+    lang: en
     wpm: 25
     length: 5:15
   - id: kZtHfvaAprs
     date: 2026-11-30
     title: "The Candlemaker and the Blackout"
     category: morsenovell
+    lang: en
     wpm: 25
     length: 4:48
   - id: TKIUxUmmapE
     date: 2026-11-29
     title: "The Bridge at Millers Crossing"
     category: morsenovell
+    lang: en
     wpm: 25
     length: 4:32
   - id: 4SPtM8D5WRQ
     date: 2026-11-28
     title: "The Night Guard at the Museum"
     category: morsenovell
+    lang: en
     wpm: 25
     length: 4:44
   - id: FzQrFmVPl0k
     date: 2026-11-27
     title: "The Piano Tuner of the Mountain Village"
     category: morsenovell
+    lang: en
     wpm: 25
     length: 5:01
   - id: Le7Ot48jmeI
     date: 2026-11-26
     title: "The Last Tram of the Night"
     category: morsenovell
+    lang: en
     wpm: 25
     length: 4:48
   - id: 4D8qHuynQBU
     date: 2026-11-25
     title: "The Watchman of the Salt Mine"
     category: morsenovell
+    lang: en
     wpm: 25
     length: 5:10
   - id: GHOG8HzHjTA
     date: 2026-11-24
     title: "THE ICE FISHERMAN"
     category: morsenovell
+    lang: en
     wpm: 25
     length: 4:49
   - id: wPHIq01wUqM
     date: 2026-11-23
     title: "The Trumpet in the Attic"
     category: morsenovell
+    lang: en
     wpm: 25
     length: 4:40
   - id: N5UN9y5TnyE
     date: 2026-11-22
     title: "THE BLIND SLED DOG"
     category: morsenovell
+    lang: en
     wpm: 25
     length: 5:08
   - id: ewAUGsq1osI
     date: 2026-11-21
     title: "THE LIGHTHOUSE CAT"
     category: morsenovell
+    lang: en
     wpm: 25
     length: 4:39
   - id: 8zqI9CZQ9qw
     date: 2026-11-20
     title: "The Rooftop Garden"
     category: morsenovell
+    lang: en
     wpm: 25
     length: 4:48
   - id: DdQ6KymlNU0
     date: 2026-11-19
     title: "The Postman of the Last Island"
     category: morsenovell
+    lang: en
     wpm: 25
     length: 5:54
   - id: OWLAFU1Z0I0
     date: 2026-11-19
     title: "Sifferträning 1–9, fem i rad – 30/35/40/50 WPM"
     category: traning
+    lang: sv
+    wpm: [30, 35, 40, 50]
   - id: NjiB7iCWVHo
     date: 2026-11-19
     title: "Sifferträning 1–9 i CW – 30/35/40/50 WPM"
     category: traning
-    wpm: 30/35/40/50
+    lang: sv
+    wpm: [30, 35, 40, 50]
     length: 5:00
   - id: PIIRCrEsGLc
     date: 2026-11-18
     title: "The Robot Who Learned to Knit"
     category: morsenovell
+    lang: en
     wpm: 25
     length: 4:40
   - id: roL_ZOXpm7A
     date: 2026-11-16
     title: "The Ferryman and the Fog"
     category: morsenovell
+    lang: en
     wpm: 25
     length: 5:08
   - id: U_ziDpYXvQQ
     date: 2026-11-15
     title: "The Glassblower and the Broken Bowl"
     category: morsenovell
+    lang: en
     wpm: 25
     length: 5:19
   - id: DCuVfDQe08U
     date: 2026-11-12
     title: "The Pearl Diver and the Old Turtle"
     category: morsenovell
+    lang: en
     wpm: 25
     length: 5:15
   - id: oPnOPahBoP4
     date: 2026-11-11
     title: "The Snowplow on the Mountain Road"
     category: morsenovell
+    lang: en
     wpm: 25
     length: 5:13
   - id: gpQcEABQwAU
     date: 2026-11-09
     title: "The Kite on the Winter Beach"
     category: morsenovell
+    lang: en
     wpm: 25
     length: 5:22

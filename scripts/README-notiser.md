@@ -228,11 +228,14 @@ python3 scripts/add-youtube.py \
   --date 2026-11-19 \
   --title "The Postman of the Last Island" \
   --category morsenovell \
+  --lang en \
   --wpm 25 \
   --length 4:51
 ```
 
-`--id` can also be a full `https://youtu.be/…` URL. `--category` is `morsenovell`, `traning` or `ovrigt`. `--wpm` and `--length` are optional (`length` is `M:SS`). If `--title` is omitted, the script fetches it from YouTube oembed (and refuses to add the entry if oembed returns 401/404).
+`--id` can also be a full `https://youtu.be/…` URL. `--category` is `morsenovell`, `traning` or `ovrigt`. `--lang` is `sv` or `en`. `--wpm` is a single speed (`25`) or several speeds for stepped training videos (`30/35/40/50`, stored as a list). `--length` is `M:SS`. `--lang` and `--wpm` are optional: if omitted, the script keeps existing values on update, otherwise it infers them from the title (`svenska`, Swedish letters, or "Sifferträning" → `sv`; `(30 WPM)` or `30/35/40/50 WPM` → those speeds). Existing routine calls that already pass `--wpm` (and not `--lang`) keep working. If `--title` is omitted, the script fetches it from YouTube oembed (and refuses to add the entry if oembed returns 401/404).
+
+The YouTube page (`/telegrafi/youtube/` and `/en/cw/youtube/`) can be filtered with `?lang=sv&wpm=25&sort=wpm`. `sort` is `date` (default, newest first), `wpm` (low to high) or `wpm-desc`.
 
 An existing entry with the same id is updated in place. The script only writes `data/youtube.yaml`. It does not commit.
 
