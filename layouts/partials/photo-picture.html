@@ -1,0 +1,40 @@
+{{- /*
+  Responsive <picture> for a raster image resource (Hugo image processing).
+  WebP sources plus a same-format fallback (JPEG stays JPEG, PNG stays PNG),
+  widths capped at the original width, width/height from the largest variant.
+  Args (dict): resource, alt, class, style, sizes, loading (default lazy),
+  fetchpriority, widths (default 640/960/1200), zoom (adds data-zoom-src, 1600px WebP).
+*/ -}}
+{{- $r := .resource -}}
+{{- $widths := .widths | default (slice 640 960 1200) -}}
+{{- $ws := slice -}}
+{{- range $widths }}{{ if le . $r.Width }}{{ $ws = $ws | append . }}{{ end }}{{ end -}}
+{{- if not $ws }}{{ $ws = slice $r.Width }}{{ end -}}
+{{- $webp := slice -}}
+{{- $fallback := slice -}}
+{{- $largest := "" -}}
+{{- range $ws -}}
+  {{- $w := $r.Resize (printf "%dx webp q80" .) -}}
+  {{- $f := $r.Resize (printf "%dx q80" .) -}}
+  {{- $webp = $webp | append (printf "%s %dw" $w.RelPermalink $w.Width) -}}
+  {{- $fallback = $fallback | append (printf "%s %dw" $f.RelPermalink $f.Width) -}}
+  {{- $largest = $f -}}
+{{- end -}}
+{{- $sizes := .sizes | default "(min-width: 1024px) 645px, 100vw" -}}
+{{- $loading := .loading | default "lazy" -}}
+<picture>
+  <source type="image/webp" srcset="{{ delimit $webp ", " }}" sizes="{{ $sizes }}">
+  <img
+    src="{{ $largest.RelPermalink }}"
+    srcset="{{ delimit $fallback ", " }}"
+    sizes="{{ $sizes }}"
+    width="{{ $largest.Width }}"
+    height="{{ $largest.Height }}"
+    alt="{{ .alt }}"
+    {{ with .class }}class="{{ . }}"{{ end }}
+    {{ with .style }}style="{{ . | safeCSS }}"{{ end }}
+    loading="{{ $loading }}"
+    decoding="async"
+    {{ with .fetchpriority }}fetchpriority="{{ . }}"{{ end }}
+    {{ if .zoom }}{{ $z := $r.Resize (printf "%dx webp q82" (cond (gt $r.Width 1600) 1600 $r.Width)) }}data-zoom-src="{{ $z.RelPermalink }}"{{ end }}>
+</picture>

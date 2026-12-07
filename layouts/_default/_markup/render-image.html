@@ -1,8 +1,16 @@
-{{- /* Content photos get a passe-partout; SVG diagrams stay unframed. */ -}}
+{{- /* Content photos get a passe-partout; SVG diagrams stay unframed.
+       Page and site image resources are processed (WebP + fallback, max 1200 px). */ -}}
 {{- $dest := .Destination -}}
 {{- $isSvg := strings.Contains (strings.ToLower $dest) ".svg" -}}
+{{- $isRemote := findRE `^(https?:)?//` $dest -}}
+{{- $res := "" -}}
+{{- if and (not $isSvg) (not $isRemote) -}}
+  {{- with .Page.Resources.GetMatch $dest }}{{ $res = . }}{{ else }}{{ with resources.GetMatch $dest }}{{ $res = . }}{{ end }}{{ end -}}
+{{- end -}}
 {{- if $isSvg -}}
 <img src="{{ $dest | safeURL }}" alt="{{ .Text }}" {{ with .Title }}title="{{ . }}"{{ end }}>
+{{- else if and $res (in (slice "image/jpeg" "image/png" "image/webp") $res.MediaType.Type) -}}
+<span class="photo-frame">{{ partial "photo-picture.html" (dict "resource" $res "alt" .Text "sizes" "(min-width: 1024px) 645px, 100vw" "zoom" true) }}</span>
 {{- else -}}
 <span class="photo-frame"><img src="{{ $dest | safeURL }}" alt="{{ .Text }}" {{ with .Title }}title="{{ . }}"{{ end }}></span>
 {{- end -}}

@@ -32,21 +32,15 @@
           alt="{{ $altText }}"
         />
       {{- else }}
-        <img
-          class="my-0 rounded-md{{ with $nozoom }} nozoom{{ end }}{{ with $class }} {{ . }}{{ end }}"
-          loading="lazy"
-          decoding="async"
-          fetchpriority="auto"
-          alt="{{ $altText }}"
-          {{ with .Width }}width="{{ . }}"{{ end }}
-          {{ with .Height }}height="{{ . }}"{{ end }}
-          src="{{ (.Resize "800x").RelPermalink }}"
-          srcset="
-          {{- (.Resize "800x").RelPermalink }} 800w,
-          {{- (.Resize "1280x").RelPermalink }} 1280w"
-          sizes="(min-width: 768px) 50vw, 65vw"
-          data-zoom-src="{{ .RelPermalink }}"
-        />
+        {{- $cls := "my-0 rounded-md" }}
+        {{- if $nozoom }}{{ $cls = print $cls " nozoom" }}{{ end }}
+        {{- with $class }}{{ $cls = print $cls " " . }}{{ end }}
+        {{ partial "photo-picture.html" (dict
+          "resource" .
+          "alt" $altText
+          "class" $cls
+          "sizes" "(min-width: 1024px) 645px, 100vw"
+          "zoom" true) }}
       {{- end }}
     {{- else }}
       <img class="my-0 rounded-md{{ with $nozoom }} nozoom{{ end }}{{ with $class }} {{ . }}{{ end }}" src="{{ $url.String }}" alt="{{ $altText }}" />

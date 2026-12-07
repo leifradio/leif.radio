@@ -31,7 +31,7 @@
       {{- with .length -}}{{- $meta = $meta | append . -}}{{- end -}}
       <li class="yt-item">
         <a class="yt-card" href="{{ $href }}" target="_blank" rel="noopener noreferrer">
-          <img class="yt-thumb" src="{{ $thumb }}" alt="" width="320" height="180" loading="lazy">
+          <img class="yt-thumb" src="{{ $thumb }}" alt="{{ .title }}" width="320" height="180" loading="lazy" decoding="async">
           <span class="yt-body">
             <span class="yt-date">{{ $dateLabel }}</span>
             <span class="yt-title">{{ .title }}</span>

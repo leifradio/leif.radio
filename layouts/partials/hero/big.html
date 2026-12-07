@@ -63,6 +63,17 @@
   {{ end }}
   <figure>
     <div class="photo-frame">
+    {{ if and $featured (in (slice "image/jpeg" "image/png" "image/webp") $featured.MediaType.Type) (not $disableImageOptimization) }}
+      {{ partial "photo-picture.html" (dict
+        "resource" $featured
+        "alt" $alt
+        "class" "w-full rounded-lg single_hero_round nozoom"
+        "style" $style
+        "sizes" "(min-width: 1024px) 998px, 100vw"
+        "widths" (slice 640 960 1200)
+        "loading" "eager"
+        "fetchpriority" "high") }}
+    {{ else }}
     <img
       src="{{ . }}"
       alt="{{ $alt }}"
@@ -71,6 +82,7 @@
       fetchpriority="high"
       class="w-full rounded-lg single_hero_round nozoom"
       {{ if $style }}style="{{ $style | safeCSS }}"{{ end }} />
+    {{ end }}
     </div>
     {{ if $caption }}
       <figcaption class="text-sm text-neutral-700 dark:text-neutral-400 text-center">

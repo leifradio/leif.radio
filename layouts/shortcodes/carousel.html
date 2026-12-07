@@ -129,27 +129,38 @@
         {{ with (index $anchors .) }}{{ $anchor = . }}{{ end }}
         {{ end }}
         {{ end }}
-        {{ $processWidth := 1600 }}
-        {{ if and $resource (lt $resource.Width $processWidth) }}
-          {{ $processWidth = $resource.Width }}
+        {{ $maxWidth := 1600 }}
+        {{ if and $resource (lt $resource.Width $maxWidth) }}
+          {{ $maxWidth = $resource.Width }}
         {{ end }}
-        {{ $processHeight := div (mul $processWidth (int $aspecty)) (int $aspectx) }}
-        {{ $jpeg := $resource }}
-        {{ $webp := false }}
-        {{ $spec := "" }}
+        {{ $webpSet := slice }}
+        {{ $jpegSet := slice }}
+        {{ $jpeg := "" }}
         {{ if $resource }}
-          {{ $spec = printf "%dx%d %s q35" $processWidth $processHeight $anchor }}
-          {{ $jpeg = $resource.Fill $spec }}
-          {{ $webp = $resource.Fill (printf "%s webp" $spec) }}
+          {{ range (slice 640 960 1280 1600) }}
+            {{ if le . $maxWidth }}
+              {{ $spec := printf "%dx%d %s q35" . (div (mul . (int $aspecty)) (int $aspectx)) $anchor }}
+              {{ $j := $resource.Fill $spec }}
+              {{ $w := $resource.Fill (printf "%s webp" $spec) }}
+              {{ $jpegSet = $jpegSet | append (printf "%s %dw" $j.RelPermalink $j.Width) }}
+              {{ $webpSet = $webpSet | append (printf "%s %dw" $w.RelPermalink $w.Width) }}
+              {{ $jpeg = $j }}
+            {{ end }}
+          {{ end }}
         {{ end }}
+        {{ $sizes := "(min-width: 1024px) 645px, 100vw" }}
         <div class="photo-frame">
         <div class="single_hero_background relative overflow-hidden" style="aspect-ratio: {{ $aspectx }} / {{ $aspecty }};">
           <picture>
-            {{ if $webp }}<source srcset="{{ $webp.RelPermalink }}" type="image/webp">{{ end }}
+            {{ if $webpSet }}<source type="image/webp" srcset="{{ delimit $webpSet ", " }}" sizes="{{ $sizes }}">{{ end }}
             <img
-              src="{{ $jpeg.RelPermalink }}"
+              src="{{ if $jpeg }}{{ $jpeg.RelPermalink }}{{ else }}{{ $resource.RelPermalink }}{{ end }}"
+              {{ if $jpegSet }}srcset="{{ delimit $jpegSet ", " }}" sizes="{{ $sizes }}"{{ end }}
+              {{ with $jpeg }}width="{{ .Width }}" height="{{ .Height }}"{{ end }}
               class="block absolute top-0 object-cover w-full h-full not-prose nozoom"
-              alt="{{ $alt }}">
+              alt="{{ $alt }}"
+              {{ if eq $index 0 }}loading="eager" fetchpriority="high"{{ else }}loading="lazy"{{ end }}
+              decoding="async">
           </picture>
         </div>
         </div>
