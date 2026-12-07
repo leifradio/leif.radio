@@ -1,0 +1,34 @@
+{{- /*
+  Upcoming-activity box on the home page. Events are embedded as JSON at
+  build time (those still ending after now, starting within ~60 days).
+  Client-side JS chooses "on now" vs "up next" at view time; the section
+  stays hidden (no reserved height) until there is something to show.
+*/ -}}
+{{- $sv := eq .Language.Lang "sv" -}}
+{{- $now := now -}}
+{{- $horizon := $now.AddDate 0 0 60 -}}
+{{- $events := slice -}}
+{{- range default slice site.Data.events.events -}}
+  {{- $start := time.AsTime .start -}}
+  {{- $end := time.AsTime (.end | default .start) -}}
+  {{- if and (gt $end $now) (le $start $horizon) -}}
+    {{- $events = $events | append (dict
+      "start" .start
+      "end" (.end | default .start)
+      "title" (cond $sv .title_sv .title_en)
+      "url" (.url | default "")
+      "note" (cond $sv (.note_sv | default "") (.note_en | default ""))
+    ) -}}
+  {{- end -}}
+{{- end -}}
+{{- if $events -}}
+{{- $cal := "" -}}
+{{- with site.GetPage "calendar" }}{{ $cal = .RelPermalink }}{{ end -}}
+{{- $payload := dict "locale" (cond $sv "sv" "en") "calendar" $cal "events" $events -}}
+<section class="home-activity not-prose" data-home-activity hidden>
+  <script type="application/json" data-home-activity-data>{{ $payload | jsonify | safeJS }}</script>
+  <div class="home-activity-live" aria-live="polite"></div>
+</section>
+{{- $js := resources.Get "js/home-activity.js" | resources.Minify | resources.Fingerprint -}}
+<script defer src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}"></script>
+{{- end -}}
