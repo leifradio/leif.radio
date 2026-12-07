@@ -1,7 +1,7 @@
 +++
 title = "RaDAR"
 url = "/en/activities/radar/"
-description = "Rapid Deployment Amateur Radio – quick setups on the move."
+description = "RaDAR, Rapid Deployment Amateur Radio, is about setting up quickly, making five QSOs and moving to a new location – twice a year."
 weight = 30
 showDate = false
 showAuthor = false

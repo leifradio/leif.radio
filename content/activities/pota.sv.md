@@ -1,7 +1,7 @@
 +++
 title = "POTA"
 url = "/aktiviteter/pota/"
-description = "Parks on the Air – radio från naturområden och parker."
+description = "POTA, Parks on the Air, går ut på att köra radio från parker och skyddade naturområden – en av de portabla aktiviteterna jag gillar."
 weight = 20
 showDate = false
 showAuthor = false

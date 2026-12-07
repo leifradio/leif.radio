@@ -1,7 +1,7 @@
 +++
 title = "Kalender"
 url = "/kalender/"
-description = "Kommande händelser, sändningar och aktiviteter på Leif.radio."
+description = "Kommande händelser, sändningar och aktiviteter på Leif.radio, med tider i svensk tid och UTC inom parentes. Kalendern finns även som ICS-fil."
 outputs = ["HTML", "Calendar"]
 showDate = false
 showAuthor = false

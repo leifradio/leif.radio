@@ -1,0 +1,26 @@
+{{- /*
+  Meta description for a page. Order: description front matter, the summary
+  front matter with any trailing "Läs mer →" / "Read more →" call to action
+  removed, the start of the page text (single pages), a tag sentence (tags),
+  then the site description.
+*/ -}}
+{{- $d := "" -}}
+{{- if eq .Kind "404" -}}
+  {{- $d = i18n "site.404_page_description" -}}
+{{- else -}}
+  {{- with .Params.description }}{{ $d = . }}{{ end -}}
+  {{- if not $d -}}
+    {{- with .Params.summary -}}
+      {{- $d = replaceRE `\s*\**\s*(Läs mer|Read more)\s*(→|->)?\s*\**\s*$` "" . -}}
+    {{- end -}}
+  {{- end -}}
+  {{- if and (not $d) .IsPage -}}
+    {{- $plain := .Plain | replaceRE `\s+` " " | strings.TrimSpace -}}
+    {{- if $plain }}{{ $d = $plain | truncate 157 }}{{ end -}}
+  {{- end -}}
+  {{- if and (not $d) (eq .Kind "term") (eq .Data.Plural "tags") -}}
+    {{- $d = printf (i18n "seo.tag_description") .Title -}}
+  {{- end -}}
+  {{- if not $d }}{{ $d = .Site.Params.description }}{{ end -}}
+{{- end -}}
+{{- return ($d | plainify | htmlUnescape | strings.TrimSpace) -}}

@@ -1,6 +1,6 @@
 +++
 title = "Calendar"
-description = "Upcoming events and activities on Leif.radio."
+description = "Upcoming events and activities on Leif.radio, with times in Swedish time and UTC in brackets. The calendar is also available as an ICS file."
 outputs = ["HTML", "Calendar"]
 showDate = false
 showAuthor = false

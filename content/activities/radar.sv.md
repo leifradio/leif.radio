@@ -1,7 +1,7 @@
 +++
 title = "RaDAR"
 url = "/aktiviteter/radar/"
-description = "Rapid Deployment Amateur Radio – snabbt uppsatt station och förflyttning."
+description = "RaDAR, Rapid Deployment Amateur Radio, handlar om att snabbt sätta upp station, köra fem QSO och flytta till en ny plats – två gånger per år."
 weight = 30
 showDate = false
 showAuthor = false

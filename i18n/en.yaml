@@ -66,3 +66,7 @@ bands_now:
 site:
   404_page_title: "Page not found"
   404_page_description: "The page you were looking for does not exist on Leif.radio. Head to the home page for CW, portable radio and emergency communications from SM4T."
+
+seo:
+  tag_title: "Tag: %s"
+  tag_description: "Posts and notes on Leif.radio tagged %s."

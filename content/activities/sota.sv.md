@@ -1,7 +1,7 @@
 +++
 title = "SOTA"
 url = "/aktiviteter/sota/"
-description = "Summits on the Air – radio från bergstoppar."
+description = "SOTA, Summits on the Air, går ut på att köra radio från godkända bergstoppar – en av de portabla aktiviteterna jag gillar."
 weight = 10
 showDate = false
 showAuthor = false

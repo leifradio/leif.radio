@@ -110,3 +110,7 @@ bands_now:
 site:
   404_page_title: "Sidan hittades inte"
   404_page_description: "Sidan du letade efter finns inte på Leif.radio. Gå till startsidan för telegrafi, portabel radio och krissamband från SM4T."
+
+seo:
+  tag_title: "Taggen: %s"
+  tag_description: "Inlägg och notiser på Leif.radio med taggen %s."
