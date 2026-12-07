@@ -6,6 +6,24 @@
 #   python3 scripts/add-youtube.py --id ID --date YYYY-MM-DD --title "..." --category morsenovell [--wpm 25 --length 4:51]
 
 videos:
+  - id: C7kUxtYnOQ8
+    date: 2026-12-07
+    title: "THE RED SAIL (30 WPM)"
+    category: morsenovell
+    wpm: 30
+    length: 4:20
+  - id: utgMaHZF2bc
+    date: 2026-12-07
+    title: "THE RED SAIL"
+    category: morsenovell
+    wpm: 25
+    length: 5:11
+  - id: yngRX4JtnqE
+    date: 2026-12-07
+    title: "FÅGELBORDET (svenska, 20 WPM)"
+    category: morsenovell
+    wpm: 20
+    length: 6:13
   - id: 1Q0CEMBqVA0
     date: 2026-12-06
     title: "The Logbook in the Mountain Hut (30 WPM)"
