@@ -144,7 +144,7 @@
       }
       var next = upcoming[0];
       html += '<h2 class="home-activity-heading" id="home-activity-title">';
-      html += (locale === "sv" ? "Härnäst: " : "Up next: ") + titleHtml(next);
+      html += (locale === "sv" ? "Härnäst i kalendern: " : "Next on the calendar: ") + titleHtml(next);
       html += "</h2>";
       html += '<p class="home-activity-when">' +
         escapeHtml(relativeDay(next.start, now, locale) + " " + timeWithUtc(next.start, locale)) +
