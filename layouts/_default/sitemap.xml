@@ -13,7 +13,8 @@
 {{- range $pages }}
 {{- if not (in $seen .Permalink) }}
 {{- $seen = $seen | append .Permalink }}
-{{- if and (not .Sitemap.Disable) (not (in .Site.Params.sitemap.excludedKinds .Kind)) }}{{ if and (.Param "xml" | default true) (or (not .Params.externalUrl) (and (.Params.externalUrl) (and (not (hasPrefix .Params.externalUrl "http://")) (not (hasPrefix .Params.externalUrl "https://"))))) (not .Params.excludeFromSearch) }}
+{{- $robots := .Params.robots | default (partial "seo/robots.html" .) }}
+{{- if and (not .Sitemap.Disable) (not (in .Site.Params.sitemap.excludedKinds .Kind)) (not (strings.Contains (lower (string $robots)) "noindex")) }}{{ if and (.Param "xml" | default true) (or (not .Params.externalUrl) (and (.Params.externalUrl) (and (not (hasPrefix .Params.externalUrl "http://")) (not (hasPrefix .Params.externalUrl "https://"))))) (not .Params.excludeFromSearch) }}
 {{- if .Permalink -}}{{ $link := .Permalink }}{{ if .Params.externalUrl }}{{ $link = printf "%s%s" .Site.BaseURL (substr .Params.externalUrl 1) }}{{ end }}
   <url>
     <loc>{{ $link }}</loc>{{ if not .Lastmod.IsZero }}

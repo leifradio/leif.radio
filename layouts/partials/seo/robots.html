@@ -1,0 +1,16 @@
+{{- /*
+  Robots directive for a page, or "" when it should stay indexable.
+  Rule-based so future content is covered without changes to routines:
+  - taxonomy and term pages (tag lists): noindex,follow
+  - recurring notiser (notis_type weather, propagation or youtube, i.e. the
+    daily weather, HF-läget and Morse novel items): noindex,follow
+  Unique notiser (atno, winlink, other) and the /notiser/ list stay indexed.
+  A robots value in the page's own front matter always wins (see head.html).
+*/ -}}
+{{- $r := "" -}}
+{{- if or (eq .Kind "taxonomy") (eq .Kind "term") -}}
+  {{- $r = "noindex,follow" -}}
+{{- else if and .IsPage (eq .Section "notiser") (in (slice "weather" "propagation" "youtube") .Params.notis_type) -}}
+  {{- $r = "noindex,follow" -}}
+{{- end -}}
+{{- return $r -}}

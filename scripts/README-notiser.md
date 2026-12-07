@@ -60,6 +60,15 @@ link = "https://youtu.be/PIIRCrEsGLc"
 Today's Morse novel, 4:40 long, 25 WPM.
 ```
 
+## Search engines (indexing)
+
+Indexing is decided in the templates (`layouts/partials/seo/robots.html`), so routines need no extra fields:
+
+- `notis_type` `weather`, `propagation` and `youtube` (the daily weather, HF-läget and Morse novel notiser) get `<meta name="robots" content="noindex,follow">` and are left out of `sitemap.xml`.
+- Unique notiser (`atno`, `winlink`, `other`) and the `/notiser/` and `/en/notes/` lists stay indexed and in the sitemap.
+- Tag and taxonomy pages are `noindex,follow` as well.
+- A `robots = "..."` value in a page's own front matter overrides the rule.
+
 ## Helper script
 
 From the repo root.
