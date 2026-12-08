@@ -8,6 +8,27 @@
 # video steps through several speeds. Both can be inferred from the title.
 
 videos:
+  - id: 2mu4MMUAK4s
+    date: 2026-12-08
+    title: "THE BICYCLE ON THE BARN WALL (30 WPM)"
+    category: morsenovell
+    lang: en
+    wpm: 30
+    length: 4:16
+  - id: hE7yhgFQPow
+    date: 2026-12-08
+    title: "THE BICYCLE ON THE BARN WALL"
+    category: morsenovell
+    lang: en
+    wpm: 25
+    length: 5:07
+  - id: Qcg4eyfW5EQ
+    date: 2026-12-08
+    title: "MORFARS RADIO (svenska, 20 WPM)"
+    category: morsenovell
+    lang: sv
+    wpm: 20
+    length: 6:17
   - id: C7kUxtYnOQ8
     date: 2026-12-07
     title: "THE RED SAIL (30 WPM)"
