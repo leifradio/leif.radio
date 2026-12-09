@@ -104,6 +104,9 @@
   {{- /* Always load Leaflet so a later in-page refresh can show the map. */ -}}
   <script id="live-status-data" type="application/json">{{ $s | jsonify | safeJS }}</script>
   <link rel="stylesheet" href="/vendor/leaflet-1.9.4/leaflet.css">
-  <script src="/vendor/leaflet-1.9.4/leaflet.js"></script>
-  <script src="/js/live-status.js"></script>
+  {{- /* defer: do not block HTML parsing (a half-parsed page was painted and then
+         shifted when the rest arrived). Deferred scripts run in document order, after
+         Blowfish's head scripts, and live-status.js reads window.L right after leaflet.js. */ -}}
+  <script defer src="/vendor/leaflet-1.9.4/leaflet.js"></script>
+  <script defer src="/js/live-status.js"></script>
 {{- end -}}

@@ -29,6 +29,9 @@
   <script type="application/json" data-home-activity-data>{{ $payload | jsonify | safeJS }}</script>
   <div class="home-activity-live" aria-live="polite"></div>
 </section>
-{{- $js := resources.Get "js/home-activity.js" | resources.Minify | resources.Fingerprint -}}
-<script defer src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}"></script>
+{{- /* Inline, so the box is filled while the page is still being parsed (before first paint
+       and before the sections below it exist). An external deferred script ran after the
+       first paint and shifted the band-openings section. */ -}}
+{{- $js := resources.Get "js/home-activity.js" | resources.Minify -}}
+<script>{{ $js.Content | safeJS }}</script>
 {{- end -}}

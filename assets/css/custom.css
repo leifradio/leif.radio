@@ -141,19 +141,28 @@
 .live-status [hidden] { display: none !important; }
 
 /* Front-page notiser column and notis list/single */
+/* Intro text/carousel width: 65ch of IBM Plex Sans 17px (= 663 px), written as a fixed value
+   so the width does not change when the web font replaces the fallback font. */
+.home-main article > section.prose { max-width: 663px; }
+/* Home page: keep the scrollbar gutter reserved so the page does not move sideways
+   when the scrollbar appears after the first paint (classic scrollbars). */
+html:has(.home-with-notiser) { scrollbar-gutter: stable; }
 .home-with-notiser {
   display: flex;
   flex-direction: column;
   gap: 2rem;
 }
 @media (min-width: 1100px) {
+  /* Grid instead of flex: the notiser column is reserved from the first paint, even
+     while the browser has not yet parsed the <aside> (no sideways shift on arrival). */
   .home-with-notiser {
-    flex-direction: row;
-    align-items: flex-start;
-    gap: 1.75rem;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 16.25rem;
+    align-items: start;
+    column-gap: 1.75rem;
+    row-gap: 1.75rem;
   }
   .home-main {
-    flex: 1 1 0%;
     min-width: 0;
   }
   .home-notiser {
