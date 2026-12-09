@@ -8,6 +8,27 @@
 # video steps through several speeds. Both can be inferred from the title.
 
 videos:
+  - id: b4PtVq8LFcM
+    date: 2026-12-09
+    title: "THE BAKER ON HARBOR STREET (30 WPM)"
+    category: morsenovell
+    lang: en
+    wpm: 30
+    length: 4:48
+  - id: 8q0zoGCU8ac
+    date: 2026-12-09
+    title: "THE BAKER ON HARBOR STREET"
+    category: morsenovell
+    lang: en
+    wpm: 25
+    length: 5:46
+  - id: jcjkXNbUDaU
+    date: 2026-12-09
+    title: "STATIONEN I SKOGEN (svenska, 20 WPM)"
+    category: morsenovell
+    lang: sv
+    wpm: 20
+    length: 5:29
   - id: 2mu4MMUAK4s
     date: 2026-12-08
     title: "THE BICYCLE ON THE BARN WALL (30 WPM)"
