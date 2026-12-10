@@ -175,6 +175,14 @@ events:
     url: 'https://www.arrl.org/10-meter'
     note_sv: 'CW/SSB, 48 h'
     note_en: 'CW/SSB, 48 h'
+  - id: ari-4080-20261212-1400
+    title_sv: 'ARI 40/80 Contest'
+    title_en: 'ARI 40/80 Contest'
+    start: '2026-12-12T14:00:00+01:00'
+    end: '2026-12-13T13:59:00+01:00'
+    url: 'http://www.ari.it/en/contest-hf/contest-4080.html'
+    note_sv: 'CW/SSB/digitalt, 80/40 m, 24 h, utbyte RS(T) + provinskod'
+    note_en: 'CW/phone/digital, 80/40 m, 24 h, exchange RS(T) + province code'
   - id: winlink-wednesday-20261216-1300
     title_sv: 'Winlink Wednesday'
     title_en: 'Winlink Wednesday'
