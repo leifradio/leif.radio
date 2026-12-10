@@ -8,6 +8,27 @@
 # video steps through several speeds. Both can be inferred from the title.
 
 videos:
+  - id: pxZzVbZcoCE
+    date: 2026-12-10
+    title: "THE KEEPER OF THE CANAL LOCK (30 WPM)"
+    category: morsenovell
+    lang: en
+    wpm: 30
+    length: 4:06
+  - id: Y5uizBFtzMg
+    date: 2026-12-10
+    title: "THE KEEPER OF THE CANAL LOCK"
+    category: morsenovell
+    lang: en
+    wpm: 25
+    length: 4:55
+  - id: uK2tCnHnZnY
+    date: 2026-12-10
+    title: "BIBLIOTEKSBUSSEN (svenska, 20 WPM)"
+    category: morsenovell
+    lang: sv
+    wpm: 20
+    length: 5:55
   - id: b4PtVq8LFcM
     date: 2026-12-09
     title: "THE BAKER ON HARBOR STREET (30 WPM)"
