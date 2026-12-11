@@ -84,4 +84,4 @@ När du klarat provet får du en anropssignal. Den består av ett prefix (SA ell
 - [SSA:s webbplats för certifikatsprov](https://examen.ssa.se/)
 - [Mer om hur amatörradio fungerar](/om/amatorradio/) här på leif.radio
 
-Välkommen in i hobbyn. Hör gärna av dig om du har frågor, så hjälper jag dig om jag kan: [contact@leif.radio](mailto:contact@leif.radio).
+Välkommen in i hobbyn. Hör gärna av dig om du har frågor, så hjälper jag dig om jag kan: [leif@leif.radio](mailto:leif@leif.radio).

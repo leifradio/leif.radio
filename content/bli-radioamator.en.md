@@ -84,4 +84,4 @@ When you pass, you get a callsign. It consists of a prefix (SA or SH), a distric
 - [SSA's certificate exam site](https://examen.ssa.se/)
 - [More about how amateur radio works](/en/about/ham-radio/) here on leif.radio
 
-Welcome to the hobby. Feel free to get in touch if you have questions, and I will help if I can: [contact@leif.radio](mailto:contact@leif.radio).
+Welcome to the hobby. Feel free to get in touch if you have questions, and I will help if I can: [leif@leif.radio](mailto:leif@leif.radio).

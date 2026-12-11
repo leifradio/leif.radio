@@ -60,4 +60,4 @@ Se alla på sidan [YouTube-filmer](/telegrafi/youtube/). På [Telegrafi](/telegr
 
 ## Nästa steg
 
-Har du inget certifikat än? Läs [Bli radioamatör](/bli-radioamator/). Har du det, så ses vi kanske på bandet. Jag svarar gärna på ett anrop, och du når mig på [contact@leif.radio](mailto:contact@leif.radio) om du vill boka ett sked.
+Har du inget certifikat än? Läs [Bli radioamatör](/bli-radioamator/). Har du det, så ses vi kanske på bandet. Jag svarar gärna på ett anrop, och du når mig på [leif@leif.radio](mailto:leif@leif.radio) om du vill boka ett sked.

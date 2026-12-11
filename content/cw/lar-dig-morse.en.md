@@ -60,4 +60,4 @@ See them all on the [YouTube videos](/en/cw/youtube/) page. On [CW](/en/cw/) I a
 
 ## Next step
 
-Do not have a certificate yet? Read [Become a radio amateur](/en/become-a-radio-amateur/). If you do, maybe we will meet on the band. I am happy to answer a call, and you can reach me at [contact@leif.radio](mailto:contact@leif.radio) to set up a sked.
+Do not have a certificate yet? Read [Become a radio amateur](/en/become-a-radio-amateur/). If you do, maybe we will meet on the band. I am happy to answer a call, and you can reach me at [leif@leif.radio](mailto:leif@leif.radio) to set up a sked.
