@@ -1,0 +1,28 @@
+{{- /* Two entry points on the front page: become a radio amateur, learn Morse code. */ -}}
+{{- $sv := eq .Language.Lang "sv" -}}
+{{- $licence := site.GetPage "bli-radioamator" -}}
+{{- $morse := site.GetPage "cw/lar-dig-morse" -}}
+{{- if and $licence $morse -}}
+<nav class="home-entries not-prose" aria-label="{{ cond $sv "Kom igång" "Get started" }}">
+  <a class="home-entry" href="{{ $licence.RelPermalink }}">
+    <span class="home-entry-icon" aria-hidden="true">
+      <svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M24 22v20"/><path d="M17 42h14"/><circle cx="24" cy="18" r="3" fill="currentColor" stroke="none"/><path d="M16.5 10.5a10.6 10.6 0 0 0 0 15"/><path d="M31.5 10.5a10.6 10.6 0 0 1 0 15"/><path d="M11.5 5.5a17.7 17.7 0 0 0 0 25"/><path d="M36.5 5.5a17.7 17.7 0 0 1 0 25"/></svg>
+    </span>
+    <span class="home-entry-text">
+      <span class="home-entry-title">{{ $licence.Title }}</span>
+      <span class="home-entry-desc">{{ cond $sv "Så tar du certifikat och får din egen anropssignal." "How to get your certificate and your own callsign." }}</span>
+      <span class="home-entry-more">{{ cond $sv "Läs mer" "Read more" }} <span aria-hidden="true">→</span></span>
+    </span>
+  </a>
+  <a class="home-entry" href="{{ $morse.RelPermalink }}">
+    <span class="home-entry-icon" aria-hidden="true">
+      <svg viewBox="0 0 48 48" width="40" height="40" fill="currentColor"><circle cx="8" cy="17" r="3.5"/><rect x="17" y="13.5" width="14" height="7" rx="3.5"/><circle cx="40" cy="17" r="3.5"/><rect x="5" y="30" width="14" height="7" rx="3.5"/><circle cx="27" cy="33.5" r="3.5"/><rect x="34" y="30" width="9" height="7" rx="3.5"/></svg>
+    </span>
+    <span class="home-entry-text">
+      <span class="home-entry-title">{{ $morse.Title }}</span>
+      <span class="home-entry-desc">{{ cond $sv "Från första tecknet till första QSO, med bra kurser och träning." "From the first character to your first QSO, with good courses and practice." }}</span>
+      <span class="home-entry-more">{{ cond $sv "Läs mer" "Read more" }} <span aria-hidden="true">→</span></span>
+    </span>
+  </a>
+</nav>
+{{- end -}}

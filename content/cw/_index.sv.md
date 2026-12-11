@@ -15,6 +15,8 @@ Telegrafi är det mode jag tycker absolut bäst om. Jag började lära mig teleg
 
 ## Kom igång med telegrafi
 
+Börja gärna med [Lär dig morse](/telegrafi/lar-dig-morse/), där jag beskriver hur du går tillväga och vilka verktyg och kurser som finns. Här är det jag själv använde:
+
 Om du vill lära dig telegrafi, gå kurserna hos [CW Academy](https://cwops.org/cw-academy/cw-academy-options/) eller gå med i [Long Island CW Club](https://longislandcwclub.org/).
 
 Där lär du dig grunderna och får väldigt bra hjälp att komma igång. Själv började jag på LICW och gick sedan kurserna på CWops. Utöver att lära sig allt man behöver veta om telegrafi träffar man likasinnade att träna med.

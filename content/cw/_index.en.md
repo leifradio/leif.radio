@@ -15,6 +15,8 @@ CW is the mode I like by far the most. I started learning CW shortly after getti
 
 ## Getting started with CW
 
+A good place to begin is [Learn Morse code](/en/cw/learn-morse-code/), where I describe how to go about it and which tools and courses exist. Here is what I used myself:
+
 If you want to learn CW, take the courses at [CW Academy](https://cwops.org/cw-academy/cw-academy-options/) or join the [Long Island CW Club](https://longislandcwclub.org/).
 
 There you learn the basics and get really good help getting started. I started at LICW myself and then took the CWops courses. Besides learning everything you need to know about CW, you meet like-minded people to practise with.

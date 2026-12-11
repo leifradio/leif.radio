@@ -18,15 +18,20 @@
   identifier = "about-me"
   weight = 1
 [[main]]
+  name = "Bli radioamatör"
+  pageRef = "bli-radioamator"
+  parent = "about"
+  weight = 2
+[[main]]
   name = "Om amatörradio"
   pageRef = "amatorradio"
   parent = "about"
-  weight = 2
+  weight = 3
 [[main]]
   name = "Utrustning"
   pageRef = "gear"
   parent = "about"
-  weight = 3
+  weight = 4
 [[main]]
   name = "Taggar"
   pageRef = "tags"
@@ -43,6 +48,11 @@
   parent = "cw"
   identifier = "cw-overview"
   weight = 1
+[[main]]
+  name = "Lär dig morse"
+  pageRef = "cw/lar-dig-morse"
+  parent = "cw"
+  weight = 2
 [[main]]
   name = "CW QSO"
   pageRef = "cw/cw-qso"
