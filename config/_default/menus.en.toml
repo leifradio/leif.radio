@@ -75,7 +75,7 @@
   name = "EmComm"
   pageRef = "emcomm"
   identifier = "emcomm"
-  weight = 20
+  weight = 38
 [[main]]
   name = "Overview"
   pageRef = "emcomm"
