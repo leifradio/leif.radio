@@ -83,6 +83,11 @@
   identifier = "emcomm-overview"
   weight = 1
 [[main]]
+  name = "E-post"
+  pageRef = "emcomm/epost"
+  parent = "emcomm"
+  weight = 5
+[[main]]
   name = "Lathundar"
   pageRef = "emcomm/lathundar"
   parent = "emcomm"
