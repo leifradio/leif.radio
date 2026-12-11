@@ -10,7 +10,7 @@ showDateUpdated = false
 showHero = false
 +++
 
-Amatörradio är en hobby där du pratar med människor över hela världen med din egen radio och dina egna antenner, utan mobilnät, internet eller abonnemang. Du kan köra telegrafi, tala i mikrofon eller använda digitala trafiksätt. Du kan bygga antenner, ta med radion ut i naturen, hålla igång krissamband eller bara lyssna på vad som hörs på banden. Det finns många sätt att hålla på, och man behöver inte kunna allt från början.
+Amatörradio är en hobby där du pratar med människor över hela världen med din egen radio och dina egna antenner, utan mobilnät, internet eller abonnemang. Du kan köra telegrafi, prata i mikrofon eller använda digitala trafiksätt. Du kan bygga antenner, ta med radion ut i naturen, hålla igång krissamband eller bara lyssna på vad som hörs på banden. Det finns många sätt att hålla på, och man behöver inte kunna allt från början.
 
 Den här sidan är en kort vägvisare för dig som vill börja i Sverige. Reglerna och avgifterna ändras ibland, så titta alltid på källorna längst ner innan du bestämmer dig.
 

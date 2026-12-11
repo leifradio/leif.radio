@@ -15,7 +15,7 @@ Med JS8Call och VarAC kan du skriva meddelanden till andra radioamatörer över 
 
 ## Vad är tangentbordschatt över HF?
 
-I stället för att tala i mikrofonen skriver du text på datorn. Datorn omvandlar texten till toner som sänds ut av radion, och mottagarens dator omvandlar tonerna tillbaka till text. Det går att använda med låg effekt och fungerar ofta även när signalerna är svaga.
+I stället för att prata i mikrofonen skriver du text på datorn. Datorn omvandlar texten till toner som sänds ut av radion, och mottagarens dator omvandlar tonerna tillbaka till text. Det går att använda med låg effekt och fungerar ofta även när signalerna är svaga.
 
 För krissamband är det användbart av flera skäl:
 
@@ -42,7 +42,7 @@ Bruksanvisningen rekommenderar att börja i Normal och gå upp i hastighet om f�
 
 **Grupper.** `@ALLCALL` når alla som kan ta emot ditt meddelande. Egna grupper börjar med `@`, till exempel `@EMCOMM`. För att ett gruppmeddelande ska riktas till dig måste du lägga till gruppen i dina inställningar.
 
-**Heartbeat.** Heartbeat är en automatisk utsändning med jämna mellanrum som talar om att din station är igång. Andra stationer kan svara automatiskt, och på så sätt ser man vilka stationer som hör varandra.
+**Heartbeat.** Heartbeat är en automatisk utsändning med jämna mellanrum som visar att din station är igång. Andra stationer kan svara automatiskt, och på så sätt ser man vilka stationer som hör varandra.
 
 **Relä.** Ett meddelande kan skickas via en mellanstation om du inte når mottagaren direkt. Formatet är `RELÄSIGNAL>MOTTAGARE>meddelande`.
 

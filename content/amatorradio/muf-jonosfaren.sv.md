@@ -20,7 +20,7 @@ När vi kör HF – alltså kortvåg, ungefär 1,8 till 30 MHz – kan radiovåg
 
 Jonosfären är den del av den övre atmosfären där solen slår loss elektroner från gaserna, så att luften blir elektriskt ledande. Det är den ledande luften som kan böja av en radiovåg tillbaka mot jorden. Utan den böjningen skulle HF-vågen bara fortsätta ut i rymden.
 
-Man talar oftast om fyra skikt, efter ungefärlig höjd:
+Man pratar oftast om fyra skikt, efter ungefärlig höjd:
 
 **D-skiktet**, ungefär 60–90 km upp, finns i stort sett bara på dagen. Det absorberar lägre HF-frekvenser – särskilt 160 meter, 80 meter och delvis 40 meter – så att längre förbindelser på de banden blir svåra medan solen står högt. När solen går ner rekombinerar elektronerna snabbt och D-skiktet försvinner nästan helt. Det är en viktig anledning till att 80 och 40 meter vaknar till liv på kvällen.
 

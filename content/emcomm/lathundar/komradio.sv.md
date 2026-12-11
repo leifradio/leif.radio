@@ -129,7 +129,7 @@ Rakel får bara användas av den behöriga användarkrets som har uppgifter inom
 
 **Batterier.** Extra batterier är viktigare än extra radioapparater. Ett batterifack för AA-celler är bra när det inte går att ladda. Ladda innan ett avbrott, slösa inte på sändning i onödan, och räkna med att en radio som står och lyssnar dygnet runt tar slut snabbare än man tror. Ett enkelt schema (avstängd mellan lyssningspass) räcker ofta längre.
 
-**Trafikvana.** Lyssna först. Håll PTT inne ett kort ögonblick innan du talar, och släpp när du är klar så att den andra kan svara. Anropa tydligt, till exempel: "Evalena, här är Leif, kom." Håll meddelanden korta och konkreta: var du är, hur du mår, vad du behöver, när du lyssnar nästa gång. Säg namn och platser tydligt, gärna två gånger om det är viktigt. "Uppfattat" räcker som bekräftelse. Avsluta så att den andra vet att du är klar.
+**Trafikvana.** Lyssna först. Håll PTT inne ett kort ögonblick innan du pratar, och släpp när du är klar så att den andra kan svara. Anropa tydligt, till exempel: "Evalena, här är Leif, kom." Håll meddelanden korta och konkreta: var du är, hur du mår, vad du behöver, när du lyssnar nästa gång. Säg namn och platser tydligt, gärna två gånger om det är viktigt. "Uppfattat" räcker som bekräftelse. Avsluta så att den andra vet att du är klar.
 
 **Integritet.** Allt som sägs kan höras av andra. Skicka inte uppgifter som inte tål att bli offentliga: exakta larmuppgifter om tredje person, dörrkoder, och liknande. Subton, digital "privacy" och smutskod på billiga radior är inte kryptering.
 
