@@ -88,6 +88,11 @@
   parent = "emcomm"
   weight = 5
 [[main]]
+  name = "Chatt"
+  pageRef = "emcomm/chatt"
+  parent = "emcomm"
+  weight = 7
+[[main]]
   name = "Lathundar"
   pageRef = "emcomm/lathundar"
   parent = "emcomm"
