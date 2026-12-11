@@ -93,6 +93,11 @@
   parent = "emcomm"
   weight = 7
 [[main]]
+  name = "Handheld radio"
+  pageRef = "emcomm/lathundar/komradio"
+  parent = "emcomm"
+  weight = 8
+[[main]]
   name = "Quick guides"
   pageRef = "emcomm/lathundar"
   parent = "emcomm"

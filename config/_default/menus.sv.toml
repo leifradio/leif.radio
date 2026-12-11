@@ -93,6 +93,11 @@
   parent = "emcomm"
   weight = 7
 [[main]]
+  name = "Komradio"
+  pageRef = "emcomm/lathundar/komradio"
+  parent = "emcomm"
+  weight = 8
+[[main]]
   name = "Lathundar"
   pageRef = "emcomm/lathundar"
   parent = "emcomm"
