@@ -8,6 +8,27 @@
 # video steps through several speeds. Both can be inferred from the title.
 
 videos:
+  - id: qNHhRfvnRcA
+    date: 2026-12-11
+    title: "THE CROSSWORD AT THE CORNER CAFE (30 WPM)"
+    category: morsenovell
+    lang: en
+    wpm: 30
+    length: 4:23
+  - id: PhFRsSCH7GA
+    date: 2026-12-11
+    title: "THE CROSSWORD AT THE CORNER CAFE"
+    category: morsenovell
+    lang: en
+    wpm: 25
+    length: 5:15
+  - id: CZoBskpPeoA
+    date: 2026-12-11
+    title: "LUCIAMORGONEN (svenska, 20 WPM)"
+    category: morsenovell
+    lang: sv
+    wpm: 20
+    length: 5:58
   - id: pxZzVbZcoCE
     date: 2026-12-10
     title: "THE KEEPER OF THE CANAL LOCK (30 WPM)"
