@@ -31,105 +31,105 @@ videos:
     length: 6:12
   - id: qNHhRfvnRcA
     date: 2026-12-11
-    title: "THE CROSSWORD AT THE CORNER CAFE (30 WPM)"
+    title: "The Crossword at the Corner Cafe (30 WPM)"
     category: morsenovell
     lang: en
     wpm: 30
     length: 4:23
   - id: PhFRsSCH7GA
     date: 2026-12-11
-    title: "THE CROSSWORD AT THE CORNER CAFE"
+    title: "The Crossword at the Corner Cafe"
     category: morsenovell
     lang: en
     wpm: 25
     length: 5:15
   - id: CZoBskpPeoA
     date: 2026-12-11
-    title: "LUCIAMORGONEN (svenska, 20 WPM)"
+    title: "Luciamorgonen (svenska, 20 WPM)"
     category: morsenovell
     lang: sv
     wpm: 20
     length: 5:58
   - id: pxZzVbZcoCE
     date: 2026-12-10
-    title: "THE KEEPER OF THE CANAL LOCK (30 WPM)"
+    title: "The Keeper of the Canal Lock (30 WPM)"
     category: morsenovell
     lang: en
     wpm: 30
     length: 4:06
   - id: Y5uizBFtzMg
     date: 2026-12-10
-    title: "THE KEEPER OF THE CANAL LOCK"
+    title: "The Keeper of the Canal Lock"
     category: morsenovell
     lang: en
     wpm: 25
     length: 4:55
   - id: uK2tCnHnZnY
     date: 2026-12-10
-    title: "BIBLIOTEKSBUSSEN (svenska, 20 WPM)"
+    title: "Biblioteksbussen (svenska, 20 WPM)"
     category: morsenovell
     lang: sv
     wpm: 20
     length: 5:55
   - id: b4PtVq8LFcM
     date: 2026-12-09
-    title: "THE BAKER ON HARBOR STREET (30 WPM)"
+    title: "The Baker on Harbor Street (30 WPM)"
     category: morsenovell
     lang: en
     wpm: 30
     length: 4:48
   - id: 8q0zoGCU8ac
     date: 2026-12-09
-    title: "THE BAKER ON HARBOR STREET"
+    title: "The Baker on Harbor Street"
     category: morsenovell
     lang: en
     wpm: 25
     length: 5:46
   - id: jcjkXNbUDaU
     date: 2026-12-09
-    title: "STATIONEN I SKOGEN (svenska, 20 WPM)"
+    title: "Stationen i skogen (svenska, 20 WPM)"
     category: morsenovell
     lang: sv
     wpm: 20
     length: 5:29
   - id: 2mu4MMUAK4s
     date: 2026-12-08
-    title: "THE BICYCLE ON THE BARN WALL (30 WPM)"
+    title: "The Bicycle on the Barn Wall (30 WPM)"
     category: morsenovell
     lang: en
     wpm: 30
     length: 4:16
   - id: hE7yhgFQPow
     date: 2026-12-08
-    title: "THE BICYCLE ON THE BARN WALL"
+    title: "The Bicycle on the Barn Wall"
     category: morsenovell
     lang: en
     wpm: 25
     length: 5:07
   - id: Qcg4eyfW5EQ
     date: 2026-12-08
-    title: "MORFARS RADIO (svenska, 20 WPM)"
+    title: "Morfars radio (svenska, 20 WPM)"
     category: morsenovell
     lang: sv
     wpm: 20
     length: 6:17
   - id: C7kUxtYnOQ8
     date: 2026-12-07
-    title: "THE RED SAIL (30 WPM)"
+    title: "The Red Sail (30 WPM)"
     category: morsenovell
     lang: en
     wpm: 30
     length: 4:20
   - id: utgMaHZF2bc
     date: 2026-12-07
-    title: "THE RED SAIL"
+    title: "The Red Sail"
     category: morsenovell
     lang: en
     wpm: 25
     length: 5:11
   - id: yngRX4JtnqE
     date: 2026-12-07
-    title: "FÅGELBORDET (svenska, 20 WPM)"
+    title: "Fågelbordet (svenska, 20 WPM)"
     category: morsenovell
     lang: sv
     wpm: 20
@@ -171,7 +171,7 @@ videos:
     length: 5:13
   - id: NB2zrGZgQK8
     date: 2026-12-05
-    title: "Lyktan vid vägen (20 WPM)"
+    title: "Lyktan vid vägen (svenska, 20 WPM)"
     category: morsenovell
     lang: sv
     wpm: 20
@@ -248,7 +248,7 @@ videos:
     length: 5:10
   - id: GHOG8HzHjTA
     date: 2026-11-24
-    title: "THE ICE FISHERMAN"
+    title: "The Ice Fisherman"
     category: morsenovell
     lang: en
     wpm: 25
@@ -262,14 +262,14 @@ videos:
     length: 4:40
   - id: N5UN9y5TnyE
     date: 2026-11-22
-    title: "THE BLIND SLED DOG"
+    title: "The Blind Sled Dog"
     category: morsenovell
     lang: en
     wpm: 25
     length: 5:08
   - id: ewAUGsq1osI
     date: 2026-11-21
-    title: "THE LIGHTHOUSE CAT"
+    title: "The Lighthouse Cat"
     category: morsenovell
     lang: en
     wpm: 25
