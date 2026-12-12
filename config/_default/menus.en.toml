@@ -98,6 +98,11 @@
   parent = "emcomm"
   weight = 8
 [[main]]
+  name = "Backup power"
+  pageRef = "emcomm/reservkraft"
+  parent = "emcomm"
+  weight = 9
+[[main]]
   name = "Quick guides"
   pageRef = "emcomm/lathundar"
   parent = "emcomm"
