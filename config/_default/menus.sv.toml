@@ -103,10 +103,25 @@
   parent = "emcomm"
   weight = 9
 [[main]]
+  name = "NVIS"
+  pageRef = "emcomm/nvis"
+  parent = "emcomm"
+  weight = 10
+[[main]]
+  name = "Frekvenser"
+  pageRef = "emcomm/frekvenser"
+  parent = "emcomm"
+  weight = 11
+[[main]]
+  name = "Familj och grannar"
+  pageRef = "emcomm/familj"
+  parent = "emcomm"
+  weight = 12
+[[main]]
   name = "Lathundar"
   pageRef = "emcomm/lathundar"
   parent = "emcomm"
-  weight = 10
+  weight = 13
 
 [[main]]
   name = "Kalender"
