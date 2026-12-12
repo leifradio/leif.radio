@@ -174,7 +174,10 @@ html:has(.home-with-notiser) { scrollbar-gutter: stable; }
      while the browser has not yet parsed the <aside> (no sideways shift on arrival). */
   .home-with-notiser {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) 16.25rem;
+    /* Main column = content width (663 px) when there is room, otherwise the space left
+       beside a 16.25rem notiser column + 1.75rem gutter. The notiser column takes the rest,
+       so the gutter between content and notiser stays 1.75rem and its right edge stays at the page edge. */
+    grid-template-columns: min(663px, calc(100% - 16.25rem - 1.75rem)) minmax(0, 1fr);
     align-items: start;
     column-gap: 1.75rem;
     row-gap: 1.75rem;
@@ -184,7 +187,8 @@ html:has(.home-with-notiser) { scrollbar-gutter: stable; }
   }
   .home-notiser {
     flex: 0 0 16.25rem;
-    width: 16.25rem;
+    width: 100%;
+    min-width: 16.25rem;
     position: sticky;
     top: 1.25rem;
     /* Match the intro: header py-1 + headline mt-4 + text-xl half-leading. */
