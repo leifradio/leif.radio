@@ -1,0 +1,110 @@
++++
+title = "Backup power"
+url = "/en/emcomm/backup-power/"
+description = "Backup power for amateur radio: power draw, energy budget, LiFePO4 batteries, solar, connectors, generators and rules of thumb for emergency communications."
+weight = 9
+showDate = false
+showAuthor = false
+showReadingTime = false
+showPagination = false
+showDateUpdated = false
+showHero = false
++++
+
+A radio that runs on 12 V can keep working when the power grid and mobile networks are down. That is one of the reasons radio amateurs have a place in crisis preparedness. But it requires the power supply to be thought through and tested in advance. This page collects what I think is good to know about backup power for amateur radio. For how to communicate once you are on the air, see the [Email](/en/emcomm/email/) and [Chat](/en/emcomm/chat/) pages.
+
+## Why backup power?
+
+During a prolonged power outage, most things that depend on electricity stop working, and after a while so do mobile networks and the internet. A portable or home-built radio station powered from a battery is then independent of the grid. QRP radios draw little current, so a modest battery lasts a long time. That makes it possible to send messages, listen for information and stay in touch when other things do not work.
+
+## Power draw
+
+How long a battery lasts depends on how much the equipment draws, and there is a big difference between receiving and transmitting. Here are the manufacturers' own figures for some of my radios:
+
+| Radio | Receive | Transmit |
+| --- | --- | --- |
+| Elecraft KX2 | 150 mA typical (backlight and preamp off, no signal), as low as 135 mA | 1–2 A typical |
+| Icom IC-705 (13.8 V) | 0.3 A standby, 0.5 A at max audio (typical) | less than 3 A at 10 W |
+| Lab599 TX-500MP | up to 100 mA (with backlight, no preamp, no signal) | 1–3 A |
+| Kenwood TH-D75 (13.8 V) | 155 mA with squelch closed, 260 mA at rated audio output | 1.4 A on high power (5 W) |
+
+The manufacturers measure under different conditions, so the figures cannot be compared exactly with each other. As a rule of thumb, the QRP radios draw about 0.1–0.5 A on receive and about 1–3 A when transmitting at 10 W.
+
+A 100 W station draws considerably more. FlexRadio states for the FLEX-8000 series that 13.8 V at 25 A is required to transmit at full power (100 W nominal), and recommends a power supply capable of at least 25 A continuous. For a rough energy budget you can count on the order of 20 A on transmit, but that is an estimate and not a manufacturer figure.
+
+Do not forget what sits around the radio: computer, modem, lighting and chargers also draw current.
+
+## Energy budget
+
+A simple example for a QRP station. I assume 0.3 A on receive and 2.5 A on transmit, and that the radio is used 8 hours per day. The figures are chosen as examples within the ranges above.
+
+The average consumption is calculated as:
+
+*average current = share transmitting × transmit current + share receiving × receive current*
+
+| Transmit/receive ratio | Calculation | Average current | Per day (8 h) | 20 Ah lasts |
+| --- | --- | --- | --- | --- |
+| 1:4 (20 % transmitting) | 0.2 × 2.5 + 0.8 × 0.3 | 0.74 A | 5.9 Ah | about 27 h of use, just over 3 days |
+| 1:9 (10 % transmitting) | 0.1 × 2.5 + 0.9 × 0.3 | 0.52 A | 4.2 Ah | about 38 h of use, almost 5 days |
+
+Example of how long the battery lasts at 1:4: 20 Ah / 0.74 A ≈ 27 hours, and 27 / 8 ≈ 3.4 days with 8 hours of use per day.
+
+Allow for a margin. The battery's usable capacity, cold, age and other equipment mean that in practice it will be less. In a CW QSO you transmit about half the time during the contact itself, so the ratio depends a lot on how you operate.
+
+## Batteries
+
+**Why LiFePO4.** Lithium iron phosphate batteries (LiFePO4) are light in relation to their capacity and keep a steady voltage during discharge. Many have a built-in protection system (BMS) that protects against overcharging, deep discharge and short circuits. Check what applies to your particular battery.
+
+**Charging.** Use a charger intended for LiFePO4. Do not charge a standard LiFePO4 battery when it is colder than 0 °C. The battery's protection system usually stops charging until the cells have warmed up, but bring the battery indoors first.
+
+**Storage.** Store the battery dry and disconnected from loads and chargers. For long-term storage, about half charge is often recommended, with checking and charging every few months. Follow the manufacturer's instructions.
+
+**Fuses.** Put a fuse close to the battery, in the positive lead. The fuse protects the cable if there is a short circuit further along the installation.
+
+## Solar
+
+A 50–100 W solar panel with a charge controller can keep the battery charged over a longer period without mains power. An MPPT controller makes better use of the panel than simpler controllers, especially when the light varies.
+
+In the Swedish winter it is realistic to expect little. The days are short, the sun is low and the panel may be covered in snow. Solar is a good complement, but do not count on it alone keeping the station running in the middle of winter. Have enough battery capacity and another way to charge.
+
+## Connectors and distribution
+
+Anderson Powerpole is a common standard for 12 V in amateur radio. Red is used for positive and black for negative. If all cables and devices have the same connector and the same polarity, it is quick to reconnect, and you do not have to look for adapters when you are in a hurry.
+
+A distribution box with fuses and several outputs makes it easy to connect radio, charger and accessories in an orderly way.
+
+## Generator or car
+
+A generator can charge the batteries or power a power supply during a long outage. Cheap inverter generators can, however, cause interference on HF, especially on the lower bands. A mains filter at the generator outlet and distance between the generator and the antenna can help. Test in advance how much interference your generator causes.
+
+The car can also be used as a power source, but keep in mind that a starter battery is not made to be deeply discharged, and that the engine should not run in an enclosed space. Follow the instructions for the car and the battery.
+
+## Internal batteries
+
+Several portable radios can run from their own battery:
+
+- **IC-705:** the BP-272 battery is a lithium-ion battery of 7.4 V and 2000 mAh (typical). On battery the radio gives at most 5 W, and Icom states about 3 hours of operating time at a transmit/receive/standby ratio of 1:1:8.
+- **KX2:** the internal KXBT2 battery is a lithium-ion battery of 11 V and 2.6 Ah, and Elecraft states up to 8 hours of typical use.
+- **TH-D75:** the KNB-75LA battery is a lithium-ion battery of 7.4 V and 1820 mAh. Kenwood states about 6 hours of operating time on high power.
+
+The internal batteries are convenient but have limited capacity. For longer operation an external battery is needed.
+
+## Rules of thumb
+
+- **Test the whole chain.** Turn off the mains a few times a year and run the radio on backup power, from battery to antenna. That is when you notice what is missing.
+- **Keep the batteries charged.** An empty battery does not help when it is needed.
+- **Keep a checklist.** Write down what is included, where it is and how it is connected, so that it can be used even when things are stressful.
+
+## See also
+
+- [Email](/en/emcomm/email/) – email over radio with Winlink
+- [Chat](/en/emcomm/chat/) – JS8Call and VarAC
+- [Quick guides](/en/emcomm/quick-guides/)
+
+## Sources
+
+- [Elecraft KX2](https://elecraft.com/products/kx2-ssb-cw-data-80-10-m-transceiver)
+- [Icom IC-705 brochure (PDF)](https://www.icomeurope.com/wp-content/uploads/2020/08/IC-705_BRO_ENG_A4_20200731.pdf)
+- [Lab599 TX-500MP manual (PDF)](https://downloads.lab599.com/TX500MP/Lab599-TX500MP-User-Manual-EN.pdf)
+- [Kenwood TH-D75A specifications](https://www.kenwood.com/usa/com/amateur/th-d75a/spec.html)
+- [FlexRadio FLEX-8000 hardware reference manual (PDF)](https://edge.flexradio.com/www/offload/20241127074719/FLEX-8000-Hardware-Reference-Manual-v1.0.pdf)
