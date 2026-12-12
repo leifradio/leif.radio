@@ -25,6 +25,8 @@ På högre band, som 20 meter, går signalen upp i en flackare vinkel och landar
 
 Jag räknar försiktigt med några hundra kilometer och hoppas inte på mer. Hur långt det räcker en viss dag beror på frekvens, tid på dygnet, solaktivitet och antenn.
 
+{{< figure src="/img/nvis-karta-sv.svg" alt="Karta över Sverige med tre ringar runt Borlänge på 150, 300 och 500 km: sämre, normalt och bra läge för NVIS" >}}
+
 Avstånden nedan är fågelvägen från Borlänge:
 
 | Ort | Avstånd från Borlänge (ungefär) |

@@ -25,6 +25,8 @@ On higher bands such as 20 metres the signal leaves at a flatter angle and lands
 
 I count cautiously on a few hundred kilometres and do not hope for more. How far it reaches on a given day depends on frequency, time of day, solar activity and antenna.
 
+{{< figure src="/img/nvis-karta-en.svg" alt="Map of Sweden with three rings around Borlänge at 150, 300 and 500 km: poor, normal and good conditions for NVIS" >}}
+
 The distances below are as the crow flies from Borlänge:
 
 | Place | Distance from Borlänge (approx.) |
