@@ -10,6 +10,6 @@ alt = "Utsikt från Gimsklack, Dalarna"
 
 I lördags tog jag med mig radion upp på Gimsklack i Dalarna. Härlig utsikt!
 
-Jag provade TX500MP:n med en Chameleon CHA Feather-antenn och fick in många signaler från hela Europa. Jag hade lite för dåligt med kläder och kylan gjorde att jag inte testade några QSO, men [Reverse Beacon Network (RBN)](https://www.reversebeacon.net/) visade att jag nådde ut bra på 20 meter.
+Jag provade TX-500MP:n med en Chameleon CHA Feather-antenn och fick in många signaler från hela Europa. Jag hade lite för dåligt med kläder och kylan gjorde att jag inte försökte köra några QSO, men [Reverse Beacon Network (RBN)](https://www.reversebeacon.net/) visade att jag nådde ut bra på 20 meter.
 
 73 de SM4T
