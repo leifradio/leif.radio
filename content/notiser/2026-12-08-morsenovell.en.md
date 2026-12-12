@@ -5,4 +5,4 @@ notis_type = "youtube"
 link = "https://youtu.be/hE7yhgFQPow"
 +++
 
-THE BICYCLE ON THE BARN WALL, with an extra word space.
+The Bicycle on the Barn Wall, with an extra word space.

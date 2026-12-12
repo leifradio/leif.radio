@@ -5,4 +5,4 @@ notis_type = "youtube"
 link = "https://youtu.be/Y5uizBFtzMg"
 +++
 
-THE KEEPER OF THE CANAL LOCK, med extra ordmellanrum.
+The Keeper of the Canal Lock, med extra ordmellanrum.

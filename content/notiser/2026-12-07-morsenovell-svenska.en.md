@@ -5,4 +5,4 @@ notis_type = "youtube"
 link = "https://youtu.be/yngRX4JtnqE"
 +++
 
-FÅGELBORDET, with an extra word space.
+Fågelbordet, with an extra word space.

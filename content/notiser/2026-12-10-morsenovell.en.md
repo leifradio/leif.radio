@@ -5,4 +5,4 @@ notis_type = "youtube"
 link = "https://youtu.be/Y5uizBFtzMg"
 +++
 
-THE KEEPER OF THE CANAL LOCK, with an extra word space.
+The Keeper of the Canal Lock, with an extra word space.

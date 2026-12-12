@@ -5,4 +5,4 @@ notis_type = "youtube"
 link = "https://youtu.be/uK2tCnHnZnY"
 +++
 
-BIBLIOTEKSBUSSEN, with an extra word space.
+Biblioteksbussen, with an extra word space.

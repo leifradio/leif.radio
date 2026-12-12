@@ -5,4 +5,4 @@ notis_type = "youtube"
 link = "https://youtu.be/yngRX4JtnqE"
 +++
 
-FÅGELBORDET, med extra ordmellanrum.
+Fågelbordet, med extra ordmellanrum.

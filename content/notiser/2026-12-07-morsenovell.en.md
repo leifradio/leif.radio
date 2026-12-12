@@ -5,4 +5,4 @@ notis_type = "youtube"
 link = "https://youtu.be/utgMaHZF2bc"
 +++
 
-THE RED SAIL, with an extra word space.
+The Red Sail, with an extra word space.

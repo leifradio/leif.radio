@@ -5,4 +5,4 @@ notis_type = "youtube"
 link = "https://youtu.be/2mu4MMUAK4s"
 +++
 
-THE BICYCLE ON THE BARN WALL, med extra ordmellanrum.
+The Bicycle on the Barn Wall, med extra ordmellanrum.

@@ -5,4 +5,4 @@ notis_type = "youtube"
 link = "https://youtu.be/uK2tCnHnZnY"
 +++
 
-BIBLIOTEKSBUSSEN, med extra ordmellanrum.
+Biblioteksbussen, med extra ordmellanrum.
