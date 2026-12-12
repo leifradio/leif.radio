@@ -6,4 +6,7 @@
   <figure class="reservkraft-meter">
     <img src="{{ (.Get "right") | relURL }}" alt="{{ .Get "rightAlt" }}" loading="eager" />
   </figure>
+  {{- with .Get "caption" }}
+  <p class="reservkraft-caption">{{ . | markdownify }}</p>
+  {{- end }}
 </div>

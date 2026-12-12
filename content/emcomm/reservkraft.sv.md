@@ -11,7 +11,7 @@ showDateUpdated = false
 showHero = false
 +++
 
-{{< reservkraft-meters left="/img/matare-sv.svg" leftAlt="Reservkraftmätare med nålen på 30 dagar" right="/img/matare-mat-sv.svg" rightAlt="Mat- och vattenmätare med nålen på 22 dagar" >}}
+{{< reservkraft-meters left="/img/matare-sv.svg" leftAlt="Reservkraftmätare med nålen på 30 dagar" right="/img/matare-mat-sv.svg" rightAlt="Mat- och vattenmätare med nålen på 22 dagar" caption="Min egen beredskap just nu: reservkraft för cirka 30 dagar och mat och vatten för cirka 22 dagar." >}}
 
 En radio som går på 12 V kan fortsätta fungera när elnätet och mobilnäten ligger nere. Det är en av anledningarna till att radioamatörer har en plats i krisberedskapen. Men det förutsätter att strömförsörjningen är genomtänkt och testad i förväg. Den här sidan samlar det jag tycker är bra att veta om reservkraft för amatörradio. För hur man sedan kommunicerar finns sidorna [E-post](/krissamband/epost/) och [Chatt](/krissamband/chatt/).
 
