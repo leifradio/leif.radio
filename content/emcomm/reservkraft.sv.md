@@ -101,6 +101,30 @@ De interna batterierna är smidiga, men har begränsad kapacitet. För längre d
 
 En grov jämförelse med energibudgeten ovan: fyra batterier på 100 Ah blir nominellt 400 Ah hemma. Jämfört med QRP-exemplet på ungefär 4–6 Ah per dag är det mycket marginal. Det är en grov räkning som inte tar hänsyn till användbar kapacitet, andra förbrukare eller hur mycket solcellerna och elverken hinner ladda.
 
+### Hur länge räcker mina batterier?
+
+Här räknar jag på hur länge batterierna räcker med ungefär 2 timmars radio per dag, utan någon uppladdning. Det är värsta fallet, när det varken finns sol eller elverk.
+
+**Antaganden**
+
+- **Användbar kapacitet:** 90 % av den nominella för LiFePO4. Hemma blir det 0,9 × 400 = 360 Ah, portabelt 0,9 × 150 = 135 Ah.
+- **Sändning och mottagning:** samma förhållande som i exemplet ovan, 1:4 (20 % sändning) och 1:9 (10 % sändning). Medelströmmen räknas på samma sätt.
+- **Hemma:** min FlexRadio FLEX-8400, alltså en station på 100 W. Jag räknar med ungefär 20 A vid sändning (uppskattningen ovan) och ungefär 2 A vid mottagning. Mottagningsströmmen är en uppskattning, eftersom jag inte har hittat någon tillverkarsiffra för den. FlexRadio styrs med en dator, så jag räknar också med dator och tillbehör på ungefär 30 W i snitt under de 2 timmarna, vilket motsvarar ungefär 2,5 A vid 12 V.
+- **Portabelt:** TX-500MP med 0,1 A vid mottagning och 2,5 A vid sändning med 10 W. Till det en laptop på ungefär 30 W i snitt, alltså ungefär 2,5 A vid 12 V, via en DC-adapter. Drivs laptopen på 230 V via en växelriktare tillkommer växelriktarens förluster.
+
+| Uppställning | Förhållande | Medelström | Per dag (2 h) | Användbart | Räcker |
+| --- | --- | --- | --- | --- | --- |
+| Hemma, FLEX-8400 + dator | 1:4 | 5,6 + 2,5 = 8,1 A | 16,2 Ah | 360 Ah | ca 22 dagar (ca 3 veckor) |
+| Hemma, FLEX-8400 + dator | 1:9 | 3,8 + 2,5 = 6,3 A | 12,6 Ah | 360 Ah | ca 29 dagar (ca 4 veckor) |
+| Portabelt, TX-500MP + laptop | 1:4 | 0,58 + 2,5 = 3,1 A | 6,2 Ah | 135 Ah | ca 22 dagar (ca 3 veckor) |
+| Portabelt, TX-500MP + laptop | 1:9 | 0,34 + 2,5 = 2,8 A | 5,7 Ah | 135 Ah | ca 24 dagar (drygt 3 veckor) |
+
+**Hemma, beräkning vid 1:4:** radion drar i medel 0,2 × 20 + 0,8 × 2 = 5,6 A. Med datorn blir det 5,6 + 2,5 = 8,1 A, och på 2 timmar 8,1 × 2 = 16,2 Ah per dag. Då räcker batterierna 360 / 16,2 ≈ 22 dagar.
+
+**Portabelt, beräkning vid 1:4:** radion drar i medel 0,2 × 2,5 + 0,8 × 0,1 = 0,58 A. Med laptopen blir det 0,58 + 2,5 ≈ 3,1 A, och på 2 timmar ungefär 6,2 Ah per dag. Då räcker batterierna 135 / 6,2 ≈ 22 dagar. Laptopen står för ungefär 80 % av förbrukningen (2,5 av 3,1 A), så det är den som avgör hur länge det räcker portabelt.
+
+Om man bara räknar med 80 % användbar kapacitet blir det ungefär 10 % kortare tid, alltså runt 20 dagar i stället för 22. Med solcellerna och elverken räcker det längre, så länge de hinner ladda mer än det som används. Tänk också på att batterierna kan behövas till annat än radion, till exempel belysning, och att det blir mindre vid kyla.
+
 ## Tumregler
 
 - **Testa hela kedjan.** Stäng av strömmen några gånger om året och kör radion på reservkraft, från batteri till antenn. Då märker du vad som saknas.

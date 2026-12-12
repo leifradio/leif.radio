@@ -101,6 +101,30 @@ The internal batteries are convenient but have limited capacity. For longer oper
 
 A rough comparison with the energy budget above: four 100 Ah batteries make 400 Ah nominal at home. Compared with the QRP example of about 4–6 Ah per day, that is a lot of margin. It is a rough calculation that does not take into account usable capacity, other loads, or how much the solar panels and generators manage to charge.
 
+### How long do my batteries last?
+
+Here I calculate how long the batteries last with about 2 hours of radio per day, without any recharging. This is the worst case, with neither sun nor a generator.
+
+**Assumptions**
+
+- **Usable capacity:** 90% of nominal for LiFePO4. At home that is 0.9 × 400 = 360 Ah, and portable 0.9 × 150 = 135 Ah.
+- **Transmit and receive:** the same ratio as in the example above, 1:4 (20% transmit) and 1:9 (10% transmit). The average current is calculated the same way.
+- **At home:** my FlexRadio FLEX-8400, a 100 W station. I count on about 20 A on transmit (the estimate above) and about 2 A on receive. The receive current is an estimate, because I have not found a manufacturer figure for it. The FlexRadio is controlled from a computer, so I also count a computer and accessories at about 30 W on average during the 2 hours, which corresponds to about 2.5 A at 12 V.
+- **Portable:** the TX-500MP with 0.1 A on receive and 2.5 A on transmit at 10 W. In addition, a laptop at about 30 W on average, or about 2.5 A at 12 V, through a DC adapter. If the laptop runs on 230 V through an inverter, the inverter losses come on top of that.
+
+| Setup | Ratio | Average current | Per day (2 h) | Usable | Lasts |
+| --- | --- | --- | --- | --- | --- |
+| Home, FLEX-8400 + computer | 1:4 | 5.6 + 2.5 = 8.1 A | 16.2 Ah | 360 Ah | about 22 days (about 3 weeks) |
+| Home, FLEX-8400 + computer | 1:9 | 3.8 + 2.5 = 6.3 A | 12.6 Ah | 360 Ah | about 29 days (about 4 weeks) |
+| Portable, TX-500MP + laptop | 1:4 | 0.58 + 2.5 = 3.1 A | 6.2 Ah | 135 Ah | about 22 days (about 3 weeks) |
+| Portable, TX-500MP + laptop | 1:9 | 0.34 + 2.5 = 2.8 A | 5.7 Ah | 135 Ah | about 24 days (just over 3 weeks) |
+
+**At home, calculation at 1:4:** the radio draws 0.2 × 20 + 0.8 × 2 = 5.6 A on average. With the computer that is 5.6 + 2.5 = 8.1 A, and over 2 hours 8.1 × 2 = 16.2 Ah per day. The batteries then last 360 / 16.2 ≈ 22 days.
+
+**Portable, calculation at 1:4:** the radio draws 0.2 × 2.5 + 0.8 × 0.1 = 0.58 A on average. With the laptop that is 0.58 + 2.5 ≈ 3.1 A, and over 2 hours about 6.2 Ah per day. The batteries then last 135 / 6.2 ≈ 22 days. The laptop accounts for about 80% of the consumption (2.5 of 3.1 A), so it is what decides how long things last portable.
+
+If you only count on 80% usable capacity, the time is about 10% shorter, around 20 days instead of 22. With the solar panels and the generators it lasts longer, as long as they manage to charge more than is used. Also keep in mind that the batteries may be needed for other things than the radio, such as lighting, and that cold reduces the capacity.
+
 ## Rules of thumb
 
 - **Test the whole chain.** Turn off the mains a few times a year and run the radio on backup power, from battery to antenna. That is when you notice what is missing.
