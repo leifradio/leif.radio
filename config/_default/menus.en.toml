@@ -72,12 +72,12 @@
   weight = 10
 
 [[main]]
-  name = "EmComm"
+  name = "Preparedness"
   pageRef = "emcomm"
   identifier = "emcomm"
   weight = 38
 [[main]]
-  name = "Overview"
+  name = "EmComm"
   pageRef = "emcomm"
   parent = "emcomm"
   identifier = "emcomm-overview"

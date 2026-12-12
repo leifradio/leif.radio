@@ -1,6 +1,7 @@
 +++
 title = "Email"
-url = "/en/emcomm/email/"
+url = "/en/preparedness/email/"
+aliases = ["/emcomm/email/"]
 description = "How to send and receive email over amateur radio with Winlink: account, software, connection modes, gateways, peer-to-peer and rules."
 weight = 5
 showDate = false
@@ -11,7 +12,7 @@ showDateUpdated = false
 showHero = false
 +++
 
-With Winlink you can send and receive email-like messages over amateur radio, even when you have no internet connection yourself. This page is an introduction to how it works and how to get started. For how I connect my own equipment there are more detailed [quick guides](/en/emcomm/quick-guides/).
+With Winlink you can send and receive email-like messages over amateur radio, even when you have no internet connection yourself. This page is an introduction to how it works and how to get started. For how I connect my own equipment there are more detailed [quick guides](/en/preparedness/quick-guides/).
 
 ## What is Winlink?
 
@@ -90,7 +91,7 @@ According to [Winlink's terms and conditions](https://winlink.org/terms_conditio
 
 Winlink works best when you have used it before. **Winlink Wednesday** is a weekly exercise where you check in by sending a Winlink message over radio. Check-ins are accepted from Tuesday 12:00 UTC to Thursday 12:00 UTC, and the message must go over radio, not via Telnet. Dates are in the [calendar](/en/calendar/), and information and the check-in format are on [winlinkwednesday.net](https://winlinkwednesday.net/).
 
-More practical instructions are under [Quick guides](/en/emcomm/quick-guides/), including [Winlink on FlexRadio](/en/emcomm/quick-guides/winlink-flexradio/) and [Winlink with TX-500MP and LiNK500MP](/en/emcomm/quick-guides/winlink-tx500mp/).
+More practical instructions are under [Quick guides](/en/preparedness/quick-guides/), including [Winlink on FlexRadio](/en/preparedness/quick-guides/winlink-flexradio/) and [Winlink with TX-500MP and LiNK500MP](/en/preparedness/quick-guides/winlink-tx500mp/).
 
 ## Sources
 

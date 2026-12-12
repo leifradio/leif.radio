@@ -1,7 +1,7 @@
 {{- /*
   Page title for <title>, og:title and JSON-LD.
   Tag pages get a prefix ("Taggen: Krissamband" / "Tag: CW") so they never
-  share a title with a section of the same name (/krissamband/, /en/cw/).
+  share a title with a section of the same name (/krisberedskap/, /en/cw/).
 */ -}}
 {{- $t := .Title | plainify | emojify -}}
 {{- if and (eq .Kind "term") (eq .Data.Plural "tags") -}}

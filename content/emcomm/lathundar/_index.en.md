@@ -1,6 +1,7 @@
 +++
 title = "Quick guides"
-url = "/en/emcomm/quick-guides/"
+url = "/en/preparedness/quick-guides/"
+aliases = ["/emcomm/quick-guides/"]
 description = "Short guides for emergency communications: Winlink and VarAC, from home with FlexRadio and portable with the TX-500MP, plus local handheld radio."
 showDate = false
 showAuthor = false

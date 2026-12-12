@@ -1,6 +1,7 @@
 +++
 title = "NVIS and local-area antennas"
-url = "/en/emcomm/nvis/"
+url = "/en/preparedness/nvis/"
+aliases = ["/emcomm/nvis/"]
 description = "How a low dipole on 80, 60 and 40 metres covers Dalarna and large parts of Sweden: what NVIS is, choosing a band by day and night, antenna height, practical antennas and tips for portable use."
 weight = 10
 showDate = false
@@ -13,7 +14,7 @@ showHero = false
 
 When mobile networks and the internet are down, DX is rarely what I need. What I need is a reliable link within Dalarna and to nearby parts of Sweden. Shortwave on the low bands suits that, with an antenna that radiates steeply upwards instead of towards the horizon. That is called NVIS. This page explains what it is, how I choose a band and how a simple, low antenna can be set up, especially when I am out portable with QRP, mostly on CW.
 
-The page goes with [Email](/en/emcomm/email/) and [Chat](/en/emcomm/chat/), which describe what you do over the link, with [Backup power](/en/emcomm/backup-power/), which covers the power, and with [Frequencies and listening schedule](/en/emcomm/frequencies/), which covers where and when to listen.
+The page goes with [Email](/en/preparedness/email/) and [Chat](/en/preparedness/chat/), which describe what you do over the link, with [Backup power](/en/preparedness/backup-power/), which covers the power, and with [Frequencies and listening schedule](/en/preparedness/frequencies/), which covers where and when to listen.
 
 ## What is NVIS?
 
@@ -66,7 +67,7 @@ The rule of thumb is 40 m by day and 80 m at night. At low solar activity, 160 m
 | Evening and night | 80 m (3.5–3.8 MHz) | The critical frequency falls, and 40 m may then pass over the local area. |
 | Winter night, low solar activity | 80 m, sometimes 160 m | The critical frequency can fall below 3.5 MHz. |
 
-Two IARU emergency frequencies sit on exactly these bands: 3,760 kHz on 80 m and 7,110 kHz on 40 m. See [Frequencies and listening schedule](/en/emcomm/frequencies/).
+Two IARU emergency frequencies sit on exactly these bands: 3,760 kHz on 80 m and 7,110 kHz on 40 m. See [Frequencies and listening schedule](/en/preparedness/frequencies/).
 
 ## Antenna height
 
@@ -98,17 +99,17 @@ I have the Chameleon NVIS, CHA LEFS4010, CHA LEFS8010 and CHA Feather, and they 
 - **Cut the antenna wire at home.** Use the table above as a start, cut a little long and trim on site. An inverted V comes out slightly shorter than a horizontal dipole.
 - **Get the centre up a few metres.** A fibreglass mast of about 6 m is enough to reach a good height. Trees, posts and fences also work.
 - **Keep the ends out of reach.** The ends of a low dipole are near the ground. It is a good idea to mark the ends so that nobody trips over them.
-- **Feed line and noise.** Lay the feed line so that it does not hang in the antenna, and preferably put a choke on the antenna side. Place the antenna away from houses and electronics. Noise is often what limits you on the low bands, so a quiet spot matters. Battery operation is often quieter than a mains supply, see [Backup power](/en/emcomm/backup-power/).
+- **Feed line and noise.** Lay the feed line so that it does not hang in the antenna, and preferably put a choke on the antenna side. Place the antenna away from houses and electronics. Noise is often what limits you on the low bands, so a quiet spot matters. Battery operation is often quieter than a mains supply, see [Backup power](/en/preparedness/backup-power/).
 - **QRP.** The figures above assume 100 W. With QRP I have less margin, so antenna height and a quiet spot matter more. CW with a narrow filter helps against the noise.
-- **Try it beforehand.** SSA's JS8Call and Winlink exercises on 7,110 kHz are a chance to hear how 40 m works within Sweden. SK5UM in Flen, about 170 km from Borlänge, is an example of a Winlink station within NVIS distance, see [Email](/en/emcomm/email/). Check the current gateway list before you count on it.
+- **Try it beforehand.** SSA's JS8Call and Winlink exercises on 7,110 kHz are a chance to hear how 40 m works within Sweden. SK5UM in Flen, about 170 km from Borlänge, is an example of a Winlink station within NVIS distance, see [Email](/en/preparedness/email/). Check the current gateway list before you count on it.
 
 ## See also
 
-- [Frequencies and listening schedule](/en/emcomm/frequencies/)
-- [Family and neighbours](/en/emcomm/family-and-neighbours/)
-- [Email](/en/emcomm/email/) and [Chat](/en/emcomm/chat/)
-- [Backup power](/en/emcomm/backup-power/)
-- [Handheld radio](/en/emcomm/quick-guides/komradio/)
+- [Frequencies and listening schedule](/en/preparedness/frequencies/)
+- [Family and neighbours](/en/preparedness/family-and-neighbours/)
+- [Email](/en/preparedness/email/) and [Chat](/en/preparedness/chat/)
+- [Backup power](/en/preparedness/backup-power/)
+- [Handheld radio](/en/preparedness/quick-guides/komradio/)
 - [MUF and the ionosphere](/en/about/ham-radio/muf-and-the-ionosphere/)
-- [Quick guides](/en/emcomm/quick-guides/)
-- [EmComm overview](/en/emcomm/)
+- [Quick guides](/en/preparedness/quick-guides/)
+- [EmComm overview](/en/preparedness/)

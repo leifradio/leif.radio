@@ -1,6 +1,7 @@
 +++
 title = "NVIS och antenner för närområdet"
-url = "/krissamband/nvis/"
+url = "/krisberedskap/nvis/"
+aliases = ["/krissamband/nvis/"]
 description = "Så täcker en låg dipol på 80, 60 och 40 meter Dalarna och stora delar av Sverige: vad NVIS är, val av band dag och natt, antennhöjd, praktiska antenner och tips för portabelt."
 weight = 10
 showDate = false
@@ -13,7 +14,7 @@ showHero = false
 
 När mobilnät och internet inte fungerar är det sällan DX jag behöver. Det jag behöver är en pålitlig förbindelse inom Dalarna och till närliggande delar av Sverige. För det passar kortvåg på de låga banden, med en antenn som strålar brant uppåt i stället för mot horisonten. Det kallas NVIS. Den här sidan förklarar vad det är, hur jag väljer band och hur en enkel, låg antenn kan sättas upp, särskilt när jag är ute portabelt med QRP och mest kör CW.
 
-Sidan hör ihop med [E-post](/krissamband/epost/) och [Chatt](/krissamband/chatt/), som beskriver vad man gör över förbindelsen, med [Reservkraft](/krissamband/reservkraft/), som beskriver strömmen, och med [Frekvenser och passningstider](/krissamband/frekvenser/), som beskriver var och när man lyssnar.
+Sidan hör ihop med [E-post](/krisberedskap/epost/) och [Chatt](/krisberedskap/chatt/), som beskriver vad man gör över förbindelsen, med [Reservkraft](/krisberedskap/reservkraft/), som beskriver strömmen, och med [Frekvenser och passningstider](/krisberedskap/frekvenser/), som beskriver var och när man lyssnar.
 
 ## Vad är NVIS?
 
@@ -66,7 +67,7 @@ Tumregeln är 40 m på dagen och 80 m på natten. Vid låg solaktivitet kan 160 
 | Kväll och natt | 80 m (3,5–3,8 MHz) | Kritiska frekvensen sjunker, 40 m kan då gå över huvudet på närområdet. |
 | Vinternatt, låg solaktivitet | 80 m, ibland 160 m | Kritiska frekvensen kan sjunka under 3,5 MHz. |
 
-Två IARU-frekvenser för nödtrafik ligger just på de här banden: 3 760 kHz på 80 m och 7 110 kHz på 40 m. Se [Frekvenser och passningstider](/krissamband/frekvenser/).
+Två IARU-frekvenser för nödtrafik ligger just på de här banden: 3 760 kHz på 80 m och 7 110 kHz på 40 m. Se [Frekvenser och passningstider](/krisberedskap/frekvenser/).
 
 ## Antennens höjd
 
@@ -98,17 +99,17 @@ Jag har Chameleon NVIS, CHA LEFS4010, CHA LEFS8010 och CHA Feather, och alla är
 - **Klipp antennwiren hemma.** Använd tabellen ovan som start, klipp lite för långt och trimma på plats. En inverted V blir något kortare än en vågrät dipol.
 - **Få upp centrum några meter.** En glasfibermast på ungefär 6 m räcker för att komma upp till en bra nivå. Träd, stolpar och staket fungerar också.
 - **Håll ändarna utom räckhåll.** Ändarna på en låg dipol sitter nära marken. Markera gärna ändarna så ingen snubblar på dem.
-- **Matning och brus.** Lägg matarkabeln så att den inte hänger i antennen, och sätt gärna en choke på antennsidan. Placera antennen bort från hus och elektronik. Brus är ofta det som begränsar på de låga banden, och det gäller att ha en tyst plats. Batteridrift är ofta tystare än nätaggregat, se [Reservkraft](/krissamband/reservkraft/).
+- **Matning och brus.** Lägg matarkabeln så att den inte hänger i antennen, och sätt gärna en choke på antennsidan. Placera antennen bort från hus och elektronik. Brus är ofta det som begränsar på de låga banden, och det gäller att ha en tyst plats. Batteridrift är ofta tystare än nätaggregat, se [Reservkraft](/krisberedskap/reservkraft/).
 - **QRP.** Siffrorna ovan räknas med 100 W. Med QRP har jag mindre marginal, så antennhöjd och tyst plats betyder mer. CW med smalt filter hjälper mot bruset.
-- **Prova i förväg.** SSA:s JS8Call- och Winlink-övningar på 7 110 kHz är ett tillfälle att höra hur 40 m fungerar inom Sverige. SK5UM i Flen, ungefär 170 km från Borlänge, är ett exempel på en Winlink-station inom NVIS-avstånd, se [E-post](/krissamband/epost/). Kontrollera aktuell gateway-lista innan du räknar med den.
+- **Prova i förväg.** SSA:s JS8Call- och Winlink-övningar på 7 110 kHz är ett tillfälle att höra hur 40 m fungerar inom Sverige. SK5UM i Flen, ungefär 170 km från Borlänge, är ett exempel på en Winlink-station inom NVIS-avstånd, se [E-post](/krisberedskap/epost/). Kontrollera aktuell gateway-lista innan du räknar med den.
 
 ## Se också
 
-- [Frekvenser och passningstider](/krissamband/frekvenser/)
-- [Familj och grannar](/krissamband/familj-och-grannar/)
-- [E-post](/krissamband/epost/) och [Chatt](/krissamband/chatt/)
-- [Reservkraft](/krissamband/reservkraft/)
-- [Komradio](/krissamband/lathundar/komradio/)
+- [Frekvenser och passningstider](/krisberedskap/frekvenser/)
+- [Familj och grannar](/krisberedskap/familj-och-grannar/)
+- [E-post](/krisberedskap/epost/) och [Chatt](/krisberedskap/chatt/)
+- [Reservkraft](/krisberedskap/reservkraft/)
+- [Komradio](/krisberedskap/lathundar/komradio/)
 - [MUF och jonosfären](/om/amatorradio/muf-och-jonosfaren/)
-- [Lathundar](/krissamband/lathundar/)
-- [Krissamband, översikt](/krissamband/)
+- [Lathundar](/krisberedskap/lathundar/)
+- [Krissamband, översikt](/krisberedskap/)

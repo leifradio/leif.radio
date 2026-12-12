@@ -72,12 +72,12 @@
   weight = 10
 
 [[main]]
-  name = "Krissamband"
+  name = "Krisberedskap"
   pageRef = "emcomm"
   identifier = "emcomm"
   weight = 38
 [[main]]
-  name = "Översikt"
+  name = "Krissamband"
   pageRef = "emcomm"
   parent = "emcomm"
   identifier = "emcomm-overview"

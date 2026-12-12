@@ -1,6 +1,7 @@
 +++
 title = "Chat"
-url = "/en/emcomm/chat/"
+url = "/en/preparedness/chat/"
+aliases = ["/emcomm/chat/"]
 description = "How to chat by keyboard over HF with JS8Call and VarAC: what it is, setup, frequencies, comparison, first QSO and rules."
 weight = 7
 showDate = false
@@ -11,7 +12,7 @@ showDateUpdated = false
 showHero = false
 +++
 
-With JS8Call and VarAC you can write messages to other radio amateurs over HF, much like in a chat. This page is an introduction to how it works and how to get started. The word "chat" is a simplification: both programs can also send messages that are stored and picked up later, and JS8Call can also relay messages via other stations. For email over radio, see the [Email](/en/emcomm/email/) page.
+With JS8Call and VarAC you can write messages to other radio amateurs over HF, much like in a chat. This page is an introduction to how it works and how to get started. The word "chat" is a simplification: both programs can also send messages that are stored and picked up later, and JS8Call can also relay messages via other stations. For email over radio, see the [Email](/en/preparedness/email/) page.
 
 ## What is keyboard chat over HF?
 
@@ -146,8 +147,8 @@ See also the [calendar](/en/calendar/) for upcoming activities.
 
 ## See also
 
-- [Email](/en/emcomm/email/) – email over radio with Winlink
-- [Quick guides](/en/emcomm/quick-guides/) – practical instructions for emergency communications
+- [Email](/en/preparedness/email/) – email over radio with Winlink
+- [Quick guides](/en/preparedness/quick-guides/) – practical instructions for emergency communications
 - [Calendar](/en/calendar/)
 
 ## Sources

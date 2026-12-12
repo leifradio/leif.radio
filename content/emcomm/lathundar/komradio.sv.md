@@ -1,7 +1,8 @@
 +++
 summary = "Lathund för lokal komradio i Sverige: tillståndsfria kanaler, amatörradio på 2 m och 70 cm, och praktiska rutiner för krissamband i närområdet. **Läs mer →**"
 title = "Komradio för närkommunikation"
-url = "/krissamband/lathundar/komradio/"
+url = "/krisberedskap/lathundar/komradio/"
+aliases = ["/krissamband/lathundar/komradio/"]
 description = "Så här använder jag handhållen komradio för lokal kontakt när mobilnätet inte fungerar: PMR446, jaktradio, 2 m och 70 cm, plus några praktiska vanor."
 weight = 30
 showDate = false
@@ -12,7 +13,7 @@ showDateUpdated = false
 showHero = false
 +++
 
-När de vanliga vägarna inte fungerar – längre strömavbrott, överbelastat mobilnät eller internet som ligger nere – är en handhållen komradio det enklaste sättet att hålla lokal kontakt. För mig hör det ihop med övrigt [krissamband](/krissamband/): vanlig HF, Winlink och VarAC för längre håll, och komradio plus MeshCore-liknande system för närområdet.
+När de vanliga vägarna inte fungerar – längre strömavbrott, överbelastat mobilnät eller internet som ligger nere – är en handhållen komradio det enklaste sättet att hålla lokal kontakt. För mig hör det ihop med övrigt [krissamband](/krisberedskap/): vanlig HF, Winlink och VarAC för längre håll, och komradio plus MeshCore-liknande system för närområdet.
 
 Den här lathunden handlar om närkommunikation i Sverige: vad som är tillståndsfritt, vad som kräver amatörradiocertifikat, vilka kanaler som faktiskt gäller, och några vanor som gör att det fungerar när det behövs.
 

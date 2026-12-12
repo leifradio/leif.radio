@@ -20,7 +20,7 @@ Uppgifterna är:
 
 Som hjälp hänvisar SSA till Help-delen i Winlink Express, kunskapsbasen på winlink.org, ssa.se och annat som finns på nätet. Det finns också en PDF-fil med övningarna att ladda ner från SSA:s sida.
 
-Har du inte kört Winlink förut kan du börja med min sida [E-post under Krissamband](/krissamband/epost/), där jag går igenom hur man kommer igång.
+Har du inte kört Winlink förut kan du börja med min sida [E-post under Krissamband](/krisberedskap/epost/), där jag går igenom hur man kommer igång.
 
 Mer information finns hos [SSA: Winlinkövningar December 2026](https://www.ssa.se/winlinkovningar-december-2026/).
 

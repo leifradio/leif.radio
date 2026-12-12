@@ -1,6 +1,7 @@
 +++
 title = "Familj och grannar"
-url = "/krissamband/familj-och-grannar/"
+url = "/krisberedskap/familj-och-grannar/"
+aliases = ["/krissamband/familj-och-grannar/"]
 description = "Hur familj och grannar utan certifikat kan nå mig när telefonen inte fungerar: PMR446, jaktradio på 155 MHz och Meshtastic på 868 MHz, plus en enkel kommunikationsplan på papper att fylla i."
 weight = 12
 showDate = false
@@ -13,7 +14,7 @@ showHero = false
 
 Amatörradio hjälper inte familjen om de inte kan nå mig. De flesta i min närhet har inget certifikat, och utan certifikat får man inte sända på amatörbanden. Därför behöver man några enkla sätt att nå varandra som inte kräver certifikat, och en plan som alla känner till innan något händer.
 
-Den här sidan sammanfattar vad som går att använda utan tillstånd och ger en mall för planen. Detaljerna om radiotyperna finns på [Komradio](/krissamband/lathundar/komradio/). Vilka band jag själv lyssnar på står på [Frekvenser och passningstider](/krissamband/frekvenser/) och [NVIS och antenner för närområdet](/krissamband/nvis/).
+Den här sidan sammanfattar vad som går att använda utan tillstånd och ger en mall för planen. Detaljerna om radiotyperna finns på [Komradio](/krisberedskap/lathundar/komradio/). Vilka band jag själv lyssnar på står på [Frekvenser och passningstider](/krisberedskap/frekvenser/) och [NVIS och antenner för närområdet](/krisberedskap/nvis/).
 
 ## Vad man får använda utan certifikat
 
@@ -21,7 +22,7 @@ Reglerna kommer från PTS föreskrifter.
 
 | Typ | Frekvens | Effekt och villkor | Räckvidd | Källa |
 | --- | --- | --- | --- | --- |
-| PMR446 | 446,0–446,2 MHz | Högst 500 mW e.r.p. Handhållen radio med fast antenn. Ingen basstation och ingen repeater (128 §) | Ofta några hundra meter till ungefär en kilometer, mer med fri sikt (se [Komradio](/krissamband/lathundar/komradio/)) | PTSFS 2025:1, [ECC/DEC/(15)05](https://docdb.cept.org/download/b8797390-4577/ECCDec1505.pdf) |
+| PMR446 | 446,0–446,2 MHz | Högst 500 mW e.r.p. Handhållen radio med fast antenn. Ingen basstation och ingen repeater (128 §) | Ofta några hundra meter till ungefär en kilometer, mer med fri sikt (se [Komradio](/krisberedskap/lathundar/komradio/)) | PTSFS 2025:1, [ECC/DEC/(15)05](https://docdb.cept.org/download/b8797390-4577/ECCDec1505.pdf) |
 | Jaktradio | 155,400, 155,425, 155,450, 155,475, 155,500 och 155,525 MHz | Högst 5 W e.r.p., 25 kHz kanaldelning. Utrustningen ska vara avsedd för det och CE-märkt (109 §) | Typiskt längre än PMR, men begränsas av kullar, hus och skog (se Komradio) | PTSFS 2025:1, [SRFA](https://srfa.se/kunskap/samhallsviktig-radio/jakt-och-friluftsradio/) |
 | Meshtastic (LoRa) | 869,40–869,65 MHz (region EU_868) | Högst 500 mW e.r.p. Sändningscykel högst 10 % om man inte använder annan godkänd teknik (146 §) | Beror på terräng och antennhöjd. Jag har inga egna mätvärden att redovisa | PTSFS 2025:1, [Meshtastic](https://meshtastic.org/docs/configuration/radio/lora/) |
 
@@ -51,7 +52,7 @@ Myndigheten för civilt försvar (MCF) ger några råd som passar här ([MCF: ti
 Fyll i en rad för varje person. Några förslag att utgå från:
 
 - Den som är hemma lyssnar. Den som är ute eller på väg anropar.
-- Alla lyssnar fem minuter vid varje jämn timme, i linje med [Komradio](/krissamband/lathundar/komradio/). Det sparar batteri.
+- Alla lyssnar fem minuter vid varje jämn timme, i linje med [Komradio](/krisberedskap/lathundar/komradio/). Det sparar batteri.
 - Samma kanal för alla, och en reservkanal om den första är upptagen eller dålig.
 - Kan ingen nå någon efter ett par pass går man till mötesplatsen.
 
@@ -70,7 +71,7 @@ Fyll i en rad för varje person. Några förslag att utgå från:
 | PMR446, kanal |  |  | Alla apparater på samma kanal |
 | Jaktradio, frekvens |  |  | Kom överens om frekvens och inte om kanalnummer, eftersom tillverkare numrerar olika |
 | Meshtastic |  |  | Region EU_868, samma preset och frekvensplats |
-| Amatörradio (Leif) |  |  | Se [Frekvenser och passningstider](/krissamband/frekvenser/) |
+| Amatörradio (Leif) |  |  | Se [Frekvenser och passningstider](/krisberedskap/frekvenser/) |
 
 ### Mötesplatser
 
@@ -91,13 +92,13 @@ Grannar är ofta de som är närmast när något händer, och de ligger inom PMR
 
 ## Se också
 
-- [Komradio](/krissamband/lathundar/komradio/)
-- [Frekvenser och passningstider](/krissamband/frekvenser/)
-- [NVIS och antenner för närområdet](/krissamband/nvis/)
-- [E-post](/krissamband/epost/) och [Chatt](/krissamband/chatt/)
-- [Reservkraft](/krissamband/reservkraft/)
-- [Lathundar](/krissamband/lathundar/)
-- [Krissamband, översikt](/krissamband/)
+- [Komradio](/krisberedskap/lathundar/komradio/)
+- [Frekvenser och passningstider](/krisberedskap/frekvenser/)
+- [NVIS och antenner för närområdet](/krisberedskap/nvis/)
+- [E-post](/krisberedskap/epost/) och [Chatt](/krisberedskap/chatt/)
+- [Reservkraft](/krisberedskap/reservkraft/)
+- [Lathundar](/krisberedskap/lathundar/)
+- [Krissamband, översikt](/krisberedskap/)
 
 ## Källor
 

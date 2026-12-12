@@ -1,6 +1,7 @@
 +++
 title = "Reservkraft"
-url = "/krissamband/reservkraft/"
+url = "/krisberedskap/reservkraft/"
+aliases = ["/krissamband/reservkraft/"]
 description = "Reservkraft för amatörradio: strömförbrukning, energibudget, LiFePO4-batterier, solceller, kontakter, generator och tumregler för krissamband."
 weight = 9
 showDate = false
@@ -13,7 +14,7 @@ showHero = false
 
 {{< reservkraft-meters left="/img/matare-sv.svg" leftAlt="Reservkraftmätare med nålen på 30 dagar" right="/img/matare-mat-sv.svg" rightAlt="Mat- och vattenmätare med nålen på 22 dagar" third="/img/matare-forlaggning-sv.svg" thirdAlt="Förläggningsmätare med nålen på 34 dagar" caption="Min egen beredskap just nu: reservkraft för cirka 30 dagar, mat och vatten för cirka 22 dagar och förläggning för cirka 34 dagar." >}}
 
-En radio som går på 12 V kan fortsätta fungera när elnätet och mobilnäten ligger nere. Det är en av anledningarna till att radioamatörer har en plats i krisberedskapen. Men det förutsätter att strömförsörjningen är genomtänkt och testad i förväg. Den här sidan samlar det jag tycker är bra att veta om reservkraft för amatörradio. För hur man sedan kommunicerar finns sidorna [E-post](/krissamband/epost/) och [Chatt](/krissamband/chatt/).
+En radio som går på 12 V kan fortsätta fungera när elnätet och mobilnäten ligger nere. Det är en av anledningarna till att radioamatörer har en plats i krisberedskapen. Men det förutsätter att strömförsörjningen är genomtänkt och testad i förväg. Den här sidan samlar det jag tycker är bra att veta om reservkraft för amatörradio. För hur man sedan kommunicerar finns sidorna [E-post](/krisberedskap/epost/) och [Chatt](/krisberedskap/chatt/).
 
 ## Varför reservkraft?
 
@@ -143,9 +144,9 @@ Vid 2 timmars radio per dag räcker batterierna alltså ungefär 3–4 veckor ut
 
 ## Se också
 
-- [E-post](/krissamband/epost/) – e-post över radio med Winlink
-- [Chatt](/krissamband/chatt/) – JS8Call och VarAC
-- [Lathundar](/krissamband/lathundar/)
+- [E-post](/krisberedskap/epost/) – e-post över radio med Winlink
+- [Chatt](/krisberedskap/chatt/) – JS8Call och VarAC
+- [Lathundar](/krisberedskap/lathundar/)
 
 ## Källor
 

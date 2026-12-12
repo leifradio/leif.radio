@@ -1,7 +1,8 @@
 +++
 summary = "Lathund: så kopplar jag Winlink Express och VARA HF till Lab599 TX-500MP och DIY599 LiNK500MP, trådlöst över Bluetooth. **Läs mer →**"
 title = "Winlink med TX-500MP och LiNK500MP"
-url = "/krissamband/lathundar/winlink-tx500mp/"
+url = "/krisberedskap/lathundar/winlink-tx500mp/"
+aliases = ["/krissamband/lathundar/winlink-tx500mp/"]
 description = "Lathund: så kopplar jag Winlink Express och VARA HF till Lab599 TX-500MP och DIY599 LiNK500MP, trådlöst över Bluetooth."
 weight = 20
 showDate = false

@@ -1,6 +1,7 @@
 +++
 title = "Lathundar"
-url = "/krissamband/lathundar/"
+url = "/krisberedskap/lathundar/"
+aliases = ["/krissamband/lathundar/"]
 description = "Korta guider för krissamband: Winlink och VarAC, hemifrån med FlexRadio och portabelt med TX-500MP, samt lokal komradio."
 showDate = false
 showAuthor = false

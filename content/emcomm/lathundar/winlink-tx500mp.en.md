@@ -1,7 +1,8 @@
 +++
 summary = "A quick guide to connecting Winlink Express and VARA HF to a Lab599 TX-500MP and DIY599 LiNK500MP, wirelessly over Bluetooth. **Read more →**"
 title = "Winlink with TX-500MP and LiNK500MP"
-url = "/en/emcomm/quick-guides/winlink-tx500mp/"
+url = "/en/preparedness/quick-guides/winlink-tx500mp/"
+aliases = ["/emcomm/quick-guides/winlink-tx500mp/"]
 description = "A quick guide to connecting Winlink Express and VARA HF to a Lab599 TX-500MP and DIY599 LiNK500MP, wirelessly over Bluetooth."
 weight = 20
 showDate = false

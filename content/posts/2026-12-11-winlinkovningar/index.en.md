@@ -20,7 +20,7 @@ The tasks are:
 
 For help, SSA refers to the Help section in Winlink Express, the knowledge base on winlink.org, ssa.se and anything else you find online. There is also a PDF of the exercises to download from SSA's page.
 
-If you have not used Winlink before, you can start with my [Email page under EmComm](/en/emcomm/email/), where I go through how to get started.
+If you have not used Winlink before, you can start with my [Email page under EmComm](/en/preparedness/email/), where I go through how to get started.
 
 More information is available at [SSA: Winlinkövningar December 2026](https://www.ssa.se/winlinkovningar-december-2026/) (in Swedish).
 

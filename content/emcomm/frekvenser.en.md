@@ -1,6 +1,7 @@
 +++
 title = "Frequencies and listening schedule"
-url = "/en/emcomm/frequencies/"
+url = "/en/preparedness/frequencies/"
+aliases = ["/emcomm/frequencies/"]
 description = "Frequencies and times for emergency communications close to home: IARU centres of activity, digital modes, calling frequencies and repeaters in Borlänge and Dalarna, and suggestions for your own listening schedule."
 weight = 11
 showDate = false
@@ -13,7 +14,7 @@ showHero = false
 
 This page collects frequencies and times for emergency communications. Frequencies, times and repeaters change, so use the page as a starting point and always check for yourself that they are correct and up to date.
 
-The page goes with [NVIS and local-area antennas](/en/emcomm/nvis/), which explains which bands suit which time, with [Family and neighbours](/en/emcomm/family-and-neighbours/), which is about people without a licence, and with [Email](/en/emcomm/email/), [Chat](/en/emcomm/chat/) and [Handheld radio](/en/emcomm/quick-guides/komradio/).
+The page goes with [NVIS and local-area antennas](/en/preparedness/nvis/), which explains which bands suit which time, with [Family and neighbours](/en/preparedness/family-and-neighbours/), which is about people without a licence, and with [Email](/en/preparedness/email/), [Chat](/en/preparedness/chat/) and [Handheld radio](/en/preparedness/quick-guides/komradio/).
 
 ## HF: IARU Region 1 centres of activity
 
@@ -21,7 +22,7 @@ IARU Region 1 has a list of *Centres of Activity* for emergency traffic. They ar
 
 | Frequency | Band | Note | Source |
 | --- | --- | --- | --- |
-| 3,760 kHz | 80 m | Evening and night, see [NVIS](/en/emcomm/nvis/) | [IARU Region 1](https://www.iaru-r1.org/about-us/committees-and-working-groups/emcom/emergency-communications-frequencies/) |
+| 3,760 kHz | 80 m | Evening and night, see [NVIS](/en/preparedness/nvis/) | [IARU Region 1](https://www.iaru-r1.org/about-us/committees-and-working-groups/emcom/emergency-communications-frequencies/) |
 | 7,110 kHz | 40 m | Daytime. SSA uses the frequency for its monthly exercises | IARU Region 1, SSA |
 | 14,300 kHz | 20 m | Long distances, not the local area | IARU Region 1 |
 | 18,160 kHz | 17 m | Long distances | IARU Region 1 |
@@ -47,32 +48,32 @@ IARU Region 1 has a list of *Centres of Activity* for emergency traffic. They ar
 | 434.900 MHz | D-STAR, Borlänge | Input 432.900 MHz. R1 SK4BW B, R2 SK4BW G, UR CQCQCQ | SK4BW |
 | 145.625 MHz | SK4RGL, repeater in Falun (RV50) | Shift −600 kHz. Opens with 1750 Hz or CTCSS 85.4 Hz. Linked to SK4RVN on talk group 24041 | [Falu Radioklubb, SK4AO](https://www.sk4ao.net/index.php/sv/info/repeatrar) |
 
-More about what to do with these channels, and about routines such as calling and short messages, is on [Handheld radio](/en/emcomm/quick-guides/komradio/). Sweden is also on IARU Region 1's list for 6 m, with 51.510 MHz FM.
+More about what to do with these channels, and about routines such as calling and short messages, is on [Handheld radio](/en/preparedness/quick-guides/komradio/). Sweden is also on IARU Region 1's list for 6 m, with 51.510 MHz FM.
 
 ## Licence-free
 
-Channels for people without a licence, such as PMR446, hunting radio on 155 MHz and Meshtastic on 868/869 MHz, are on [Family and neighbours](/en/emcomm/family-and-neighbours/), with rules and sources.
+Channels for people without a licence, such as PMR446, hunting radio on 155 MHz and Meshtastic on 868/869 MHz, are on [Family and neighbours](/en/preparedness/family-and-neighbours/), with rules and sources.
 
 ## My suggestions for listening times
 
 There is no official Swedish listening schedule for amateur radio. This is only a suggestion that needs to be agreed on in advance.
 
-The idea is simple: you cannot listen all the time, especially not on batteries (see [Backup power](/en/emcomm/backup-power/)), so you listen briefly and regularly.
+The idea is simple: you cannot listen all the time, especially not on batteries (see [Backup power](/en/preparedness/backup-power/)), so you listen briefly and regularly.
 
 | Suggestion | How | Background |
 | --- | --- | --- |
-| Short slot every even hour | Listen during the first five minutes of every even hour on the agreed channel | The same routine as on [Handheld radio](/en/emcomm/quick-guides/komradio/) |
-| Fixed slot morning and evening | For example at 08.00 and 20.00 Swedish time, ten minutes | One slot in daylight and one in darkness, in line with [NVIS](/en/emcomm/nvis/) |
+| Short slot every even hour | Listen during the first five minutes of every even hour on the agreed channel | The same routine as on [Handheld radio](/en/preparedness/quick-guides/komradio/) |
+| Fixed slot morning and evening | For example at 08.00 and 20.00 Swedish time, ten minutes | One slot in daylight and one in darkness, in line with [NVIS](/en/preparedness/nvis/) |
 | Day band | 40 m, 7,110 kHz | IARU Region 1 |
 | Night band | 80 m, 3,760 kHz | IARU Region 1 |
-| If nobody is heard | Go on to the next slot. Send a Winlink message instead | See [Email](/en/emcomm/email/) |
+| If nobody is heard | Go on to the next slot. Send a Winlink message instead | See [Email](/en/preparedness/email/) |
 
 ## See also
 
-- [NVIS and local-area antennas](/en/emcomm/nvis/)
-- [Family and neighbours](/en/emcomm/family-and-neighbours/)
-- [Email](/en/emcomm/email/) and [Chat](/en/emcomm/chat/)
-- [Handheld radio](/en/emcomm/quick-guides/komradio/)
-- [Backup power](/en/emcomm/backup-power/)
-- [Quick guides](/en/emcomm/quick-guides/)
-- [EmComm overview](/en/emcomm/)
+- [NVIS and local-area antennas](/en/preparedness/nvis/)
+- [Family and neighbours](/en/preparedness/family-and-neighbours/)
+- [Email](/en/preparedness/email/) and [Chat](/en/preparedness/chat/)
+- [Handheld radio](/en/preparedness/quick-guides/komradio/)
+- [Backup power](/en/preparedness/backup-power/)
+- [Quick guides](/en/preparedness/quick-guides/)
+- [EmComm overview](/en/preparedness/)
