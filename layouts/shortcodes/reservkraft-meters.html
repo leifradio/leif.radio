@@ -1,4 +1,4 @@
-{{- /* Reservkraft: två mätare sida vid sida (Reservkraft t.v., Mat & vatten t.h.), staplade på mobil. */ -}}
+{{- /* Reservkraft: tre mätare (Reservkraft, Mat & vatten, Förläggning). Tre i rad på bred desktop, två + en centrerad på surfplatta, staplade på mobil. */ -}}
 <div class="reservkraft-meters">
   <figure class="reservkraft-meter">
     <img src="{{ (.Get "left") | relURL }}" alt="{{ .Get "leftAlt" }}" loading="eager" />
@@ -6,6 +6,11 @@
   <figure class="reservkraft-meter">
     <img src="{{ (.Get "right") | relURL }}" alt="{{ .Get "rightAlt" }}" loading="eager" />
   </figure>
+  {{- with .Get "third" }}
+  <figure class="reservkraft-meter">
+    <img src="{{ . | relURL }}" alt="{{ $.Get "thirdAlt" }}" loading="eager" />
+  </figure>
+  {{- end }}
   {{- with .Get "caption" }}
   <p class="reservkraft-caption">{{ . | markdownify }}</p>
   {{- end }}

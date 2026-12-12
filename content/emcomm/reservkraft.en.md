@@ -11,7 +11,7 @@ showDateUpdated = false
 showHero = false
 +++
 
-{{< reservkraft-meters left="/img/matare-en.svg" leftAlt="Backup power meter with the needle at 30 days" right="/img/matare-mat-en.svg" rightAlt="Food and water meter with the needle at 22 days" caption="My own preparedness right now: backup power for about 30 days and food and water for about 22 days." >}}
+{{< reservkraft-meters left="/img/matare-en.svg" leftAlt="Backup power meter with the needle at 30 days" right="/img/matare-mat-en.svg" rightAlt="Food and water meter with the needle at 22 days" third="/img/matare-forlaggning-en.svg" thirdAlt="Shelter meter with the needle at 34 days" caption="My own preparedness right now: backup power for about 30 days, food and water for about 22 days and shelter for about 34 days." >}}
 
 A radio that runs on 12 V can keep working when the power grid and mobile networks are down. That is one of the reasons radio amateurs have a place in crisis preparedness. But it requires the power supply to be thought through and tested in advance. This page collects what I think is good to know about backup power for amateur radio. For how to communicate once you are on the air, see the [Email](/en/emcomm/email/) and [Chat](/en/emcomm/chat/) pages.
 
@@ -96,6 +96,8 @@ The internal batteries are convenient but have limited capacity. For longer oper
 **My goal.** My goal is to be prepared for about 30 days, both for emergency communication and for everything else needed to manage well on my own: food, water and the rest.
 
 **Food and water.** Without food and water, backup power doesn't matter, so make sure you have enough to get by. My household currently has about 22 days of food stored, so we need to make a bit more of an effort to extend that by another week or so.
+
+**Shelter.** For heating we have firewood that lasts for about 20 days of heating in the house. If the house doesn't work out, we also have a Tentipi Safir 9 with a diesel stove, and diesel for two weeks of heating. Together that makes about 34 days, so we have a bit of margin to the 30-day goal there.
 
 **Home.** At the home station I have four LiFePO4 batteries of 100 Ah each.
 

@@ -11,7 +11,7 @@ showDateUpdated = false
 showHero = false
 +++
 
-{{< reservkraft-meters left="/img/matare-sv.svg" leftAlt="Reservkraftmätare med nålen på 30 dagar" right="/img/matare-mat-sv.svg" rightAlt="Mat- och vattenmätare med nålen på 22 dagar" caption="Min egen beredskap just nu: reservkraft för cirka 30 dagar och mat och vatten för cirka 22 dagar." >}}
+{{< reservkraft-meters left="/img/matare-sv.svg" leftAlt="Reservkraftmätare med nålen på 30 dagar" right="/img/matare-mat-sv.svg" rightAlt="Mat- och vattenmätare med nålen på 22 dagar" third="/img/matare-forlaggning-sv.svg" thirdAlt="Förläggningsmätare med nålen på 34 dagar" caption="Min egen beredskap just nu: reservkraft för cirka 30 dagar, mat och vatten för cirka 22 dagar och förläggning för cirka 34 dagar." >}}
 
 En radio som går på 12 V kan fortsätta fungera när elnätet och mobilnäten ligger nere. Det är en av anledningarna till att radioamatörer har en plats i krisberedskapen. Men det förutsätter att strömförsörjningen är genomtänkt och testad i förväg. Den här sidan samlar det jag tycker är bra att veta om reservkraft för amatörradio. För hur man sedan kommunicerar finns sidorna [E-post](/krissamband/epost/) och [Chatt](/krissamband/chatt/).
 
@@ -96,6 +96,8 @@ De interna batterierna är smidiga, men har begränsad kapacitet. För längre d
 **Mitt mål.** Mitt mål är att ha beredskap för cirka 30 dagar, både när det gäller kriskommunikation och allt annat som behövs för att klara sig bra på egen hand: mat, vatten och övrigt.
 
 **Mat och vatten.** Utan mat och vatten spelar elektrisk reservkraft ingen roll, så se till att du har så att du klarar dig. För mitt hushåll ligger vi just nu på cirka 22 dagars matförråd, så vi ska anstränga oss lite till för att förlänga det med någon vecka.
+
+**Förläggning.** För värmen har vi ved så att det räcker till cirka 20 dagars uppvärmning i huset. Om huset inte fungerar har vi också ett Tentipi Safir 9 med dieselkamin, och diesel så att det räcker för två veckors uppvärmning. Tillsammans blir det ungefär 34 dagar, så där har vi lite marginal till målet på 30 dagar.
 
 **Hemma.** Vid hemmastationen har jag fyra LiFePO4-batterier på 100 Ah vardera.
 
