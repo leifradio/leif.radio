@@ -48,7 +48,7 @@ The Swedish Civil Defence and Resilience Agency (MCF) gives some advice that fit
 
 ### Who calls whom, when and on which channel
 
-Fill in one row for each person. Some suggestions to start from, which I find reasonable myself:
+Fill in one row for each person. Some suggestions to start from:
 
 - Whoever is at home listens. Whoever is out or on the way calls.
 - Everyone listens for five minutes at every even hour, in line with [Handheld radio](/en/emcomm/quick-guides/komradio/). It saves battery.

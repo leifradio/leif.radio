@@ -48,7 +48,7 @@ Myndigheten för civilt försvar och beredskap (MCF) ger några råd som passar 
 
 ### Vem ringer vem, när och på vilken kanal
 
-Fyll i en rad för varje person. Några förslag att utgå från, som jag själv tycker är rimliga:
+Fyll i en rad för varje person. Några förslag att utgå från:
 
 - Den som är hemma lyssnar. Den som är ute eller på väg anropar.
 - Alla lyssnar fem minuter vid varje jämn timme, i linje med [Komradio](/krissamband/lathundar/komradio/). Det sparar batteri.
