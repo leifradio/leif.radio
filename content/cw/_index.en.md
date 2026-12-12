@@ -21,7 +21,7 @@ If you want to learn CW, take the courses at [CW Academy](https://cwops.org/cw-a
 
 There you learn the basics and get really good help getting started. I started at LICW myself and then took the CWops courses. Besides learning everything you need to know about CW, you meet like-minded people to practise with.
 
-YouTube has plenty about CW, and a great first stop is Kurt Zoglmann, Morse code ninja. He has loads of videos to listen to, from learning single characters to high-speed CW: [Kurt Zoglmann on YouTube](https://www.youtube.com/@KurtZoglmann).
+YouTube has plenty about CW, and a great first stop is Kurt Zoglmann, Morse Code Ninja. He has loads of videos to listen to, from learning single characters to high-speed CW: [Kurt Zoglmann on YouTube](https://www.youtube.com/@KurtZoglmann).
 
 Finally, a website I have spent a lot of time on: [LCWO](https://lcwo.net/). It makes it easy to learn characters and words and to practise in several different ways.
 
@@ -39,4 +39,4 @@ My own YouTube videos, including the daily Morse novels, are on the [YouTube vid
 
 Please get in touch if you would like to have a QSO. The bands that work best for me are 40 metres and higher in frequency, but I can also arrange to operate on 80 metres with a temporary antenna.
 
-You can reach me at [leif@leif.radio](mailto:leif@leif.radio) or my SM4T Winlink address.
+You can reach me at [leif@leif.radio](mailto:leif@leif.radio) or at SM4T@winlink.org.

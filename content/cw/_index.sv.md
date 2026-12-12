@@ -21,7 +21,7 @@ Om du vill lära dig telegrafi, gå kurserna hos [CW Academy](https://cwops.org/
 
 Där lär du dig grunderna och får väldigt bra hjälp att komma igång. Själv började jag på LICW och gick sedan kurserna på CWops. Utöver att lära sig allt man behöver veta om telegrafi träffar man likasinnade att träna med.
 
-På YouTube hittar man mycket om telegrafi och ett bra första stopp är Kurt Zoglmann, Morse code ninja. Han har mängder av video att lyssna på, från det att man lär sig enstaka tecken till höghastighetstelegrafi: [Kurt Zoglmann på YouTube](https://www.youtube.com/@KurtZoglmann).
+På YouTube hittar man mycket om telegrafi och ett bra första stopp är Kurt Zoglmann, Morse Code Ninja. Han har mängder av filmer att lyssna på, från det att man lär sig enstaka tecken till höghastighetstelegrafi: [Kurt Zoglmann på YouTube](https://www.youtube.com/@KurtZoglmann).
 
 Till sist en webbsida jag har lagt mycket tid på: [LCWO](https://lcwo.net/). Där är det smidigt att lära sig tecken och ord och att träna på flera olika sätt.
 
@@ -39,4 +39,4 @@ Mina egna YouTube-filmer, bland annat de dagliga morsenovellerna, finns på sida
 
 Hör gärna av dig om du vill göra ett QSO. De band som fungerar bäst för mig är 40 meter och uppåt, men jag kan även ordna 80 meter med en temporär antenn.
 
-Du når mig på [leif@leif.radio](mailto:leif@leif.radio) eller Winlink SM4T-adressen.
+Du når mig på [leif@leif.radio](mailto:leif@leif.radio) eller på SM4T@winlink.org.

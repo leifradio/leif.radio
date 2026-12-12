@@ -32,7 +32,7 @@ IARU Region 1 har en lista över *Centres of Activity* för nödtrafik. Det är 
 | System | Frekvens | Anmärkning | Källa |
 | --- | --- | --- | --- |
 | JS8Call | 3,578, 7,078, 10,130, 14,078, 18,104 och 21,078 MHz | Frekvenserna för 80, 40, 30, 20, 17 och 15 m i användarguiden | [JS8Call User Guide](https://js8call.com/JS8Call-improved/d6/d14/md_docs_2user__guide_2JS8Call__User__Guide.html) |
-| VarAC | 14,105 MHz huvudfrekvens. Dessutom 7,105, 3,595, 21,105 och 28,105 MHz | Anrop och bakon. Stationer flyttar sedan till en närliggande frekvens | [VarAC Quick Start Guide](https://www.varac-hamradio.com/post/varac-quick-start-guide), [VarAC FAQ](https://www.varac-hamradio.com/faq) |
+| VarAC | 14,105 MHz huvudfrekvens. Dessutom 7,105, 3,595, 21,105 och 28,105 MHz | Anrop och beacon. Stationer flyttar sedan till en närliggande frekvens | [VarAC Quick Start Guide](https://www.varac-hamradio.com/post/varac-quick-start-guide), [VarAC FAQ](https://www.varac-hamradio.com/faq) |
 | Winlink, HF | 3 594, 7 056 och 14 109 kHz | Centerfrekvenser som SK5UM i Flen skannar. Kontrollera aktuell gateway-lista | [SK5UM](https://sk5um.com/winlink/), [Winlinks gateway-karta](https://winlink.org/RMSChannels) |
 | Winlink, VHF-paket | 144,925 MHz | SK5UM och SM6YEC-10. Kontrollera att gatewayen är aktiv | SK5UM, [Winlinks gateway-karta](https://winlink.org/RMSChannels) |
 
