@@ -74,3 +74,5 @@ Two common exceptions: `K` is simply the letter K, and `CQ` is usually sent as t
 | `<SOS>` | `· · · − − − · · ·` | The international distress signal. Sent as one continuous signal, with no spaces between S, O and S. To be used only in a genuine emergency. |
 
 In the example on the [CW QSO](/en/cw/cw-qso/) page you will see `<AR>`, `K` and `<SK>` in exactly the places where you turn the contact over or bring it to an end.
+
+**Next step:** Haven't got started with Morse yet? Begin with [Learn Morse code](/en/cw/learn-morse-code/). To see the Q-codes and prosigns used in a real contact, have a look at [CW QSO](/en/cw/cw-qso/).

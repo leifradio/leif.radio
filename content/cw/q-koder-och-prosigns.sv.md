@@ -74,3 +74,5 @@ Två vanliga undantag: `K` är bara bokstaven K, och `CQ` sänds i regel som tv�
 | `<SOS>` | `· · · − − − · · ·` | Internationell nödsignal. Sänds som en sammanhängande signal, utan mellanrum mellan S, O och S. Får bara användas i verklig nöd. |
 
 I exemplet på sidan [CW QSO](/telegrafi/cw-qso/) ser du bland annat `<AR>`, `K` och `<SK>` just där man lämnar över eller avslutar kontakten.
+
+**Nästa steg:** Har du inte kommit igång med morse än? Börja med [Lär dig morse](/telegrafi/lar-dig-morse/). Vill du se Q-koderna och prosigns i ett riktigt samtal finns [CW QSO](/telegrafi/cw-qso/).

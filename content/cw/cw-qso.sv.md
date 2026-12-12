@@ -80,3 +80,5 @@ QSL VIA LOTW
 **Tips:** Upprepa namn och QTH två gånger så slipper motstationen fråga. Ha mallen framför dig de första gångerna. Snart sitter den i ryggmärgen och du kan lägga mer energi på att lyssna.
 
 En mer komplett lista över [Q-koder och prosigns](/telegrafi/q-koder-och-prosigns/) finns under Telegrafi.
+
+**Nästa steg:** Behöver du lära dig tecknen först finns [Lär dig morse](/telegrafi/lar-dig-morse/). Förkortningarna i exemplet förklaras på sidan [Q-koder och prosigns](/telegrafi/q-koder-och-prosigns/).

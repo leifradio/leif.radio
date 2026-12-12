@@ -80,3 +80,5 @@ QSL VIA LOTW
 **Tip:** Repeat name and QTH twice so the other station does not have to ask again. Keep the pattern in front of you the first few times. Soon it will be second nature, and you can put more energy into listening.
 
 A more complete list of [Q-codes and prosigns](/en/cw/q-codes-and-prosigns/) is under CW.
+
+**Next step:** If you need to learn the characters first, there is [Learn Morse code](/en/cw/learn-morse-code/). The abbreviations in the example are explained on the [Q-codes and prosigns](/en/cw/q-codes-and-prosigns/) page.
