@@ -141,12 +141,26 @@
 .live-status [hidden] { display: none !important; }
 
 /* Front-page notiser column and notis list/single */
-/* Intro text/carousel width: 65ch of IBM Plex Sans 17px (= 663 px), written as a fixed value
-   so the width does not change when the web font replaces the fallback font. */
-.home-main article > section.prose { max-width: 663px; }
-/* Front page "Senaste"/"Recent" list: same width and edges as the 40rem boxes above it
-   (entries, live status, activity, band openings), instead of the full .home-main width. */
-.home-main > .home-recent { width: 100%; max-width: 40rem; margin-left: auto; margin-right: auto; }
+/* Home page content column: same width as the text column on the other pages
+   (Blowfish max-w-prose = 65ch of 17px = 663 px, written as a fixed value so it does not
+   change when the web font replaces the fallback font) and aligned to the same left edge.
+   Carousel (incl. frame), welcome text, entries, live status, activity, band openings and
+   the Senaste list all follow it. When the column beside the notiser sidebar is narrower
+   than 663 px, the content fills that column. */
+.home-main article > section.prose,
+.home-main article > header,
+.home-main > .home-entries,
+.home-main > .live-status,
+.home-main > .home-activity,
+.home-main > .bands-now,
+.home-main > .home-recent { max-width: 663px; }
+.home-main article > section.prose,
+.home-main article > header { align-self: flex-start; width: 100%; }
+.home-main > .home-entries,
+.home-main > .live-status,
+.home-main > .home-activity,
+.home-main > .bands-now,
+.home-main > .home-recent { margin-left: 0; margin-right: auto; }
 /* Home page: keep the scrollbar gutter reserved so the page does not move sideways
    when the scrollbar appears after the first paint (classic scrollbars). */
 html:has(.home-with-notiser) { scrollbar-gutter: stable; }
