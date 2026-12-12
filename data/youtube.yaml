@@ -8,6 +8,27 @@
 # video steps through several speeds. Both can be inferred from the title.
 
 videos:
+  - id: i6u5G4VsyAA
+    date: 2026-12-12
+    title: "The Greenhouse in the Snow (30 WPM)"
+    category: morsenovell
+    lang: en
+    wpm: 30
+    length: 4:06
+  - id: eQg5kv3mGc0
+    date: 2026-12-12
+    title: "The Greenhouse in the Snow"
+    category: morsenovell
+    lang: en
+    wpm: 25
+    length: 4:54
+  - id: hC8ZQBr6iqQ
+    date: 2026-12-12
+    title: "Skridskobanan (svenska, 20 WPM)"
+    category: morsenovell
+    lang: sv
+    wpm: 20
+    length: 6:12
   - id: qNHhRfvnRcA
     date: 2026-12-11
     title: "THE CROSSWORD AT THE CORNER CAFE (30 WPM)"
