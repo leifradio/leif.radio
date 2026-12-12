@@ -1371,3 +1371,7 @@ img.rounded-full {
 }
 .home-entry:hover .home-entry-more { color: #8A5A08; }
 .dark .home-entry:hover .home-entry-more { color: var(--amber); }
+
+/* Reservkraft: mätarbilden, max ca 540 px och centrerad på desktop, full bredd på mobil */
+.prose figure.reservkraft-meter { max-width: 540px; margin-left: auto; margin-right: auto; }
+.prose figure.reservkraft-meter img { display: block; width: 100%; height: auto; }

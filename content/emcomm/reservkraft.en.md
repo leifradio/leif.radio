@@ -11,7 +11,7 @@ showDateUpdated = false
 showHero = false
 +++
 
-{{< figure src="/img/matare-en.svg" alt="Backup power meter with the needle at 30 days" class="w-full" >}}
+{{< figure src="/img/matare-en.svg" alt="Backup power meter with the needle at 30 days" class="w-full" figureClass="reservkraft-meter" >}}
 
 A radio that runs on 12 V can keep working when the power grid and mobile networks are down. That is one of the reasons radio amateurs have a place in crisis preparedness. But it requires the power supply to be thought through and tested in advance. This page collects what I think is good to know about backup power for amateur radio. For how to communicate once you are on the air, see the [Email](/en/emcomm/email/) and [Chat](/en/emcomm/chat/) pages.
 
