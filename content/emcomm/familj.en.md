@@ -29,7 +29,7 @@ More details, with notes on channel numbers and on what applies to hunting radio
 
 - **PMR446.** PTS gives no channel numbers. The 16 analogue channels with 12.5 kHz spacing come from the CEPT decision ECC/DEC/(15)05, and older sets have only 8 channels. All sets must be set to the same channel.
 - **Hunting radio.** The frequencies are given in the PTS regulations for *mobile radio transmitters for agriculture, forestry and hunting*. The four lowest (155.400–155.475 MHz) may not be used on Swedish inland waters or in territorial waters. The section mentions no hunting licence, and SRFA writes that anyone may transmit if the equipment and use follow the rules. It is still intended for that field of use, so for everyday family use PMR446 is the simpler choice. Check with PTS if you are unsure. An amateur radio that can be set to 155 MHz does not make the transmission licence-free.
-- **Meshtastic.** All nodes must have the same region (EU_868), the same modem preset and the same frequency slot. My own node must not be set to more power than the rules allow. MeshCore and similar systems have their own defaults that I could not check here, so *check in the app against the PTS table* before you use them.
+- **Meshtastic.** All nodes must have the same region (EU_868), the same modem preset and the same frequency slot.
 
 **My amateur radios are not PMR446 devices.** So I need my own approved PMR446 handheld to be able to answer the family on their channel. The same goes for hunting radio.
 
