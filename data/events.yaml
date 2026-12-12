@@ -180,7 +180,7 @@ events:
     title_en: 'ARI 40/80 Contest'
     start: '2026-12-12T14:00:00+01:00'
     end: '2026-12-13T13:59:00+01:00'
-    url: 'http://www.ari.it/en/contest-hf/contest-4080.html'
+    url: 'https://www.ari.it/en/contest-hf/contest-4080.html'
     note_sv: 'CW/SSB/digitalt, 80/40 m, 24 h, utbyte RS(T) + provinskod'
     note_en: 'CW/phone/digital, 80/40 m, 24 h, exchange RS(T) + province code'
   - id: winlink-wednesday-20261216-1300
