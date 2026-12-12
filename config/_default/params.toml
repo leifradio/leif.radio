@@ -15,7 +15,7 @@ images = ["img/og-default.jpg"]
   excludedKinds = ["taxonomy", "term"]
 
 [header]
-  layout = "basic"
+  layout = "fixed-fill"
 
 [footer]
   showCopyright = true
