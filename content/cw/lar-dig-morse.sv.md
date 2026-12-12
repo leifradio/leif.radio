@@ -10,6 +10,7 @@ showReadingTime = false
 showPagination = false
 showDateUpdated = false
 showHero = false
+showTableOfContents = true
 +++
 
 Telegrafi, eller CW, är mitt favoritmode. Du behöver inte vara snabb eller ha en dyr station för att komma igång. Det går att lära sig, och det går att lära sig utan att det blir ett tråkigt plugg.

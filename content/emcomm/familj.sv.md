@@ -10,6 +10,7 @@ showReadingTime = false
 showPagination = false
 showDateUpdated = false
 showHero = false
+showTableOfContents = true
 +++
 
 Amatörradio hjälper inte familjen om de inte kan nå mig. De flesta i min närhet har inget certifikat, och utan certifikat får man inte sända på amatörbanden. Därför behöver man några enkla sätt att nå varandra som inte kräver certifikat, och en plan som alla känner till innan något händer.

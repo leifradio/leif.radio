@@ -11,6 +11,7 @@ showReadingTime = false
 showPagination = false
 showDateUpdated = false
 showHero = false
+showTableOfContents = true
 +++
 
 This is how I run Winlink from home in Borlänge, with a FlexRadio FLEX-8400 and the callsign SM4T. The same setup works for VarAC. No extra hardware is needed – neither a sound card nor a CAT cable. Everything goes over the network.

@@ -11,6 +11,7 @@ showReadingTime = false
 showPagination = false
 showDateUpdated = false
 showHero = false
+showTableOfContents = true
 +++
 
 När de vanliga vägarna inte fungerar – längre strömavbrott, överbelastat mobilnät eller internet som ligger nere – är en handhållen komradio det enklaste sättet att hålla lokal kontakt. För mig hör det ihop med övrigt [krissamband](/krisberedskap/): vanlig HF, Winlink och VarAC för längre håll, och komradio plus MeshCore-liknande system för närområdet.

@@ -10,6 +10,7 @@ showReadingTime = false
 showPagination = false
 showDateUpdated = false
 showHero = false
+showTableOfContents = true
 +++
 
 Med JS8Call och VarAC kan du skriva meddelanden till andra radioamatörer över kortvåg, ungefär som i en chatt. Den här sidan är en introduktion till hur det fungerar och hur du kommer igång. Ordet "chatt" är en förenkling: båda programmen kan också skicka meddelanden som sparas och hämtas senare, och JS8Call kan dessutom reläa meddelanden via andra stationer. För e-post över radio, se sidan [E-post](/krisberedskap/epost/).

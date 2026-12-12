@@ -10,6 +10,7 @@ showReadingTime = false
 showPagination = false
 showDateUpdated = false
 showHero = false
+showTableOfContents = true
 +++
 
 When mobile networks and the internet are down, DX is rarely what I need. What I need is a reliable link within Dalarna and to nearby parts of Sweden. Shortwave on the low bands suits that, with an antenna that radiates steeply upwards instead of towards the horizon. That is called NVIS. This page explains what it is, how I choose a band and how a simple, low antenna can be set up, especially when I am out portable with QRP, mostly on CW.

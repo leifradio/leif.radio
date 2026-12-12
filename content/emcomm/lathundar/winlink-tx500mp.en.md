@@ -11,6 +11,7 @@ showReadingTime = false
 showPagination = false
 showDateUpdated = false
 showHero = false
+showTableOfContents = true
 +++
 
 This is how I run Winlink portable, with a Lab599 TX-500MP and a DIY599 LiNK500MP MK3. CAT and audio go wirelessly over Bluetooth between the laptop and the radio.

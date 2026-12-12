@@ -10,6 +10,7 @@ showReadingTime = false
 showPagination = false
 showDateUpdated = false
 showHero = false
+showTableOfContents = true
 +++
 
 With Winlink you can send and receive email-like messages over amateur radio, even when you have no internet connection yourself. This page is an introduction to how it works and how to get started. For how I connect my own equipment there are more detailed [quick guides](/en/preparedness/quick-guides/).

@@ -2,3 +2,7 @@
   unsafe = false
 [highlight]
   noClasses = false
+
+[tableOfContents]
+  startLevel = 2
+  endLevel = 3

@@ -10,6 +10,7 @@ showReadingTime = false
 showPagination = false
 showDateUpdated = false
 showHero = false
+showTableOfContents = true
 +++
 
 Amateur radio does not help my family if they cannot reach me. Most people around me have no licence, and without a certificate you may not transmit on the amateur bands. So you need a few simple ways of reaching each other that do not need a certificate, and a plan that everyone knows before anything happens.

@@ -11,6 +11,7 @@ showReadingTime = false
 showPagination = false
 showDateUpdated = false
 showHero = false
+showTableOfContents = true
 +++
 
 Det här är så jag kör Winlink hemifrån i Borlänge, med FlexRadio FLEX-8400 och anropssignalen SM4T. Samma upplägg fungerar för VarAC. Ingen extra hårdvara behövs – varken ljudkort eller CAT-kabel. Allt går via nätverket.

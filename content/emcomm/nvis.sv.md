@@ -10,6 +10,7 @@ showReadingTime = false
 showPagination = false
 showDateUpdated = false
 showHero = false
+showTableOfContents = true
 +++
 
 När mobilnät och internet inte fungerar är det sällan DX jag behöver. Det jag behöver är en pålitlig förbindelse inom Dalarna och till närliggande delar av Sverige. För det passar kortvåg på de låga banden, med en antenn som strålar brant uppåt i stället för mot horisonten. Det kallas NVIS. Den här sidan förklarar vad det är, hur jag väljer band och hur en enkel, låg antenn kan sättas upp, särskilt när jag är ute portabelt med QRP och mest kör CW.

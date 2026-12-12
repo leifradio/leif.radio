@@ -8,6 +8,7 @@ showReadingTime = false
 showPagination = false
 showDateUpdated = false
 showHero = false
+showTableOfContents = true
 +++
 
 Amatörradio är en hobby där du pratar med människor över hela världen med din egen radio och dina egna antenner, utan mobilnät, internet eller abonnemang. Du kan köra telegrafi, prata i mikrofon eller använda digitala trafiksätt. Du kan bygga antenner, ta med radion ut i naturen, hålla igång krissamband eller bara lyssna på vad som hörs på banden. Det finns många sätt att hålla på, och man behöver inte kunna allt från början.

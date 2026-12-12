@@ -10,6 +10,7 @@ showReadingTime = false
 showPagination = false
 showDateUpdated = false
 showHero = false
+showTableOfContents = true
 +++
 
 With JS8Call and VarAC you can write messages to other radio amateurs over HF, much like in a chat. This page is an introduction to how it works and how to get started. The word "chat" is a simplification: both programs can also send messages that are stored and picked up later, and JS8Call can also relay messages via other stations. For email over radio, see the [Email](/en/preparedness/email/) page.

@@ -10,6 +10,7 @@ showReadingTime = false
 showPagination = false
 showDateUpdated = false
 showHero = false
+showTableOfContents = true
 +++
 
 This page collects frequencies and times for emergency communications. Frequencies, times and repeaters change, so use the page as a starting point and always check for yourself that they are correct and up to date.

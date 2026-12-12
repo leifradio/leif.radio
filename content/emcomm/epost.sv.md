@@ -10,6 +10,7 @@ showReadingTime = false
 showPagination = false
 showDateUpdated = false
 showHero = false
+showTableOfContents = true
 +++
 
 Med Winlink kan du skicka och ta emot e-postliknande meddelanden över amatörradio, även när du själv inte har någon internetanslutning. Den här sidan är en introduktion till hur det fungerar och hur du kommer igång. För hur jag kopplar ihop min egen utrustning finns mer detaljerade [lathundar](/krisberedskap/lathundar/).

@@ -11,6 +11,7 @@ showReadingTime = false
 showPagination = false
 showDateUpdated = false
 showHero = false
+showTableOfContents = true
 +++
 
 Så här kör jag Winlink portabelt, med Lab599 TX-500MP och DIY599 LiNK500MP MK3. CAT och ljud går trådlöst över Bluetooth mellan laptopen och radion.

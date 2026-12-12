@@ -11,6 +11,10 @@ mainSections = ["posts"]
 # Default Open Graph / Twitter image (1200x630). Posts with a feature image keep their own.
 images = ["img/og-default.jpg"]
 
+
+# Markerar aktuell rubrik i innehållsförteckningen (klassen .active) när man skrollar
+smartTOC = true
+
 [sitemap]
   excludedKinds = ["taxonomy", "term"]
 

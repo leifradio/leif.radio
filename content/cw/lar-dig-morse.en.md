@@ -10,6 +10,7 @@ showReadingTime = false
 showPagination = false
 showDateUpdated = false
 showHero = false
+showTableOfContents = true
 +++
 
 Morse code, or CW, is my favourite mode. You do not need to be fast or have an expensive station to get started. It can be learned, and it does not have to feel like dull homework.

@@ -11,6 +11,7 @@ showReadingTime = false
 showPagination = false
 showDateUpdated = false
 showHero = false
+showTableOfContents = true
 +++
 
 When the usual channels are not working – a prolonged power outage, an overloaded mobile network, or the internet being down – a handheld radio is the simplest way to keep local contact. For me it belongs with the rest of [emergency communications](/en/preparedness/): regular HF, Winlink and VarAC for longer distances, and handheld radio plus MeshCore-like systems for the local area.

@@ -10,6 +10,7 @@ showReadingTime = false
 showPagination = false
 showDateUpdated = false
 showHero = false
+showTableOfContents = true
 +++
 
 {{< reservkraft-meters left="/img/matare-sv.svg" leftAlt="Reservkraftmätare med nålen på 30 dagar" right="/img/matare-mat-sv.svg" rightAlt="Mat- och vattenmätare med nålen på 22 dagar" third="/img/matare-forlaggning-sv.svg" thirdAlt="Förläggningsmätare med nålen på 34 dagar" caption="Min egen beredskap just nu: reservkraft för cirka 30 dagar, mat och vatten för cirka 22 dagar och förläggning för cirka 34 dagar." >}}

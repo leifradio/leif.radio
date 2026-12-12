@@ -10,6 +10,7 @@ showReadingTime = false
 showPagination = false
 showDateUpdated = false
 showHero = false
+showTableOfContents = true
 +++
 
 Den här sidan samlar frekvenser och tider för krissamband. Frekvenser, tider och repeatrar ändras, så använd sidan som en startpunkt och kontrollera alltid själv att de stämmer och är aktuella.

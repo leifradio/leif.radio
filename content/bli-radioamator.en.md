@@ -8,6 +8,7 @@ showReadingTime = false
 showPagination = false
 showDateUpdated = false
 showHero = false
+showTableOfContents = true
 +++
 
 Amateur radio is a hobby where you talk to people around the world with your own radio and your own antennas, with no mobile network, internet or subscription. You can use Morse code (CW), speak into a microphone, or try digital modes. You can build antennas, take the radio out into the countryside, practise emergency communications, or simply listen to what is on the bands. There are many ways to enjoy it, and you do not need to know everything from the start.

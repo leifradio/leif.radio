@@ -10,6 +10,7 @@ showReadingTime = false
 showPagination = false
 showDateUpdated = false
 showHero = false
+showTableOfContents = true
 +++
 
 {{< reservkraft-meters left="/img/matare-en.svg" leftAlt="Backup power meter with the needle at 30 days" right="/img/matare-mat-en.svg" rightAlt="Food and water meter with the needle at 22 days" third="/img/matare-forlaggning-en.svg" thirdAlt="Shelter meter with the needle at 34 days" caption="My own preparedness right now: backup power for about 30 days, food and water for about 22 days and shelter for about 34 days." >}}
