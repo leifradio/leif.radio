@@ -75,7 +75,7 @@ A distribution box with fuses and several outputs makes it easy to connect radio
 
 ## Generator or car
 
-A generator can charge the batteries or power a power supply during a long outage. Cheap inverter generators can, however, cause interference on HF, especially on the lower bands. A mains filter at the generator outlet and distance between the generator and the antenna can help. Test in advance how much interference your generator causes.
+A generator can charge the batteries or power a power supply during a long outage. Some inverter generators, especially simpler models, can cause interference on HF, especially on the lower bands. A mains filter at the generator outlet and distance between the generator and the antenna can help. Test in advance how much interference your generator causes.
 
 The car can also be used as a power source, but keep in mind that a starter battery is not made to be deeply discharged, and that the engine should not run in an enclosed space. Follow the instructions for the car and the battery.
 
@@ -88,6 +88,18 @@ Several portable radios can run from their own battery:
 - **TH-D75:** the KNB-75LA battery is a lithium-ion battery of 7.4 V and 1820 mAh. Kenwood states about 6 hours of operating time on high power.
 
 The internal batteries are convenient but have limited capacity. For longer operation an external battery is needed.
+
+## My own setup
+
+**Home.** At the home station I have four LiFePO4 batteries of 100 Ah each.
+
+**Portable.** Portable, I have one 100 Ah and one 50 Ah LiFePO4 battery. In addition, I have several smaller Bioenno batteries.
+
+**Charging.** To charge the batteries I have a few stationary solar panels from EcoFlow and several portable solar panels from PowerFilm.
+
+**When the sun isn't shining.** Then I have a Honda generator that runs on petrol and an EcoFlow generator that runs on petrol or LPG (gasol).
+
+A rough comparison with the energy budget above: four 100 Ah batteries make 400 Ah nominal at home. Compared with the QRP example of about 4–6 Ah per day, that is a lot of margin. It is a rough calculation that does not take into account usable capacity, other loads, or how much the solar panels and generators manage to charge.
 
 ## Rules of thumb
 

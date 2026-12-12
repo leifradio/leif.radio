@@ -75,7 +75,7 @@ En fördelningsbox med säkringar och flera utgångar gör det lätt att koppla 
 
 ## Generator eller bil
 
-Ett elverk kan ladda batterierna eller driva ett nätaggregat under ett långt avbrott. Billiga inverterelverk kan dock ge störningar på HF, särskilt på de lägre banden. Ett nätfilter vid elverkets uttag och avstånd mellan elverket och antennen kan hjälpa. Testa i förväg hur mycket störningar ditt elverk ger.
+Ett elverk kan ladda batterierna eller driva ett nätaggregat under ett långt avbrott. Vissa inverterelverk, särskilt enklare modeller, kan ge störningar på HF, särskilt på de lägre banden. Ett nätfilter vid elverkets uttag och avstånd mellan elverket och antennen kan hjälpa. Testa i förväg hur mycket störningar ditt elverk ger.
 
 Bilen kan också användas som strömkälla, men tänk på att ett startbatteri inte är gjort för att laddas ur djupt, och att motorn inte bör gå i ett slutet utrymme. Följ anvisningarna för bilen och batteriet.
 
@@ -88,6 +88,18 @@ Flera portabla radioapparater kan drivas från ett eget batteri:
 - **TH-D75:** batteriet KNB-75LA är ett litiumjonbatteri på 7,4 V och 1820 mAh. Kenwood anger ungefär 6 timmars drifttid på hög effekt.
 
 De interna batterierna är smidiga, men har begränsad kapacitet. För längre drift behövs ett externt batteri.
+
+## Min egen setup
+
+**Hemma.** Vid hemmastationen har jag fyra LiFePO4-batterier på 100 Ah vardera.
+
+**Portabelt.** Portabelt har jag ett LiFePO4-batteri på 100 Ah och ett på 50 Ah. Utöver det har jag flera olika mindre Bioenno-batterier.
+
+**Uppladdning.** För att ladda batterierna har jag några stationära solceller från EcoFlow och flera portabla solceller från PowerFilm.
+
+**När solen inte lyser.** Då har jag ett Honda-elverk som går på bensin och ett EcoFlow-elverk som går på bensin eller gasol.
+
+En grov jämförelse med energibudgeten ovan: fyra batterier på 100 Ah blir nominellt 400 Ah hemma. Jämfört med QRP-exemplet på ungefär 4–6 Ah per dag är det mycket marginal. Det är en grov räkning som inte tar hänsyn till användbar kapacitet, andra förbrukare eller hur mycket solcellerna och elverken hinner ladda.
 
 ## Tumregler
 
