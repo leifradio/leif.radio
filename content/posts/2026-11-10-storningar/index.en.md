@@ -8,7 +8,7 @@ featureimagecaption = "The Winlink Wednesday check-in in Winlink Express"
 alt = "Winlink Express showing the check-in to KN4LQN"
 +++
 
-Today there were general outages on phone and network services, so I took the chance to do Winlink Wednesday already today. The check-in window is just under two days so that every time zone can take part, which meant I could check in already now. Conditions were good and my check-in message went out right away.
+Today there were general outages on phone and network services, so I took the chance to do Winlink Wednesday already today. The check-in window is two days (from Tuesday 12:00 to Thursday 12:00 UTC) so that every time zone can take part, which meant I could check in already now. Conditions were good and my check-in message went out right away.
 
 I also tried VarAC, and conditions were good there too.
 

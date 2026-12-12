@@ -8,7 +8,7 @@ featureimagecaption = "Incheckningen till Winlink Wednesday i Winlink Express"
 alt = "Winlink Express med incheckningen till KN4LQN"
 +++
 
-I dag var det allmänna störningar på telefoni och nätverk, så jag passade på att köra Winlink Wednesday redan i dag. Tidsfönstret är under två dygn för att alla tidszoner ska komma med, därför kunde jag göra min incheckning nu redan. Konditionerna var bra så mitt incheckningsmeddelande gick iväg direkt.
+I dag var det allmänna störningar på telefoni och nätverk, så jag passade på att köra Winlink Wednesday redan i dag. Tidsfönstret är två dygn (från tisdag 12:00 till torsdag 12:00 UTC) för att alla tidszoner ska komma med, därför kunde jag göra min incheckning nu redan. Konditionerna var bra så mitt incheckningsmeddelande gick iväg direkt.
 
 Provade även VarAC och där var det också bra förutsättningar.
 
