@@ -12,7 +12,7 @@ Hello and welcome to my amateur radio website! My name is Leif and my callsigns 
 
 My home station is in Borlänge, Dalarna, Sweden. There I use a FlexRadio FLEX-8400 with a DX Commander Signature 9, a freestanding vertical antenna.
 
-When operating portable, I switch between different radios and antennas. My current favourites are the Lab599 TX500MP and a simple wire antenna, such as the Chameleon CHA LEFS4010 or CHA Feather.
+When operating portable, I switch between different radios and antennas. My current favourites are the Lab599 TX-500MP and a simple wire antenna, such as the Chameleon CHA LEFS4010 or CHA Feather.
 
 I am also interested in emergency communications – communication when the usual channels are unavailable. Radio can work even when mobile networks and the internet are down. Keeping these skills alive is both enjoyable and valuable for the day they are needed. It mainly covers regular HF, Winlink and VarAC, and of course local communication with handheld radios (walkie-talkies/HTs) and MeshCore-like systems.
 

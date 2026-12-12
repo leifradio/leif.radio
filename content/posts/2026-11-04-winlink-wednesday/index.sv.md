@@ -3,7 +3,7 @@ title = "Antennjustering och Winlink Wednesday"
 date = 2026-11-04T14:00:00+01:00
 draft = false
 tags = ["winlink", "40m", "DX Commander", "TX500MP", "LiNK500MP", "antenner"]
-description = "DX Commander Signature 9 fungerar igen efter lite omvårdnad av radialerna, och Winlink Wednesday kördes hemifrån med TX500MP och LiNK500MP mk3."
+description = "DX Commander Signature 9 fungerar igen efter lite omvårdnad av radialerna, och Winlink Wednesday kördes hemifrån med TX-500MP och LiNK500MP MK3."
 featureimagecaption = "DX Commander Signature 9"
 alt = "DX Commander Signature 9 mot blå himmel"
 +++
@@ -14,9 +14,9 @@ Jag har haft problem med min DX Commander Signature 9 efter gräsklippning och s
 
 ## Winlink Wednesday
 
-I dag är det onsdag och det betyder Winlink Wednesday, test av att Winlink fungerar som det ska. Det blev körning hemifrån via vanliga antennen men med TX500MP och dator ansluten trådlöst via LiNK500MP mk3.
+I dag är det onsdag och det betyder Winlink Wednesday, test av att Winlink fungerar som det ska. Det blev körning hemifrån via vanliga antennen men med TX-500MP och dator ansluten trådlöst via LiNK500MP MK3.
 
-{{< figure src="tx500mp-link500.jpg" alt="TX500MP med LiNK500MP mk3 på 40 m" caption="TX500MP med LiNK500MP mk3 på 40 m" >}}
+{{< figure src="tx500mp-link500.jpg" alt="TX-500MP med LiNK500MP MK3 på 40 m" caption="TX-500MP med LiNK500MP MK3 på 40 m" >}}
 
 Aktiviteten innebär att man skickar ett e-postmeddelande över HF till en mottagare som sammanställer vilka som rapporterat in. Den här gången var det första onsdagen i månaden så utöver standardinformationen som namn och QTH rapporterade jag även in väderförhållandena.
 
