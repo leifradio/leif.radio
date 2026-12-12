@@ -61,6 +61,7 @@
       pskReports: "PSKReporter: %s %s",
       conditions: "Konditioner: solflöde %s, K-index %s",
       updated: "Uppdaterad %s",
+      tz: "svensk tid",
       noData: "Ingen data"
     },
     en: {
@@ -75,6 +76,7 @@
       pskReports: "PSKReporter: %s %s",
       conditions: "Conditions: solar flux %s, K-index %s",
       updated: "Updated %s",
+      tz: "Swedish time",
       noData: "No data"
     }
   };
@@ -146,26 +148,33 @@
   function fmtKm(km) {
     return Number(km).toLocaleString(lang() === "sv" ? "sv-SE" : "en-GB", { maximumFractionDigits: 0 });
   }
+  var STHLM = new Intl.DateTimeFormat("sv-SE", {
+    timeZone: "Europe/Stockholm", year: "numeric", month: "2-digit", day: "2-digit",
+    hour: "2-digit", minute: "2-digit", hour12: false
+  });
+  function sthlmParts(date) {
+    var p = { year: "", month: "", day: "", hour: "", minute: "" };
+    STHLM.formatToParts(date).forEach(function (part) {
+      if (part.type in p) p[part.type] = part.value;
+    });
+    if (p.hour === "24") p.hour = "00";
+    return p;
+  }
+  // Visar alltid svensk tid (Europe/Stockholm), t.ex. "10:05 (svensk tid)".
   function fmtTime(iso, updatedIso) {
     if (!iso) return "";
     var tDate = new Date(iso);
     if (isNaN(tDate.getTime())) return iso;
-    var hh = String(tDate.getUTCHours()).padStart(2, "0");
-    var mm = String(tDate.getUTCMinutes()).padStart(2, "0");
-    var clock = hh + ":" + mm + " UTC";
+    var tp = sthlmParts(tDate);
+    var clock = tp.hour + ":" + tp.minute + " (" + t("tz") + ")";
     if (updatedIso) {
       var uDate = new Date(updatedIso);
       if (!isNaN(uDate.getTime())) {
-        var same = tDate.getUTCFullYear() === uDate.getUTCFullYear() &&
-          tDate.getUTCMonth() === uDate.getUTCMonth() &&
-          tDate.getUTCDate() === uDate.getUTCDate();
-        if (same) return clock;
+        var up = sthlmParts(uDate);
+        if (tp.year === up.year && tp.month === up.month && tp.day === up.day) return clock;
       }
     }
-    var y = tDate.getUTCFullYear();
-    var mo = String(tDate.getUTCMonth() + 1).padStart(2, "0");
-    var d = String(tDate.getUTCDate()).padStart(2, "0");
-    return y + "-" + mo + "-" + d + " " + clock;
+    return tp.year + "-" + tp.month + "-" + tp.day + " " + clock;
   }
   function isoFromEpoch(epoch) {
     return new Date(Number(epoch) * 1000).toISOString().replace(/\.\d{3}Z$/, "Z");

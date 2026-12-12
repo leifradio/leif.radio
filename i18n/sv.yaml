@@ -59,6 +59,7 @@ live_status:
     other: "PSKReporter: {{ .Count }} rapporter"
   conditions: "Konditioner: solflöde %s, K-index %s"
   updated: "Uppdaterad %s"
+  tz: "svensk tid"
   sources: "Källa: Reverse Beacon Network, PSKReporter och N0NBH"
   map_label: "Skimmers och mottagare som hört SM4T det senaste dygnet"
   home: "QTH"

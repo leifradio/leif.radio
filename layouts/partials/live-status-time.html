@@ -1,9 +1,13 @@
+{{- /* Visar tid i svensk tid (Europe/Stockholm). Indata är ISO-tid, oftast i UTC (Z). */ -}}
+{{- $loc := (time.AsTime "2000-01-01T00:00:00" "Europe/Stockholm").Location -}}
 {{- $t := time.AsTime .value -}}
 {{- $u := time.AsTime .updated -}}
-{{- if and $t $u (eq ($t.UTC.Format "2006-01-02") ($u.UTC.Format "2006-01-02")) -}}
-  {{- $t.UTC.Format "15:04 UTC" -}}
+{{- if $t -}}{{- $t = $t.In $loc -}}{{- end -}}
+{{- if $u -}}{{- $u = $u.In $loc -}}{{- end -}}
+{{- if and $t $u (eq ($t.Format "2006-01-02") ($u.Format "2006-01-02")) -}}
+  {{- printf "%s (%s)" ($t.Format "15:04") (i18n "live_status.tz") -}}
 {{- else if $t -}}
-  {{- $t.UTC.Format "2006-01-02 15:04 UTC" -}}
+  {{- printf "%s (%s)" ($t.Format "2006-01-02 15:04") (i18n "live_status.tz") -}}
 {{- else -}}
   {{- .value -}}
 {{- end -}}
