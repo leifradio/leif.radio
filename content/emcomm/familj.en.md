@@ -11,13 +11,13 @@ showDateUpdated = false
 showHero = false
 +++
 
-Amateur radio does not help my family if they cannot reach me. Most people around me have no licence, and without a certificate you may not transmit on the amateur bands (the exception is training and demonstration under the supervision of a certificate holder, section 27 of [PTSFS 2025:1](https://pts.se/regelbibliotek/foreskrifter-ptsfs-20251-om-undantag-fran-tillstandsplikt-for-anvandning-av-vissa-radiosandare/)). So I need a few simple ways of reaching each other that do not need a certificate, and a plan that everyone knows before anything happens.
+Amateur radio does not help my family if they cannot reach me. Most people around me have no licence, and without a certificate you may not transmit on the amateur bands. So you need a few simple ways of reaching each other that do not need a certificate, and a plan that everyone knows before anything happens.
 
 This page summarises what can be used without a licence and gives a template for the plan. The details about the radio types are on [Handheld radio](/en/emcomm/quick-guides/komradio/). Which bands I listen on myself is on [Frequencies and listening schedule](/en/emcomm/frequencies/) and [NVIS and local-area antennas](/en/emcomm/nvis/).
 
 ## What you can use without a certificate
 
-The rules come from the PTS regulations PTSFS 2025:1 on exemption from licensing. The equipment shares the frequencies with others, and PTS writes that its users have a higher risk of interference and no right to protection from it ([PTS on exemptions](https://pts.se/radio/radiotillstand/undantag-fran-tillstandsplikt/), in Swedish).
+The rules come from the PTS regulations.
 
 | Type | Frequency | Power and conditions | Range | Source |
 | --- | --- | --- | --- | --- |
@@ -35,7 +35,7 @@ More details, with notes on channel numbers and on what applies to hunting radio
 
 ## The plan on paper
 
-Radios and batteries are only half the solution. The rest is agreements made beforehand, and they should be on paper. A plan that only sits in a phone or on a computer does not help when the power is gone. Print the page, fill it in by hand and keep it together with the radio.
+Radios and batteries are only half the solution. The rest is agreements made beforehand, and they need to be on paper. A plan that only sits in a phone or on a computer does not help when the power is gone. Print the page, fill it in by hand and keep it together with the radio.
 
 The Swedish Civil Defence and Resilience Agency (MCF) gives some advice that fits here ([MCF: access to communication in a crisis](https://www.mcf.se/sv/rad-till-privatpersoner/hemberedskap---preppa-for-en-vecka/tillgang-till-kommunikation-i-kris/), in Swedish):
 
@@ -87,7 +87,7 @@ Keep it short and clear. Four things should be in it: where I am, how I am, what
 
 ## Neighbours
 
-Neighbours are often the ones closest when something happens, and they are within PMR446 range. It can be worth asking beforehand whether they have a radio, whether they want to take part and on which channel. I cannot decide for anyone else, so it is an offer and not a requirement. Messages on PMR446 are heard by everyone listening on the channel, so do not send anything you do not want heard.
+Neighbours are often the ones closest when something happens, and they are within PMR446 range. It can be worth asking beforehand whether they have a radio, whether they want to take part and on which channel. You cannot decide for anyone else, so it is an offer and not a requirement. Keep in mind that messages on PMR446 are heard by everyone listening on the channel, so do not send anything you do not want heard.
 
 ## See also
 

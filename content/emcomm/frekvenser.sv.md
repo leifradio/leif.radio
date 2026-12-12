@@ -1,7 +1,7 @@
 +++
 title = "Frekvenser och passningstider"
 url = "/krissamband/frekvenser/"
-description = "Frekvenser och tider för krissamband i närområdet: IARU:s mötespunkter, digitala moder, anrop och repeatrar i Borlänge och Dalarna, regelbundna övningar med källa och förslag till egna passningstider."
+description = "Frekvenser och tider för krissamband i närområdet: IARU:s mötespunkter, digitala moder, anrop och repeatrar i Borlänge och Dalarna samt förslag till egna passningstider."
 weight = 11
 showDate = false
 showAuthor = false
@@ -22,7 +22,7 @@ IARU Region 1 har en lista över *Centres of Activity* för nödtrafik. Det är 
 | Frekvens | Band | Anmärkning | Källa |
 | --- | --- | --- | --- |
 | 3 760 kHz | 80 m | Kväll och natt, se [NVIS](/krissamband/nvis/) | [IARU Region 1](https://www.iaru-r1.org/about-us/committees-and-working-groups/emcom/emergency-communications-frequencies/) |
-| 7 110 kHz | 40 m | Dagtid. SSA använder frekvensen för sina månatliga övningar, se nedan | IARU Region 1, SSA |
+| 7 110 kHz | 40 m | Dagtid. SSA använder frekvensen för sina månatliga övningar | IARU Region 1, SSA |
 | 14 300 kHz | 20 m | Långa avstånd, inte närområdet | IARU Region 1 |
 | 18 160 kHz | 17 m | Långa avstånd | IARU Region 1 |
 | 21 360 kHz | 15 m | Långa avstånd | IARU Region 1 |

@@ -11,13 +11,13 @@ showDateUpdated = false
 showHero = false
 +++
 
-Amatörradio hjälper inte familjen om de inte kan nå mig. De flesta i min närhet har inget certifikat, och utan certifikat får man inte sända på amatörbanden (undantaget är utbildning och förevisning under uppsikt av en certifikatinnehavare, 27 § i [PTSFS 2025:1](https://pts.se/regelbibliotek/foreskrifter-ptsfs-20251-om-undantag-fran-tillstandsplikt-for-anvandning-av-vissa-radiosandare/)). Därför behöver jag några enkla sätt att nå varandra som inte kräver certifikat, och en plan som alla känner till innan något händer.
+Amatörradio hjälper inte familjen om de inte kan nå mig. De flesta i min närhet har inget certifikat, och utan certifikat får man inte sända på amatörbanden. Därför behöver man några enkla sätt att nå varandra som inte kräver certifikat, och en plan som alla känner till innan något händer.
 
 Den här sidan sammanfattar vad som går att använda utan tillstånd och ger en mall för planen. Detaljerna om radiotyperna finns på [Komradio](/krissamband/lathundar/komradio/). Vilka band jag själv lyssnar på står på [Frekvenser och passningstider](/krissamband/frekvenser/) och [NVIS och antenner för närområdet](/krissamband/nvis/).
 
 ## Vad man får använda utan certifikat
 
-Reglerna kommer från PTS föreskrifter PTSFS 2025:1 om undantag från tillståndsplikt. Utrustningen delar frekvenserna med andra, och PTS skriver att den som använder den har större risk för störningar och inte har rätt till skydd mot dem ([PTS om undantag](https://pts.se/radio/radiotillstand/undantag-fran-tillstandsplikt/)).
+Reglerna kommer från PTS föreskrifter.
 
 | Typ | Frekvens | Effekt och villkor | Räckvidd | Källa |
 | --- | --- | --- | --- | --- |
@@ -35,7 +35,7 @@ Fler detaljer, med fotnoter om kanalnummer och om vad som gäller för jaktradio
 
 ## Planen på papper
 
-Radio och batterier är bara halva lösningen. Resten är överenskommelser som man har gjort innan, och de ska finnas på papper. En plan som bara ligger i en telefon eller på en dator hjälper inte när strömmen är borta. Skriv ut sidan, fyll i för hand och förvara den tillsammans med radion.
+Radio och batterier är bara halva lösningen. Resten är överenskommelser som man har gjort innan, och de behöver finnas på papper. En plan som bara ligger i en telefon eller på en dator hjälper inte när strömmen är borta. Skriv ut sidan, fyll i för hand och förvara den tillsammans med radion.
 
 Myndigheten för civilt försvar och beredskap (MCF) ger några råd som passar här ([MCF: tillgång till kommunikation i kris](https://www.mcf.se/sv/rad-till-privatpersoner/hemberedskap---preppa-for-en-vecka/tillgang-till-kommunikation-i-kris/)):
 
@@ -87,7 +87,7 @@ Håll det kort och tydligt. Det som ska med är fyra saker: var jag är, hur jag
 
 ## Grannar
 
-Grannar är ofta de som är närmast när något händer, och de ligger inom PMR446:s räckvidd. Det kan vara värt att fråga i förväg om de har en radio, om de vill vara med och på vilken kanal. Jag kan inte bestämma åt någon annan, så det blir ett erbjudande och inte en förutsättning. Meddelanden på PMR446 hörs av alla som lyssnar på kanalen, så man ska inte sända något man inte vill ska höras.
+Grannar är ofta de som är närmast när något händer, och de ligger inom PMR446:s räckvidd. Det kan vara värt att fråga i förväg om de har en radio, om de vill vara med och på vilken kanal. Man kan inte bestämma åt någon annan, så det blir ett erbjudande och inte en förutsättning. Tänk på att meddelanden på PMR446 hörs av alla som lyssnar på kanalen, så man ska inte sända något man inte vill ska höras.
 
 ## Se också
 

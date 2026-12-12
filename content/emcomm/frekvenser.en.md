@@ -1,7 +1,7 @@
 +++
 title = "Frequencies and listening schedule"
 url = "/en/emcomm/frequencies/"
-description = "Frequencies and times for emergency communications close to home: IARU centres of activity, digital modes, calling frequencies and repeaters in Borlänge and Dalarna, regular exercises with sources and suggestions for your own listening schedule."
+description = "Frequencies and times for emergency communications close to home: IARU centres of activity, digital modes, calling frequencies and repeaters in Borlänge and Dalarna, and suggestions for your own listening schedule."
 weight = 11
 showDate = false
 showAuthor = false
@@ -22,7 +22,7 @@ IARU Region 1 has a list of *Centres of Activity* for emergency traffic. They ar
 | Frequency | Band | Note | Source |
 | --- | --- | --- | --- |
 | 3,760 kHz | 80 m | Evening and night, see [NVIS](/en/emcomm/nvis/) | [IARU Region 1](https://www.iaru-r1.org/about-us/committees-and-working-groups/emcom/emergency-communications-frequencies/) |
-| 7,110 kHz | 40 m | Daytime. SSA uses the frequency for its monthly exercises, see below | IARU Region 1, SSA |
+| 7,110 kHz | 40 m | Daytime. SSA uses the frequency for its monthly exercises | IARU Region 1, SSA |
 | 14,300 kHz | 20 m | Long distances, not the local area | IARU Region 1 |
 | 18,160 kHz | 17 m | Long distances | IARU Region 1 |
 | 21,360 kHz | 15 m | Long distances | IARU Region 1 |
