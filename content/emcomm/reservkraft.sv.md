@@ -91,6 +91,8 @@ De interna batterierna är smidiga, men har begränsad kapacitet. För längre d
 
 ## Min egen setup
 
+**Mitt mål.** Mitt mål är att ha beredskap för cirka 30 dagar, både när det gäller kriskommunikation och allt annat som behövs för att klara sig bra på egen hand: mat, vatten och övrigt.
+
 **Hemma.** Vid hemmastationen har jag fyra LiFePO4-batterier på 100 Ah vardera.
 
 **Portabelt.** Portabelt har jag ett LiFePO4-batteri på 100 Ah och ett på 50 Ah. Utöver det har jag flera olika mindre Bioenno-batterier.
@@ -124,6 +126,8 @@ Här räknar jag på hur länge batterierna räcker med ungefär 2 timmars radio
 **Portabelt, beräkning vid 1:4:** radion drar i medel 0,2 × 2,5 + 0,8 × 0,1 = 0,58 A. Med laptopen blir det 0,58 + 2,5 ≈ 3,1 A, och på 2 timmar ungefär 6,2 Ah per dag. Då räcker batterierna 135 / 6,2 ≈ 22 dagar. Laptopen står för ungefär 80 % av förbrukningen (2,5 av 3,1 A), så det är den som avgör hur länge det räcker portabelt.
 
 Om man bara räknar med 80 % användbar kapacitet blir det ungefär 10 % kortare tid, alltså runt 20 dagar i stället för 22. Med solcellerna och elverken räcker det längre, så länge de hinner ladda mer än det som används. Tänk också på att batterierna kan behövas till annat än radion, till exempel belysning, och att det blir mindre vid kyla.
+
+Vid 2 timmars radio per dag räcker batterierna alltså ungefär 3–4 veckor utan uppladdning. Det är solcellerna och elverken som tar mig hela vägen till mitt mål på 30 dagar.
 
 ## Tumregler
 

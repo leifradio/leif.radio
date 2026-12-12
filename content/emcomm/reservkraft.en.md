@@ -91,6 +91,8 @@ The internal batteries are convenient but have limited capacity. For longer oper
 
 ## My own setup
 
+**My goal.** My goal is to be prepared for about 30 days, both for emergency communication and for everything else needed to manage well on my own: food, water and the rest.
+
 **Home.** At the home station I have four LiFePO4 batteries of 100 Ah each.
 
 **Portable.** Portable, I have one 100 Ah and one 50 Ah LiFePO4 battery. In addition, I have several smaller Bioenno batteries.
@@ -124,6 +126,8 @@ Here I calculate how long the batteries last with about 2 hours of radio per day
 **Portable, calculation at 1:4:** the radio draws 0.2 × 2.5 + 0.8 × 0.1 = 0.58 A on average. With the laptop that is 0.58 + 2.5 ≈ 3.1 A, and over 2 hours about 6.2 Ah per day. The batteries then last 135 / 6.2 ≈ 22 days. The laptop accounts for about 80% of the consumption (2.5 of 3.1 A), so it is what decides how long things last portable.
 
 If you only count on 80% usable capacity, the time is about 10% shorter, around 20 days instead of 22. With the solar panels and the generators it lasts longer, as long as they manage to charge more than is used. Also keep in mind that the batteries may be needed for other things than the radio, such as lighting, and that cold reduces the capacity.
+
+At 2 hours of radio per day, the batteries thus last about 3–4 weeks without recharging. It is the solar panels and the generators that take me all the way to my goal of 30 days.
 
 ## Rules of thumb
 
