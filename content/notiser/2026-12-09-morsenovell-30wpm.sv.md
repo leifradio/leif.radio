@@ -5,4 +5,4 @@ notis_type = "youtube"
 link = "https://youtu.be/b4PtVq8LFcM"
 +++
 
-THE BAKER ON HARBOR STREET, med extra ordmellanrum.
+The Baker on Harbor Street, med extra ordmellanrum.

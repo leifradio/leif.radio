@@ -5,4 +5,4 @@ notis_type = "youtube"
 link = "https://youtu.be/qNHhRfvnRcA"
 +++
 
-THE CROSSWORD AT THE CORNER CAFE, med extra ordmellanrum.
+The Crossword at the Corner Cafe, med extra ordmellanrum.

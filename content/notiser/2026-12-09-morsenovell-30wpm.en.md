@@ -5,4 +5,4 @@ notis_type = "youtube"
 link = "https://youtu.be/b4PtVq8LFcM"
 +++
 
-THE BAKER ON HARBOR STREET, with an extra word space.
+The Baker on Harbor Street, with an extra word space.

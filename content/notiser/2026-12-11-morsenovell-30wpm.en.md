@@ -5,4 +5,4 @@ notis_type = "youtube"
 link = "https://youtu.be/qNHhRfvnRcA"
 +++
 
-THE CROSSWORD AT THE CORNER CAFE, with an extra word space.
+The Crossword at the Corner Cafe, with an extra word space.

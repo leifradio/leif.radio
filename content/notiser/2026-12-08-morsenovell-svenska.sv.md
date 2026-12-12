@@ -5,4 +5,4 @@ notis_type = "youtube"
 link = "https://youtu.be/Qcg4eyfW5EQ"
 +++
 
-MORFARS RADIO, med extra ordmellanrum.
+Morfars radio, med extra ordmellanrum.
