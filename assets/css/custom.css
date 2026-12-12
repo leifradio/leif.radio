@@ -1391,3 +1391,17 @@ img.rounded-full {
   .prose .reservkraft-meters { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
   .prose .reservkraft-meters figure.reservkraft-meter { max-width: 540px; width: 100%; margin-left: auto; margin-right: auto; }
 }
+
+/* Karusellen på mobil: prickarna ligger under bilden (till höger, på bildtextraden) så de inte täcker motivet */
+@media (max-width: 639px) {
+  .carousel-root { padding-bottom: 0.75rem; }
+  [data-twe-carousel-init][style*="--carousel-aspect"] .carousel-indicators[data-twe-carousel-indicators] {
+    top: auto !important;
+    bottom: 0.75rem !important;
+    left: auto !important;
+    right: 0.25rem !important;
+    margin: 0 !important;
+    justify-content: flex-end !important;
+  }
+  .carousel-indicators button { background-color: currentColor !important; width: 22px !important; }
+}

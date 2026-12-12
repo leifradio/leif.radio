@@ -68,13 +68,13 @@
 {{ if not .Parent }}<div class="width-patch"></div>{{ end }}
 <div
   id="{{ $id }}"
-  class="relative"
+  class="carousel-root relative"
   style="container-type: inline-size; --carousel-aspect: calc({{ $aspecty }} / {{ $aspectx }});"
   data-twe-carousel-init
   data-twe-ride="carousel"
   data-twe-interval="{{ $interval }}">
   <div
-    class="absolute right-0 left-0 z-2 mx-[15%] mb-10 flex list-none justify-center p-0"
+    class="carousel-indicators absolute right-0 left-0 z-2 mx-[15%] mb-10 flex list-none justify-center p-0"
     style="top: calc(100cqi * {{ $aspecty }} / {{ $aspectx }} - 2.5rem);"
     data-twe-carousel-indicators>
     {{ $num := 0 }}
