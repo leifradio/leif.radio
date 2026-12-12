@@ -27,7 +27,7 @@ Reglerna kommer från PTS föreskrifter.
 
 Fler detaljer, med fotnoter om kanalnummer och om vad som gäller för jaktradio:
 
-- **PMR446.** PTS anger inga kanalnummer. De 16 analoga kanalerna med 12,5 kHz kanaldelning kommer från CEPT:s beslut ECC/DEC/(15)05, och äldre apparater har bara 8 kanaler. Alla apparater måste vara inställda på samma kanal. Det finns inte någon officiell svensk nödkanal för PMR446 som jag har hittat.
+- **PMR446.** PTS anger inga kanalnummer. De 16 analoga kanalerna med 12,5 kHz kanaldelning kommer från CEPT:s beslut ECC/DEC/(15)05, och äldre apparater har bara 8 kanaler. Alla apparater måste vara inställda på samma kanal.
 - **Jaktradio.** Frekvenserna anges i PTS föreskrifter för *mobila radiosändare för jord- och skogsbruk samt jakt*. De fyra lägsta (155,400–155,475 MHz) får inte användas på svenskt inre vatten eller i territorialvatten. Paragrafen nämner inget jaktkort, och SRFA skriver att alla får sända om utrustningen och användningen följer reglerna. Den är ändå avsedd för just det användningsområdet, så för vardagligt familjebruk är PMR446 det enklare valet. Kontrollera med PTS om du är osäker. En amatörradio som kan ställas in på 155 MHz gör inte sändningen tillståndsfri.
 - **Meshtastic.** Alla noder måste ha samma region (EU_868), samma modempreset och samma frekvensplats. Min egen nod ska inte vara inställd på mer effekt än reglerna tillåter. MeshCore och liknande system har egna standardvärden som jag inte har kunnat kontrollera här, så *kontrollera i appen mot PTS-tabellen* innan du använder dem.
 
