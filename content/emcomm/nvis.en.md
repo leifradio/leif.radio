@@ -90,7 +90,7 @@ These are the heights for my bands. The length is only a starting point that mus
 
 ### The Chameleon antennas
 
-I have the Chameleon NVIS, CHA LEFS4010, CHA LEFS8010 and CHA Feather, and they are made for portable use and, as far as the Chameleon NVIS is concerned, for exactly this purpose. You can read more about what I have on the page [Equipment](/about/utrustning/).
+I have the Chameleon NVIS, CHA LEFS4010, CHA LEFS8010 and CHA Feather, and they are all made for portable use. The Chameleon NVIS is made for exactly this. You can read more about what I have on the page [Equipment](/about/utrustning/).
 
 ## Tips for portable use
 

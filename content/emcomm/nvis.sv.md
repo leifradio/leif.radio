@@ -90,7 +90,7 @@ Det här blir höjderna för mina band. Längden är en startpunkt som måste tr
 
 ### Chameleon-antennerna
 
-Jag har Chameleon NVIS, CHA LEFS4010, CHA LEFS8010 och CHA Feather, och de är gjorda för portabelt bruk och vad det gäller Chameleon NVIS för just detta ändamål. Läs mer om vad jag har på sidan [Utrustning](/about/utrustning/).
+Jag har Chameleon NVIS, CHA LEFS4010, CHA LEFS8010 och CHA Feather, och alla är gjorda för portabelt bruk. Chameleon NVIS är gjord just för det här. Läs mer om vad jag har på sidan [Utrustning](/about/utrustning/).
 
 ## Tips för portabelt
 

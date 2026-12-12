@@ -19,8 +19,9 @@ showDateUpdated = false
 
 Används vid portabel körning.
 
-- **Transceiver:** Lab599 TX-500MP med LiNK500MP mk3
+- **Transceiver:** Lab599 TX-500MP med LiNK500MP MK3
 - **Transceiver:** Elecraft KX2, liten portabel HF-transceiver
 - **Antenn:** Chameleon Feather, EFHW
 - **Antenn:** Chameleon CHA LEFS4010, trådantenn för portabelt bruk
+- **Antenn:** Chameleon CHA LEFS8010, trådantenn för portabelt bruk
 - **Antenn:** Chameleon CHA NVIS, NVIS-antenn för portabelt bruk
