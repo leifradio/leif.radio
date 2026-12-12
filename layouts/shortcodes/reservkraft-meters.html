@@ -1,0 +1,9 @@
+{{- /* Reservkraft: två mätare sida vid sida (Reservkraft t.v., Mat & vatten t.h.), staplade på mobil. */ -}}
+<div class="reservkraft-meters">
+  <figure class="reservkraft-meter">
+    <img src="{{ (.Get "left") | relURL }}" alt="{{ .Get "leftAlt" }}" loading="eager" />
+  </figure>
+  <figure class="reservkraft-meter">
+    <img src="{{ (.Get "right") | relURL }}" alt="{{ .Get "rightAlt" }}" loading="eager" />
+  </figure>
+</div>

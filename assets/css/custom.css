@@ -1375,3 +1375,18 @@ img.rounded-full {
 /* Reservkraft: mätarbilden, max ca 540 px och centrerad på desktop, full bredd på mobil */
 .prose figure.reservkraft-meter { max-width: 540px; margin-left: auto; margin-right: auto; }
 .prose figure.reservkraft-meter img { display: block; width: 100%; height: auto; }
+
+/* Reservkraft: två mätare sida vid sida, lika stora; staplade på mobil */
+.prose .reservkraft-meters {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+  align-items: start;
+  margin-top: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+.prose .reservkraft-meters figure.reservkraft-meter { max-width: none; margin: 0; }
+@media (max-width: 639px) {
+  .prose .reservkraft-meters { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+  .prose .reservkraft-meters figure.reservkraft-meter { max-width: 540px; width: 100%; margin-left: auto; margin-right: auto; }
+}

@@ -11,7 +11,7 @@ showDateUpdated = false
 showHero = false
 +++
 
-{{< figure src="/img/matare-sv.svg" alt="Reservkraftmätare med nålen på 30 dagar" class="w-full" figureClass="reservkraft-meter" >}}
+{{< reservkraft-meters left="/img/matare-sv.svg" leftAlt="Reservkraftmätare med nålen på 30 dagar" right="/img/matare-mat-sv.svg" rightAlt="Mat- och vattenmätare med nålen på 22 dagar" >}}
 
 En radio som går på 12 V kan fortsätta fungera när elnätet och mobilnäten ligger nere. Det är en av anledningarna till att radioamatörer har en plats i krisberedskapen. Men det förutsätter att strömförsörjningen är genomtänkt och testad i förväg. Den här sidan samlar det jag tycker är bra att veta om reservkraft för amatörradio. För hur man sedan kommunicerar finns sidorna [E-post](/krissamband/epost/) och [Chatt](/krissamband/chatt/).
 
@@ -94,6 +94,8 @@ De interna batterierna är smidiga, men har begränsad kapacitet. För längre d
 ## Min egen setup
 
 **Mitt mål.** Mitt mål är att ha beredskap för cirka 30 dagar, både när det gäller kriskommunikation och allt annat som behövs för att klara sig bra på egen hand: mat, vatten och övrigt.
+
+**Mat och vatten.** Utan mat och vatten spelar elektrisk reservkraft ingen roll, så se till att du har så att du klarar dig. För mitt hushåll ligger vi just nu på cirka 22 dagars matförråd, så vi ska anstränga oss lite till för att förlänga det med någon vecka.
 
 **Hemma.** Vid hemmastationen har jag fyra LiFePO4-batterier på 100 Ah vardera.
 

@@ -11,7 +11,7 @@ showDateUpdated = false
 showHero = false
 +++
 
-{{< figure src="/img/matare-en.svg" alt="Backup power meter with the needle at 30 days" class="w-full" figureClass="reservkraft-meter" >}}
+{{< reservkraft-meters left="/img/matare-en.svg" leftAlt="Backup power meter with the needle at 30 days" right="/img/matare-mat-en.svg" rightAlt="Food and water meter with the needle at 22 days" >}}
 
 A radio that runs on 12 V can keep working when the power grid and mobile networks are down. That is one of the reasons radio amateurs have a place in crisis preparedness. But it requires the power supply to be thought through and tested in advance. This page collects what I think is good to know about backup power for amateur radio. For how to communicate once you are on the air, see the [Email](/en/emcomm/email/) and [Chat](/en/emcomm/chat/) pages.
 
@@ -94,6 +94,8 @@ The internal batteries are convenient but have limited capacity. For longer oper
 ## My own setup
 
 **My goal.** My goal is to be prepared for about 30 days, both for emergency communication and for everything else needed to manage well on my own: food, water and the rest.
+
+**Food and water.** Without food and water, backup power doesn't matter, so make sure you have enough to get by. My household currently has about 22 days of food stored, so we need to make a bit more of an effort to extend that by another week or so.
 
 **Home.** At the home station I have four LiFePO4 batteries of 100 Ah each.
 
