@@ -37,7 +37,7 @@ More details, with notes on channel numbers and on what applies to hunting radio
 
 Radios and batteries are only half the solution. The rest is agreements made beforehand, and they need to be on paper. A plan that only sits in a phone or on a computer does not help when the power is gone. Print the page, fill it in by hand and keep it together with the radio.
 
-The Swedish Civil Defence and Resilience Agency (MCF) gives some advice that fits here ([MCF: access to communication in a crisis](https://www.mcf.se/sv/rad-till-privatpersoner/hemberedskap---preppa-for-en-vecka/tillgang-till-kommunikation-i-kris/), in Swedish):
+The Swedish Agency for Civil Defence (MCF) gives some advice that fits here ([MCF: access to communication in a crisis](https://www.mcf.se/sv/rad-till-privatpersoner/hemberedskap---preppa-for-en-vecka/tillgang-till-kommunikation-i-kris/), in Swedish):
 
 - Sveriges Radio P4 is the preparedness channel. You then need a radio that runs on battery, solar or a crank.
 - Write important phone numbers on paper.

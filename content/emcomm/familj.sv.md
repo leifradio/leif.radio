@@ -37,7 +37,7 @@ Fler detaljer, med fotnoter om kanalnummer och om vad som gäller för jaktradio
 
 Radio och batterier är bara halva lösningen. Resten är överenskommelser som man har gjort innan, och de behöver finnas på papper. En plan som bara ligger i en telefon eller på en dator hjälper inte när strömmen är borta. Skriv ut sidan, fyll i för hand och förvara den tillsammans med radion.
 
-Myndigheten för civilt försvar och beredskap (MCF) ger några råd som passar här ([MCF: tillgång till kommunikation i kris](https://www.mcf.se/sv/rad-till-privatpersoner/hemberedskap---preppa-for-en-vecka/tillgang-till-kommunikation-i-kris/)):
+Myndigheten för civilt försvar (MCF) ger några råd som passar här ([MCF: tillgång till kommunikation i kris](https://www.mcf.se/sv/rad-till-privatpersoner/hemberedskap---preppa-for-en-vecka/tillgang-till-kommunikation-i-kris/)):
 
 - Sveriges Radio P4 är beredskapskanalen. Man behöver då en radio som går på batteri, sol eller vev.
 - Skriv ner viktiga telefonnummer på papper.
