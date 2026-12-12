@@ -25,7 +25,7 @@ On higher bands such as 20 metres the signal leaves at a flatter angle and lands
 
 I count cautiously on a few hundred kilometres and do not hope for more. How far it reaches on a given day depends on frequency, time of day, solar activity and antenna.
 
-The distances below are as the crow flies from Borlänge, local area:
+The distances below are as the crow flies from Borlänge:
 
 | Place | Distance from Borlänge (approx.) |
 | --- | --- |

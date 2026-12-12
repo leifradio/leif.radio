@@ -23,3 +23,4 @@ Used for portable operation.
 - **Transceiver:** Elecraft KX2, compact portable HF transceiver
 - **Antenna:** Chameleon Feather, EFHW
 - **Antenna:** Chameleon CHA LEFS4010, wire antenna for portable use
+- **Antenna:** Chameleon CHA NVIS, NVIS antenna for portable use

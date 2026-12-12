@@ -23,3 +23,4 @@ Används vid portabel körning.
 - **Transceiver:** Elecraft KX2, liten portabel HF-transceiver
 - **Antenn:** Chameleon Feather, EFHW
 - **Antenn:** Chameleon CHA LEFS4010, trådantenn för portabelt bruk
+- **Antenn:** Chameleon CHA NVIS, NVIS-antenn för portabelt bruk
