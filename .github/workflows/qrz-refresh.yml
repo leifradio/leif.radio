@@ -1,0 +1,110 @@
+name: QRZ-karta och ATNO
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: qrz-refresh
+  cancel-in-progress: false
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 50
+
+      - name: Hämta QSO från QRZ Logbook
+        env:
+          QRZ_LOGBOOK_API_KEY: ${{ secrets.QRZ_LOGBOOK_API_KEY }}
+        run: python3 scripts/fetch-qrz-map.py
+
+      - name: Kolla nya ATNO
+        id: atno
+        run: |
+          python3 scripts/check-atno.py | tee /tmp/atno.log
+          # En rad per ny ATNO: "new ATNO <dxcc>: Ny ATNO: <namn>"
+          grep -E '^new ATNO ' /tmp/atno.log | sed -E 's/^new ATNO [^:]*: Ny ATNO: //' > /tmp/atno-entities.txt || true
+          git ls-files --others --exclude-standard 'content/notiser/*-atno-*.sv.md' > /tmp/atno-notiser.txt
+          echo "count=$(wc -l < /tmp/atno-notiser.txt | tr -d ' ')" >> "$GITHUB_OUTPUT"
+
+      - name: Har något ändrats på riktigt?
+        id: diff
+        run: |
+          # generated/updated är bara tidsstämplar och ska inte ge en ny commit varje kvart.
+          python3 - <<'PY'
+          import json, os, subprocess
+          files = ["static/data/qsos.json", "static/data/qso-summary.json", "data/qso-log.json", "data/atno-baseline.json"]
+          def strip(o):
+              if isinstance(o, dict):
+                  return {k: strip(v) for k, v in o.items() if k not in ("generated", "updated")}
+              if isinstance(o, list):
+                  return [strip(x) for x in o]
+              return o
+          changed = False
+          for f in files:
+              new = json.load(open(f, encoding="utf-8"))
+              old_raw = subprocess.run(["git", "show", "HEAD:" + f], capture_output=True, text=True)
+              if old_raw.returncode != 0 or strip(json.loads(old_raw.stdout)) != strip(new):
+                  changed = True
+          untracked = subprocess.run(["git", "ls-files", "--others", "--exclude-standard", "content/notiser"], capture_output=True, text=True).stdout.strip()
+          if untracked:
+              changed = True
+          with open(os.environ["GITHUB_OUTPUT"], "a") as out:
+              out.write("changed=" + ("true" if changed else "false") + "\n")
+          print("changed:", changed)
+          PY
+
+      - name: Commit och push
+        id: push
+        if: steps.diff.outputs.changed == 'true'
+        run: |
+          git config user.name "leif-radio-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add static/data/qsos.json static/data/qso-summary.json data/qso-log.json data/atno-baseline.json
+          git add 'content/notiser/*-atno-*.sv.md' 'content/notiser/*-atno-*.en.md'
+          git commit -m "QSO-karta: uppdatering"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 5
+          done
+          echo "push misslyckades" >&2
+          exit 1
+
+      - name: Bygg och publicera sajten
+        # Push med GITHUB_TOKEN triggar inte andra workflows, så Pages-bygget startas här.
+        if: steps.push.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run hugo.yml --ref main
+
+      - name: Signal om ny ATNO
+        if: steps.push.outcome == 'success' && steps.atno.outputs.count != '0'
+        env:
+          ATNO_WEBHOOK_URL: ${{ secrets.ATNO_WEBHOOK_URL }}
+          ATNO_WEBHOOK_SECRET: ${{ secrets.ATNO_WEBHOOK_SECRET }}
+        run: |
+          if [ -z "$ATNO_WEBHOOK_URL" ] || [ -z "$ATNO_WEBHOOK_SECRET" ]; then
+            echo "Webhook-hemligheter saknas, hoppar över."
+            exit 0
+          fi
+          paste -d'\t' /tmp/atno-entities.txt /tmp/atno-notiser.txt | while IFS=$'\t' read -r entity notis; do
+            body=$(ENTITY="$entity" NOTIS="$notis" python3 -c 'import json,os; print(json.dumps({"entity": os.environ["ENTITY"], "notis": os.environ["NOTIS"]}))')
+            curl -sS --fail-with-body -X POST "$ATNO_WEBHOOK_URL" \
+              -H "Content-Type: application/json" \
+              -H "Authorization: Bearer $ATNO_WEBHOOK_SECRET" \
+              -d "$body" >/dev/null || echo "Webhook misslyckades för $entity"
+          done
