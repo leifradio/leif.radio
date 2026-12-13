@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+{{- $en := eq .Language.Lang "en" -}}
+<html lang="{{ .Language.Lang }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ if $en }}This page has moved{{ else }}Sidan har flyttat{{ end }} &middot; Leif.radio</title>
+    <link rel="canonical" href="{{ .Permalink }}">
+    <meta name="robots" content="noindex">
+    <meta http-equiv="refresh" content="0; url={{ .Permalink }}">
+    <style>
+      body { margin: 0; background: #2B2A22; color: #EDE6D3; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; line-height: 1.5; }
+      main { max-width: 36rem; margin: 0 auto; padding: 3rem 1.25rem; }
+      h1 { font-size: 1.6rem; margin: 0 0 1rem; }
+      a { color: #E0A030; }
+      .en { opacity: 0.85; }
+      .home { margin-top: 2rem; font-size: 0.9rem; }
+    </style>
+  </head>
+  <body>
+    <main>
+      {{ if $en }}
+      <h1>This page has moved</h1>
+      <p>You can find it here now: <a href="{{ .Permalink }}">{{ .Permalink }}</a></p>
+      {{ else }}
+      <h1>Sidan har flyttat</h1>
+      <p>Du hittar den här nu: <a href="{{ .Permalink }}">{{ .Permalink }}</a></p>
+      <p class="en" lang="en">This page has moved: <a href="{{ .Permalink }}" lang="en">{{ .Permalink }}</a></p>
+      {{ end }}
+      <p class="home"><a href="{{ .Site.Home.RelPermalink }}">Leif.radio</a></p>
+    </main>
+  </body>
+</html>
