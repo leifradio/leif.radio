@@ -1,12 +1,12 @@
 {
-  "generated": "2026-11-27T20:33:18Z",
+  "generated": "2026-12-13T08:27:27Z",
   "callsign": "SM4T",
   "bookName": "SM4T Logbook",
-  "totalInLog": 253,
-  "plotted": 230,
+  "totalInLog": 254,
+  "plotted": 231,
   "skippedNoLocation": 23,
-  "withGrid": 230,
-  "confirmed": 93,
+  "withGrid": 231,
+  "confirmed": 96,
   "dxcc": 55,
   "home": {
     "grid": "JP70RM",
@@ -17,11 +17,11 @@
   "bands": {
     "40m": 136,
     "20m": 66,
-    "30m": 39,
+    "30m": 40,
     "17m": 6,
     "15m": 6
   },
   "modes": {
-    "CW": 253
+    "CW": 254
   }
 }
