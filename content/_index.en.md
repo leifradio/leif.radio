@@ -13,4 +13,4 @@ Every morning I upload new Morse novels to the [YouTube channel](https://www.you
 
 When I'm out on the air I usually bring a KX2, IC-705 or TX-500MP and a wire antenna. There are lots of nice places here in Dalarna you can go to for e.g. POTA or SOTA, that is, radio from nature reserves and mountain tops.
 
-If you live in Borlänge or Dalarna and want to come along out into nature and operate portable, [get in touch](mailto:leif@leif.radio) and we can meet up! If you don't have a licence yet, you're just as welcome to come along and listen. It's a good way to see how it works.
+If you're in Borlänge or Dalarna and want to come along out into nature and operate portable, [get in touch](mailto:leif@leif.radio) and we can meet up! If you don't have a licence yet, you're just as welcome to come along and listen. It's a good way to see how it works.

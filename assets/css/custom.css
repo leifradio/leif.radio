@@ -1419,6 +1419,9 @@ img.rounded-full {
   .prose .reservkraft-meters figure.reservkraft-meter { max-width: 540px; width: 100%; margin-left: auto; margin-right: auto; }
 }
 
+/* Luft under karusellen på förstasidan, innan texten "Syftet med Leif.radio…" börjar */
+.home-main .carousel-root { margin-bottom: 2.5rem; }
+
 /* Karusellen på mobil: prickarna ligger under bilden (till höger, på bildtextraden) så de inte täcker motivet */
 @media (max-width: 639px) {
   .carousel-root { padding-bottom: 0.75rem; }
