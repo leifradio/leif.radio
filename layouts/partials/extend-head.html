@@ -1,0 +1,6 @@
+{{/* GoatCounter besöksräkning (Leif, 2026-12-14). Bara i produktionsbyggen,
+     så lokala förhandsvisningar (hugo server) räknas inte. Ingen synlig siffra.
+     GitHub Pages sätter HUGO_ENVIRONMENT=production. */}}
+{{ if hugo.IsProduction }}
+  <script data-goatcounter="https://leif.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+{{ end }}
