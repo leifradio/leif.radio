@@ -1,14 +1,12 @@
-{{- /* Reservkraft: tre mätare (Reservkraft, Mat & vatten, Förläggning). Tre i rad inom textspalten, staplade på smal skärm. */ -}}
-<div class="reservkraft-meters">
+{{- /* Mätare (Reservkraft, Mat & vatten, Förläggning). Valfria bilder left/right/third; tre i rad på bred skärm, staplade på smal. */ -}}
+{{- $imgs := slice -}}
+{{- with .Get "left" }}{{ $imgs = $imgs | append (dict "src" . "alt" ($.Get "leftAlt")) }}{{ end -}}
+{{- with .Get "right" }}{{ $imgs = $imgs | append (dict "src" . "alt" ($.Get "rightAlt")) }}{{ end -}}
+{{- with .Get "third" }}{{ $imgs = $imgs | append (dict "src" . "alt" ($.Get "thirdAlt")) }}{{ end -}}
+<div class="reservkraft-meters reservkraft-meters-{{ len $imgs }}">
+  {{- range $imgs }}
   <figure class="reservkraft-meter">
-    <img src="{{ (.Get "left") | relURL }}" alt="{{ .Get "leftAlt" }}" loading="eager" />
-  </figure>
-  <figure class="reservkraft-meter">
-    <img src="{{ (.Get "right") | relURL }}" alt="{{ .Get "rightAlt" }}" loading="eager" />
-  </figure>
-  {{- with .Get "third" }}
-  <figure class="reservkraft-meter">
-    <img src="{{ . | relURL }}" alt="{{ $.Get "thirdAlt" }}" loading="eager" />
+    <img src="{{ .src | relURL }}" alt="{{ .alt }}" loading="eager" />
   </figure>
   {{- end }}
   {{- with .Get "caption" }}

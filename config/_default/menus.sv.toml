@@ -73,55 +73,40 @@
 
 [[main]]
   name = "Krisberedskap"
-  pageRef = "emcomm"
-  identifier = "emcomm"
+  pageRef = "krisberedskap"
+  identifier = "krisberedskap"
   weight = 38
 [[main]]
-  name = "Krissamband"
-  pageRef = "emcomm"
-  parent = "emcomm"
-  identifier = "emcomm-overview"
+  name = "Översikt"
+  pageRef = "krisberedskap"
+  parent = "krisberedskap"
+  identifier = "krisberedskap-overview"
   weight = 1
 [[main]]
-  name = "E-post"
-  pageRef = "emcomm/epost"
-  parent = "emcomm"
-  weight = 5
+  name = "Hemberedskap"
+  pageRef = "krisberedskap/hemberedskap"
+  parent = "krisberedskap"
+  weight = 2
 [[main]]
-  name = "Chatt"
-  pageRef = "emcomm/chatt"
-  parent = "emcomm"
-  weight = 7
-[[main]]
-  name = "Komradio"
-  pageRef = "emcomm/lathundar/komradio"
-  parent = "emcomm"
-  weight = 8
+  name = "Evakuering"
+  pageRef = "krisberedskap/evakuering"
+  parent = "krisberedskap"
+  weight = 3
 [[main]]
   name = "Reservkraft"
-  pageRef = "emcomm/reservkraft"
-  parent = "emcomm"
-  weight = 9
-[[main]]
-  name = "NVIS"
-  pageRef = "emcomm/nvis"
-  parent = "emcomm"
-  weight = 10
-[[main]]
-  name = "Frekvenser"
-  pageRef = "emcomm/frekvenser"
-  parent = "emcomm"
-  weight = 11
+  pageRef = "krisberedskap/reservkraft"
+  parent = "krisberedskap"
+  weight = 4
 [[main]]
   name = "Familj och grannar"
-  pageRef = "emcomm/familj"
-  parent = "emcomm"
-  weight = 12
+  pageRef = "krisberedskap/familj"
+  parent = "krisberedskap"
+  weight = 5
 [[main]]
-  name = "Lathundar"
-  pageRef = "emcomm/lathundar"
-  parent = "emcomm"
-  weight = 13
+  name = "Krissamband"
+  pageRef = "krisberedskap/krissamband"
+  parent = "krisberedskap"
+  weight = 6
 
 [[main]]
   name = "Kalender"

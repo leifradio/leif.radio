@@ -3,7 +3,8 @@ title = "Backup power"
 url = "/en/preparedness/backup-power/"
 aliases = ["/emcomm/backup-power/"]
 description = "Backup power for amateur radio: power draw, energy budget, LiFePO4 batteries, solar, connectors, generators and rules of thumb for emergency communications."
-weight = 9
+weight = 3
+summary = "Power draw, energy budget, LiFePO4 batteries, solar and how long my backup power lasts."
 showDate = false
 showAuthor = false
 showReadingTime = false
@@ -13,9 +14,9 @@ showHero = false
 showTableOfContents = true
 +++
 
-{{< reservkraft-meters left="/img/matare-en.svg" leftAlt="Backup power meter with the needle at 30 days" right="/img/matare-mat-en.svg" rightAlt="Food and water meter with the needle at 22 days" third="/img/matare-forlaggning-en.svg" thirdAlt="Shelter meter with the needle at 34 days" caption="My own preparedness right now: backup power for about 30 days, food and water for about 22 days and shelter for about 34 days." >}}
+{{< reservkraft-meters left="/img/matare-en.svg" leftAlt="Backup power meter with the needle at 30 days" right="/img/matare-forlaggning-en.svg" rightAlt="Shelter meter with the needle at 34 days" caption="My own preparedness right now: backup power for about 30 days and shelter for about 34 days. Food and water are on [Home preparedness](/en/preparedness/home-preparedness/)." >}}
 
-A radio that runs on 12 V can keep working when the power grid and mobile networks are down. That is one of the reasons radio amateurs have a place in crisis preparedness. But it requires the power supply to be thought through and tested in advance. This page collects what I think is good to know about backup power for amateur radio. For how to communicate once you are on the air, see the [Email](/en/preparedness/email/) and [Chat](/en/preparedness/chat/) pages.
+A radio that runs on 12 V can keep working when the power grid and mobile networks are down. That is one of the reasons radio amateurs have a place in crisis preparedness. But it requires the power supply to be thought through and tested in advance. This page collects what I think is good to know about backup power for amateur radio. For how to communicate once you are on the air, see the [Email](/en/preparedness/emcomm/email/) and [Chat](/en/preparedness/emcomm/chat/) pages.
 
 ## Why backup power?
 
@@ -145,9 +146,9 @@ At 2 hours of radio per day, the batteries thus last about 3–4 weeks without r
 
 ## See also
 
-- [Email](/en/preparedness/email/) – email over radio with Winlink
-- [Chat](/en/preparedness/chat/) – JS8Call and VarAC
-- [Quick guides](/en/preparedness/quick-guides/)
+- [Email](/en/preparedness/emcomm/email/) – email over radio with Winlink
+- [Chat](/en/preparedness/emcomm/chat/) – JS8Call and VarAC
+- [Quick guides](/en/preparedness/emcomm/quick-guides/)
 
 ## Sources
 

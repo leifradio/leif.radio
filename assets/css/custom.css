@@ -1409,6 +1409,11 @@ img.rounded-full {
 }
 .prose .reservkraft-meters figure.reservkraft-meter { max-width: none; margin: 0; }
 .prose .reservkraft-meters .reservkraft-caption { grid-column: 1 / -1; margin: 0; text-align: center; font-style: italic; }
+/* Färre än tre mätare: samma storlek som när det är tre, centrerade. */
+@media (min-width: 700px) {
+  .prose .reservkraft-meters-1 { grid-template-columns: minmax(0, calc((100% - 2rem) / 3)); justify-content: center; }
+  .prose .reservkraft-meters-2 { grid-template-columns: repeat(2, minmax(0, calc((100% - 2rem) / 3))); justify-content: center; }
+}
 @media (max-width: 699px) {
   .prose .reservkraft-meters { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
   .prose .reservkraft-meters figure.reservkraft-meter { max-width: 540px; width: 100%; margin-left: auto; margin-right: auto; }

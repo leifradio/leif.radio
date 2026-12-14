@@ -1,7 +1,7 @@
 +++
 title = "Frekvenser och passningstider"
-url = "/krisberedskap/frekvenser/"
-aliases = ["/krissamband/frekvenser/"]
+url = "/krisberedskap/krissamband/frekvenser/"
+aliases = ["/krissamband/frekvenser/", "/krisberedskap/frekvenser/"]
 description = "Frekvenser och tider för krissamband i närområdet: IARU:s mötespunkter, digitala moder, anrop och repeatrar i Borlänge och Dalarna samt förslag till egna passningstider."
 weight = 11
 showDate = false
@@ -15,7 +15,7 @@ showTableOfContents = true
 
 Den här sidan samlar frekvenser och tider för krissamband. Frekvenser, tider och repeatrar ändras, så använd sidan som en startpunkt och kontrollera alltid själv att de stämmer och är aktuella.
 
-Sidan hör ihop med [NVIS och antenner för närområdet](/krisberedskap/nvis/), som förklarar vilka band som passar när, med [Familj och grannar](/krisberedskap/familj-och-grannar/), som handlar om dem utan certifikat, och med [E-post](/krisberedskap/epost/), [Chatt](/krisberedskap/chatt/) och [Komradio](/krisberedskap/lathundar/komradio/).
+Sidan hör ihop med [NVIS och antenner för närområdet](/krisberedskap/krissamband/nvis/), som förklarar vilka band som passar när, med [Familj och grannar](/krisberedskap/familj-och-grannar/), som handlar om dem utan certifikat, och med [E-post](/krisberedskap/krissamband/epost/), [Chatt](/krisberedskap/krissamband/chatt/) och [Komradio](/krisberedskap/krissamband/lathundar/komradio/).
 
 ## HF: IARU Region 1:s mötespunkter
 
@@ -23,7 +23,7 @@ IARU Region 1 har en lista över *Centres of Activity* för nödtrafik. Det är 
 
 | Frekvens | Band | Anmärkning | Källa |
 | --- | --- | --- | --- |
-| 3 760 kHz | 80 m | Kväll och natt, se [NVIS](/krisberedskap/nvis/) | [IARU Region 1](https://www.iaru-r1.org/about-us/committees-and-working-groups/emcom/emergency-communications-frequencies/) |
+| 3 760 kHz | 80 m | Kväll och natt, se [NVIS](/krisberedskap/krissamband/nvis/) | [IARU Region 1](https://www.iaru-r1.org/about-us/committees-and-working-groups/emcom/emergency-communications-frequencies/) |
 | 7 110 kHz | 40 m | Dagtid. SSA använder frekvensen för sina månatliga övningar | IARU Region 1, SSA |
 | 14 300 kHz | 20 m | Långa avstånd, inte närområdet | IARU Region 1 |
 | 18 160 kHz | 17 m | Långa avstånd | IARU Region 1 |
@@ -49,7 +49,7 @@ IARU Region 1 har en lista över *Centres of Activity* för nödtrafik. Det är 
 | 434,900 MHz | D-STAR, Borlänge | Ingång 432,900 MHz. R1 SK4BW B, R2 SK4BW G, UR CQCQCQ | SK4BW |
 | 145,625 MHz | SK4RGL, repeater i Falun (RV50) | Skift −600 kHz. Öppnas med 1750 Hz eller subton 85,4 Hz. Kopplad till SK4RVN på talgrupp 24041 | [Falu Radioklubb, SK4AO](https://www.sk4ao.net/index.php/sv/info/repeatrar) |
 
-Mer om vad man gör med dessa kanaler, och om rutiner som anrop och korta meddelanden, finns på [Komradio](/krisberedskap/lathundar/komradio/). Sverige finns också med på IARU Region 1:s lista för 6 m, med 51,510 MHz FM.
+Mer om vad man gör med dessa kanaler, och om rutiner som anrop och korta meddelanden, finns på [Komradio](/krisberedskap/krissamband/lathundar/komradio/). Sverige finns också med på IARU Region 1:s lista för 6 m, med 51,510 MHz FM.
 
 ## Licensfritt
 
@@ -63,18 +63,18 @@ Idén är enkel: man kan inte lyssna hela tiden, särskilt inte när man kör p�
 
 | Förslag | Hur | Bakgrund |
 | --- | --- | --- |
-| Kort pass varje jämn timme | Lyssna de första fem minuterna av varje jämn timme på överenskommen kanal | Samma rutin som på [Komradio](/krisberedskap/lathundar/komradio/) |
-| Fast pass morgon och kväll | Till exempel kl. 08.00 och kl. 20.00 svensk tid, tio minuter | Ett fast pass per dagsljus och per mörker, i linje med [NVIS](/krisberedskap/nvis/) |
+| Kort pass varje jämn timme | Lyssna de första fem minuterna av varje jämn timme på överenskommen kanal | Samma rutin som på [Komradio](/krisberedskap/krissamband/lathundar/komradio/) |
+| Fast pass morgon och kväll | Till exempel kl. 08.00 och kl. 20.00 svensk tid, tio minuter | Ett fast pass per dagsljus och per mörker, i linje med [NVIS](/krisberedskap/krissamband/nvis/) |
 | Dagband | 40 m, 7 110 kHz | IARU Region 1 |
 | Nattband | 80 m, 3 760 kHz | IARU Region 1 |
-| Om ingen hörs | Gå vidare till nästa pass. Skicka i stället ett Winlink-meddelande | Se [E-post](/krisberedskap/epost/) |
+| Om ingen hörs | Gå vidare till nästa pass. Skicka i stället ett Winlink-meddelande | Se [E-post](/krisberedskap/krissamband/epost/) |
 
 ## Se också
 
-- [NVIS och antenner för närområdet](/krisberedskap/nvis/)
+- [NVIS och antenner för närområdet](/krisberedskap/krissamband/nvis/)
 - [Familj och grannar](/krisberedskap/familj-och-grannar/)
-- [E-post](/krisberedskap/epost/) och [Chatt](/krisberedskap/chatt/)
-- [Komradio](/krisberedskap/lathundar/komradio/)
+- [E-post](/krisberedskap/krissamband/epost/) och [Chatt](/krisberedskap/krissamband/chatt/)
+- [Komradio](/krisberedskap/krissamband/lathundar/komradio/)
 - [Reservkraft](/krisberedskap/reservkraft/)
-- [Lathundar](/krisberedskap/lathundar/)
-- [Krissamband, översikt](/krisberedskap/)
+- [Lathundar](/krisberedskap/krissamband/lathundar/)
+- [Krissamband, översikt](/krisberedskap/krissamband/)

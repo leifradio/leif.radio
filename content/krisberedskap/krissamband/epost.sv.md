@@ -1,7 +1,7 @@
 +++
 title = "E-post"
-url = "/krisberedskap/epost/"
-aliases = ["/krissamband/epost/"]
+url = "/krisberedskap/krissamband/epost/"
+aliases = ["/krissamband/epost/", "/krisberedskap/epost/"]
 description = "Så skickar och tar du emot e-post över amatörradio med Winlink: konto, program, uppkopplingssätt, gateways, direkttrafik och regler."
 weight = 5
 showDate = false
@@ -13,7 +13,7 @@ showHero = false
 showTableOfContents = true
 +++
 
-Med Winlink kan du skicka och ta emot e-postliknande meddelanden över amatörradio, även när du själv inte har någon internetanslutning. Den här sidan är en introduktion till hur det fungerar och hur du kommer igång. För hur jag kopplar ihop min egen utrustning finns mer detaljerade [lathundar](/krisberedskap/lathundar/).
+Med Winlink kan du skicka och ta emot e-postliknande meddelanden över amatörradio, även när du själv inte har någon internetanslutning. Den här sidan är en introduktion till hur det fungerar och hur du kommer igång. För hur jag kopplar ihop min egen utrustning finns mer detaljerade [lathundar](/krisberedskap/krissamband/lathundar/).
 
 ## Vad är Winlink?
 
@@ -92,7 +92,7 @@ Enligt [Winlinks villkor](https://winlink.org/terms_conditions):
 
 Winlink fungerar bäst när du har använt det förut. **Winlink Wednesday** är en veckovis övning där man checkar in genom att skicka ett Winlink-meddelande över radio. Incheckningar tas emot från tisdag 12:00 UTC till torsdag 12:00 UTC, och meddelandet ska gå via radio och inte via Telnet. Datum finns i [kalendern](/kalender/), och information och format för incheckningen finns på [winlinkwednesday.net](https://winlinkwednesday.net/).
 
-Fler praktiska instruktioner finns under [Lathundar](/krisberedskap/lathundar/), bland annat [Winlink på FlexRadio](/krisberedskap/lathundar/winlink-flexradio/) och [Winlink med TX-500MP och LiNK500MP](/krisberedskap/lathundar/winlink-tx500mp/).
+Fler praktiska instruktioner finns under [Lathundar](/krisberedskap/krissamband/lathundar/), bland annat [Winlink på FlexRadio](/krisberedskap/krissamband/lathundar/winlink-flexradio/) och [Winlink med TX-500MP och LiNK500MP](/krisberedskap/krissamband/lathundar/winlink-tx500mp/).
 
 ## Källor
 

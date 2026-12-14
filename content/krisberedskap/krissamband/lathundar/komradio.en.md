@@ -1,8 +1,8 @@
 +++
 summary = "A quick guide to local handheld radio in Sweden: licence-exempt channels, amateur radio on 2 m and 70 cm, and practical routines for emergency communications nearby. **Read more →**"
 title = "Handheld radio for local communication"
-url = "/en/preparedness/quick-guides/komradio/"
-aliases = ["/emcomm/quick-guides/komradio/"]
+url = "/en/preparedness/emcomm/quick-guides/komradio/"
+aliases = ["/emcomm/quick-guides/komradio/", "/preparedness/quick-guides/komradio/"]
 description = "This is how I use a handheld radio for local contact when the mobile network is down: PMR446, hunting radio, 2 m and 70 cm, plus a few practical habits."
 weight = 30
 showDate = false
@@ -14,7 +14,7 @@ showHero = false
 showTableOfContents = true
 +++
 
-When the usual channels are not working – a prolonged power outage, an overloaded mobile network, or the internet being down – a handheld radio is the simplest way to keep local contact. For me it belongs with the rest of [emergency communications](/en/preparedness/): regular HF, Winlink and VarAC for longer distances, and handheld radio plus MeshCore-like systems for the local area.
+When the usual channels are not working – a prolonged power outage, an overloaded mobile network, or the internet being down – a handheld radio is the simplest way to keep local contact. For me it belongs with the rest of [emergency communications](/en/preparedness/emcomm/): regular HF, Winlink and VarAC for longer distances, and handheld radio plus MeshCore-like systems for the local area.
 
 This quick guide is about local communication in Sweden: what is licence-exempt, what requires an amateur radio certificate, which channels actually apply, and a few habits that make it work when it is needed.
 

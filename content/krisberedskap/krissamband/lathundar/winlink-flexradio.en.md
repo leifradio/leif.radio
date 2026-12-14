@@ -1,8 +1,8 @@
 +++
 summary = "A quick guide to connecting Winlink Express and VARA HF to a FlexRadio FLEX-8400 with SmartSDR, DAX and CAT. **Read more →**"
 title = "Winlink on FlexRadio"
-url = "/en/preparedness/quick-guides/winlink-flexradio/"
-aliases = ["/emcomm/quick-guides/winlink-flexradio/"]
+url = "/en/preparedness/emcomm/quick-guides/winlink-flexradio/"
+aliases = ["/emcomm/quick-guides/winlink-flexradio/", "/preparedness/quick-guides/winlink-flexradio/"]
 description = "A quick guide to connecting Winlink Express and VARA HF to a FlexRadio FLEX-8400 with SmartSDR, DAX and CAT."
 weight = 10
 showDate = false

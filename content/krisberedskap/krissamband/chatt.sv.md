@@ -1,7 +1,7 @@
 +++
 title = "Chatt"
-url = "/krisberedskap/chatt/"
-aliases = ["/krissamband/chatt/"]
+url = "/krisberedskap/krissamband/chatt/"
+aliases = ["/krissamband/chatt/", "/krisberedskap/chatt/"]
 description = "Så chattar du med tangentbordet över HF med JS8Call och VarAC: vad det är, inställningar, frekvenser, jämförelse, första QSO och regler."
 weight = 7
 showDate = false
@@ -13,7 +13,7 @@ showHero = false
 showTableOfContents = true
 +++
 
-Med JS8Call och VarAC kan du skriva meddelanden till andra radioamatörer över kortvåg, ungefär som i en chatt. Den här sidan är en introduktion till hur det fungerar och hur du kommer igång. Ordet "chatt" är en förenkling: båda programmen kan också skicka meddelanden som sparas och hämtas senare, och JS8Call kan dessutom reläa meddelanden via andra stationer. För e-post över radio, se sidan [E-post](/krisberedskap/epost/).
+Med JS8Call och VarAC kan du skriva meddelanden till andra radioamatörer över kortvåg, ungefär som i en chatt. Den här sidan är en introduktion till hur det fungerar och hur du kommer igång. Ordet "chatt" är en förenkling: båda programmen kan också skicka meddelanden som sparas och hämtas senare, och JS8Call kan dessutom reläa meddelanden via andra stationer. För e-post över radio, se sidan [E-post](/krisberedskap/krissamband/epost/).
 
 ## Vad är tangentbordschatt över HF?
 
@@ -148,8 +148,8 @@ Se även [kalendern](/kalender/) för kommande aktiviteter.
 
 ## Se också
 
-- [E-post](/krisberedskap/epost/) – e-post över radio med Winlink
-- [Lathundar](/krisberedskap/lathundar/) – praktiska instruktioner för krissamband
+- [E-post](/krisberedskap/krissamband/epost/) – e-post över radio med Winlink
+- [Lathundar](/krisberedskap/krissamband/lathundar/) – praktiska instruktioner för krissamband
 - [Kalender](/kalender/)
 
 ## Källor

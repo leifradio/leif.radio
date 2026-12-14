@@ -1,14 +1,17 @@
 +++
 title = "Krissamband"
-url = "/krisberedskap/"
+url = "/krisberedskap/krissamband/"
 aliases = ["/krissamband/"]
-description = "Krissamband med amatörradio: Winlink, VarAC och lathundar från hemmastationen i Borlänge."
+description = "Amatörradio när mobilnät och internet inte fungerar – Winlink, VarAC, JS8Call, NVIS och lathundar."
 orderByWeight = true
+weight = 5
 showDate = false
 showAuthor = false
 showReadingTime = false
 showPagination = false
 +++
+
+Krissamband är den del av min krisberedskap som handlar om radio: att kunna skicka och ta emot meddelanden när mobilnät och internet ligger nere. Det här är en del av [Krisberedskap](/krisberedskap/).
 
 För mig handlar krissamband om att kunna kommunicera även när de vanliga vägarna inte fungerar. Vi är vana vid att kunna ringa, skicka meddelanden och söka information när som helst. Men vid exempelvis längre strömavbrott eller störningar i mobilnät och internet kan de möjligheterna bli begränsade.
 
@@ -22,9 +25,9 @@ Här finns en naturlig koppling till mitt intresse för portabel amatörradio. N
 
 ## Vad jag kör
 
-Mitt intresse för krissamband omfattar framför allt vanlig HF, Winlink och VarAC samt förstås lokal kommunikation med komradio (walkietalkie/HT) och MeshCore-liknande system.
+Jag kör framför allt vanlig HF med Winlink och VarAC. Lokalt med komradio och MeshCore.
 
-Hur jag kopplar Winlink Express och VARA HF till hemmastationen (FLEX-8400) har jag skrivit ihop som en lathund: [Winlink på FlexRadio](/krisberedskap/lathundar/winlink-flexradio/). Portabelt gör jag samma sak med TX-500MP och LiNK500MP: [Winlink med TX-500MP och LiNK500MP](/krisberedskap/lathundar/winlink-tx500mp/). För lokal komradio finns [Komradio för närkommunikation](/krisberedskap/lathundar/komradio/). Fler guider samlar jag under [Lathundar](/krisberedskap/lathundar/).
+Hur jag kopplar Winlink Express och VARA HF till hemmastationen (FLEX-8400) har jag skrivit ihop som en lathund: [Winlink på FlexRadio](/krisberedskap/krissamband/lathundar/winlink-flexradio/). Portabelt gör jag samma sak med TX-500MP och LiNK500MP: [Winlink med TX-500MP och LiNK500MP](/krisberedskap/krissamband/lathundar/winlink-tx500mp/). För lokal komradio finns [Komradio för närkommunikation](/krisberedskap/krissamband/lathundar/komradio/). Fler guider samlar jag under [Lathundar](/krisberedskap/krissamband/lathundar/).
 
 Winlink gör det möjligt att skicka och ta emot e-postliknande meddelanden över radio. Min egen station behöver då inte ha internetanslutning, men för att nå vanlig e-post används normalt en radiogateway som i sin tur har kontakt med internet. Det finns också möjlighet till direktöverföring mellan radiostationer som har stöd för det.
 
