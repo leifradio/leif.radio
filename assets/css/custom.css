@@ -1245,6 +1245,11 @@ figure:has(> .photo-frame) > figcaption.text-center {
   text-align: center;
 }
 
+/* Bildtexten i karusellen på förstasidan centrerad under bilden. */
+.carousel-root figcaption {
+  text-align: center;
+}
+
 /* Dark mode: slightly calm the photo against bakelit; full strength on hover/focus. */
 .dark .photo-frame img,
 .dark .article-link--simple .thumbnail img,
