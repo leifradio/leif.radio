@@ -1,7 +1,7 @@
 +++
 title = "Bug-out bag"
 url = "/en/preparedness/evacuation/bug-out-bag/"
-description = "What is in my bug-out bag: water, food, clothes, radio and paper."
+description = "The bag that stands packed in case we have to leave home at short notice – with radio, power and paper."
 tags = ["preparedness"]
 weight = 1
 showDate = false
@@ -12,19 +12,13 @@ showDateUpdated = false
 showHero = false
 +++
 
-A bug-out bag, also called an evacuation bag or BOB, is a bag that stands ready-packed so that I can leave home quickly. It is meant for a few days, until we have reached the bug-out location or received help.
+A bug-out bag, or BOB for short, is a packed bag that lasts the first few days if you have to leave home quickly, for example in the event of fire, flooding, an accident or evacuation. Home preparedness is for staying at home. The bag is for being able to leave home. "Bug out" is English slang for leaving in a hurry, and a BOB is usually packed to last about 72 hours. It should stand in a set place and be light enough to carry a long way.
 
-## Water and food
+## The basics
 
-- Drinking water to carry, preferably at least three litres
-- Collapsible jerrycan or bottles for refilling, and water purification
-- Food that keeps at room temperature and can be eaten without cooking, for example tinned food, nuts and hard bread
-- Cutlery and a can opener
-
-## Clothes, shelter and other items
-
-- Warm, hard-wearing outer clothes and rain gear
-- Wool base layers, extra underwear and thick socks, hat and gloves
+- Water, at least a couple of litres, and an empty bottle or a water filter
+- Food for a few days that can be eaten as it is
+- Warm clothes, rain protection, hat and gloves
 - Sleeping bag or blanket, and a wind shelter or tarpaulin
 - Headlamp and spare batteries
 - Matches or a lighter

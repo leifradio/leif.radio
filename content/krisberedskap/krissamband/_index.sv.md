@@ -11,21 +11,18 @@ showReadingTime = false
 showPagination = false
 +++
 
-Krissamband är den del av min krisberedskap som handlar om radio: att kunna skicka och ta emot meddelanden när mobilnät och internet ligger nere. Det här är en del av [Krisberedskap](/krisberedskap/).
-
-För mig handlar krissamband om att kunna kommunicera även när de vanliga vägarna inte fungerar. Vi är vana vid att kunna ringa, skicka meddelanden och söka information när som helst. Men vid exempelvis längre strömavbrott eller störningar i mobilnät och internet kan de möjligheterna bli begränsade.
-
-Amatörradio kan då vara ett komplement. Med en radio, en lämplig antenn och egen strömförsörjning går det att skapa radioförbindelser utan att vara beroende av det lokala mobilnätet. Det betyder inte att kontakten alltid fungerar. Räckvidden påverkas bland annat av frekvens, antenn, terräng och vågutbredning – och det måste finnas någon som lyssnar i andra änden.
+Krissamband är den del av min krisberedskap som handlar om radio: att kunna skicka och ta emot meddelanden när mobilnät och internet ligger nere. Med en radio, en lämplig antenn och egen ström går det att få kontakt utan att vara beroende av det lokala nätet. Det betyder inte att kontakten alltid fungerar – frekvens, antenn, terräng och vågutbredning avgör, och någon måste lyssna i andra änden.
 
 ## Kunskap som behöver användas
 
-En radio i en låda är ingen färdig beredskap. Jag tycker att det viktiga är att använda utrustningen, känna till dess begränsningar och öva under olika förhållanden. Att kunna sätta upp en antenn, välja en lämplig frekvens och få fram ett tydligt meddelande är färdigheter som behöver hållas vid liv.
-
-Här finns en naturlig koppling till mitt intresse för portabel amatörradio. När jag tar med mig radion ut i naturen får jag öva på att ordna en fungerande station med den utrustning och energi jag har med mig. Det är roligt i sig, men ger också erfarenheter som kan vara värdefulla när förutsättningarna inte är lika bekväma som hemma.
+En radio i en låda är ingen färdig beredskap. Det viktiga är att använda utrustningen, känna till dess begränsningar och öva under olika förhållanden. När jag kör portabelt övar jag på att ordna en fungerande station med den utrustning och energi jag har med mig.
 
 ## Vad jag kör
 
-Jag kör framför allt vanlig HF med Winlink och VarAC. Lokalt med komradio och MeshCore.
+- E-post över radio med Winlink, hemifrån och portabelt.
+- Chatt och meddelanden med VarAC och JS8Call.
+- Närområdet med NVIS på 40 och 80 m.
+- Lokalt med komradio och MeshCore.
 
 Hur jag kopplar Winlink Express och VARA HF till hemmastationen (FLEX-8400) har jag skrivit ihop som en lathund: [Winlink på FlexRadio](/krisberedskap/krissamband/lathundar/winlink-flexradio/). Portabelt gör jag samma sak med TX-500MP och LiNK500MP: [Winlink med TX-500MP och LiNK500MP](/krisberedskap/krissamband/lathundar/winlink-tx500mp/). För lokal komradio finns [Komradio för närkommunikation](/krisberedskap/krissamband/lathundar/komradio/). Fler guider samlar jag under [Lathundar](/krisberedskap/krissamband/lathundar/).
 
@@ -40,3 +37,13 @@ Båda kräver fungerande utrustning, rätt inställningar och lämpliga radiofö
 Amatörradio ersätter inte samhällets ordinarie kommunikationssystem och är inte någon garanti för att kunna nå hjälp. För mig handlar det om att ha ytterligare en möjlighet att ta emot och skicka information, och veta när och hur den kan användas.
 
 Det är också det som gör krissamband intressant: kombinationen av teknik, praktiska kunskaper och förmågan att få kontakt när förutsättningarna förändras.
+
+## Sidorna
+
+- [E-post](/krisberedskap/krissamband/epost/) – Winlink, program, uppkopplingssätt och gateways
+- [Chatt](/krisberedskap/krissamband/chatt/) – JS8Call och VarAC
+- [NVIS och antenner för närområdet](/krisberedskap/krissamband/nvis/)
+- [Frekvenser och passningstider](/krisberedskap/krissamband/frekvenser/)
+- [Lathundar](/krisberedskap/krissamband/lathundar/) – Winlink på FlexRadio, Winlink med TX-500MP och LiNK500MP, Komradio för närkommunikation
+
+Strömmen till stationen beskrivs på [Reservkraft](/krisberedskap/reservkraft/), och hur familjen utan certifikat når mig på [Familj och grannar](/krisberedskap/familj-och-grannar/).

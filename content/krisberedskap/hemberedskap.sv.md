@@ -1,7 +1,7 @@
 +++
 title = "Hemberedskap"
 url = "/krisberedskap/hemberedskap/"
-description = "Så klarar vi oss hemma i minst en vecka vid strömavbrott eller kris: vatten, mat, värme, ljus och information."
+description = "Vatten, mat, värme, ljus och information för att klara minst en vecka hemma."
 tags = ["beredskap"]
 weight = 1
 showDate = false
@@ -12,32 +12,51 @@ showDateUpdated = false
 showHero = false
 +++
 
-Hemberedskap är att kunna klara sig hemma när något går snett, till exempel vid ett långt strömavbrott, en storm eller när butikerna är tomma. Myndigheten för civilt försvar ([MCF](https://www.mcf.se/hemberedskap)) råder alla hushåll att kunna klara sig själva i minst en vecka. Det är ingen konstig tanke egentligen. Det handlar om att ha lite extra hemma av det man ändå använder.
+Målet är att hushållet ska klara sig själv i minst en vecka utan el, vatten i kranen eller öppna butiker. Det är vad Myndigheten för civilt försvar ([MCF](https://www.mcf.se/sv/rad-till-privatpersoner/hemberedskap---preppa-for-en-vecka/grunder-i-hemberedskap/)) råder alla att planera för: vatten, mat, kommunikation och värme för minst sju dagar. Samhällets hjälp går först till dem som behöver den mest.
 
 ## Vatten
 
-Räkna med 3–5 liter vatten per person och dygn, till dryck, matlagning och lite hygien. Det blir fort mycket, så fyll dunkar och flaskor i förväg. Förvara vattnet mörkt och svalt, och byt ut det då och då.
+MCF räknar med 3–5 liter per person och dygn för dryck, matlagning och hygien.
+
+| Hushåll | 7 dygn |
+| --- | --- |
+| 1 vuxen | 21–35 liter |
+| 2 vuxna | 42–70 liter |
+| 4 personer | 84–140 liter |
+
+- Rena dunkar att hämta vatten i, även om man har vatten lagrat.
+- Petflaskor med vatten i frysen fungerar som kylklampar och reserv.
 
 ## Mat
 
-Jag försöker ha mat för minst en vecka utan att behöva handla. Det ska vara sådant vi gillar och som håller i rumstemperatur, mättar, går snabbt att laga eller kan ätas direkt och inte kräver mycket vatten, till exempel pasta, ris, gryn, hårt bröd och konserver. Handla lite extra när du ändå handlar, använd förrådet i vardagen och fyll på med nytt, så blir det aldrig gammalt. Tänk också på allergier, specialkost och eventuella husdjur.
+Mat som klarar rumstemperatur och kan ätas direkt eller lagas med lite vatten. Ät det ni brukar äta och byt ut i takt med att det används. Livsmedelsverkets matförrådslista är en bra utgångspunkt.
 
 ## Värme
 
-Huset blir fort kallt vid ett strömavbrott på vintern. Vi har ved så att det räcker till ungefär 20 dagars uppvärmning av huset. Om huset inte skulle fungera har vi också ett Tentipi Safir 9 med dieselkamin, och diesel för ungefär två veckors uppvärmning.
+- Sovsäckar, filtar och varma kläder.
+- Samla familjen i ett rum och täta det.
+- Alternativ värmekälla (fotogen, gasol eller ved) med god ventilation. Stormkök och spritkök används helst utomhus.
 
-## Ljus och information
+## Ljus och ström
 
-Pannlampor och extra batterier är bra att ha på flera ställen i huset. För information vid en kris är Sveriges Radio P4 beredskapskanalen, så en radio som går på batteri, sol eller vev står på listan. Telefonnummer och planer skriver jag ut på papper, för en telefon utan ström hjälper inte. Mer om det finns på [Familj och grannar](/krisberedskap/familj-och-grannar/).
+- Ficklampa och pannlampa, extra batterier och laddade powerbanks.
+- Värmeljus, stearinljus och tändstickor.
+- Mer om batterier och solceller på [Reservkraft](/krisberedskap/reservkraft/).
 
-## Pengar och medicin
+## Information och kontakt
 
-Vid en kris kan det bli svårare att betala, så ha lite kontanter hemma och gärna flera sätt att betala. Medicin som man får utskriven är bra att ha hemma för en månad.
+- Radio som går på batteri, sol eller vev. Sveriges Radio P4 är beredskapskanalen.
+- Viktiga telefonnummer på papper: familj, grannar, kommun, vårdcentral och elbolag.
+- 113 13 för information, 112 vid nöd.
+- Familjens plan och kanaler på [Familj och grannar](/krisberedskap/familj-och-grannar/).
+
+## Pengar och mediciner
+
+- Kontanter, och flera sätt att betala.
+- Husapotek och förband. Den som har receptbelagd medicin kan ofta hämta ut för en månad i taget.
 
 ## Min status
 
 {{< reservkraft-meters left="/img/matare-mat-sv.svg" leftAlt="Mat- och vattenmätare med nålen på 22 dagar" caption="Så länge räcker vårt förråd just nu, mot målet 30 dagar." >}}
 
-För ström och batterier, se [Reservkraft](/krisberedskap/reservkraft/).
-
-Mer att läsa: [MCF om hemberedskap](https://www.mcf.se/hemberedskap) och [Livsmedelsverkets matförrådslista](https://www.livsmedelsverket.se/om-oss/publikationer/broschyr/matforradslista-vid-kris/).
+[MCF om hemberedskap](https://www.mcf.se/hemberedskap) · [Livsmedelsverkets matförrådslista](https://www.livsmedelsverket.se/om-oss/publikationer/broschyr/matforradslista-vid-kris/)

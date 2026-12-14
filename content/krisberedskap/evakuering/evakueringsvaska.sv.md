@@ -1,7 +1,7 @@
 +++
 title = "Evakueringsväska"
 url = "/krisberedskap/evakuering/evakueringsvaska/"
-description = "Det som ligger i min evakueringsväska (bug out bag): vatten, mat, kläder, radio och papper."
+description = "Väskan som står packad om vi måste lämna hemmet med kort varsel – med radio, ström och papper."
 tags = ["beredskap"]
 weight = 1
 showDate = false
@@ -12,19 +12,13 @@ showDateUpdated = false
 showHero = false
 +++
 
-En evakueringsväska, på engelska bug out bag eller BOB, är en väska som står färdigpackad så att jag snabbt kan lämna hemmet. Den är tänkt för några dagar, tills vi har kommit fram till reservboendet eller fått hjälp.
+En evakueringsväska, på engelska bug out bag eller BOB, är en packad väska som räcker de första dygnen om man måste lämna hemmet snabbt, till exempel vid brand, översvämning, olycka eller evakuering. Hemberedskapen är till för att stanna hemma. Väskan är till för att kunna lämna hemmet. Uttrycket bug out är engelsk slang för att snabbt ge sig av, och en BOB brukar packas för att räcka i ungefär 72 timmar. Den ska stå på en bestämd plats och vara så lätt att man orkar bära den en längre sträcka.
 
-## Vatten och mat
+## Grunden
 
-- Dricksvatten att bära, gärna minst tre liter
-- Hopfällbar dunk eller flaskor för påfyllning, och vattenrening
-- Mat som håller i rumstemperatur och går att äta utan tillagning, till exempel konserver, nötter och hårt bröd
-- Bestick och burköppnare
-
-## Kläder, skydd och annat
-
-- Varma, oömma ytterkläder och regnkläder
-- Ullunderställ, extra underkläder och tjocka strumpor, mössa och vantar
+- Vatten, minst ett par liter, och en tom flaska eller vattenfilter
+- Mat för några dygn som kan ätas direkt
+- Varma kläder, regnskydd, mössa och vantar
 - Sovsäck eller filt, och ett vindskydd eller en presenning
 - Pannlampa och extra batterier
 - Tändstickor eller tändare

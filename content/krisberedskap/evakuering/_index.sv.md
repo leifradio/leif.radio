@@ -1,7 +1,7 @@
 +++
 title = "Evakuering"
 url = "/krisberedskap/evakuering/"
-description = "När vi måste lämna hemmet: evakueringsväska, reservboende och färdplan."
+description = "När vi måste lämna hemmet – väskan, platsen vi åker till och hur vi tar oss dit."
 tags = ["beredskap"]
 weight = 2
 showDate = false
@@ -13,10 +13,21 @@ showHero = false
 orderByWeight = true
 +++
 
-Ibland räcker det inte att klara sig hemma. Då behöver vi kunna lämna huset snabbt och veta vart vi ska. Evakuering handlar för mig om tre saker: en väska som redan är packad, en plats att åka till och en plan som alla i familjen känner till.
+Hemberedskap handlar om att stanna hemma. Evakuering handlar om när det inte längre går. Det kan vara myndigheterna som uppmanar oss att lämna ett område, till exempel genom ett viktigt meddelande till allmänheten (VMA) i Sveriges Radio P4. Det kan också vara vi själva som bedömer att det är dags, vid brand, översvämning eller ett hem som inte går att hålla varmt.
 
-Den här sidan har två delar: [Evakueringsväska](/krisberedskap/evakuering/evakueringsvaska/), det jag har packat för att snabbt kunna åka, och [Reservboende](/krisberedskap/evakuering/reservboende/), platsen vi åker till.
+I båda fallen går det fortare och lugnare om tre saker är bestämda i förväg: vad vi tar med, vart vi åker och hur vi tar oss dit.
 
-## Färdplan
+## Delarna
 
-Huvudväg och reservväg till varje plats skriver jag ut på papper, tillsammans med mötesplatser och frekvenser. Se också [Familj och grannar](/krisberedskap/familj-och-grannar/) för planen på papper och [Hemberedskap](/krisberedskap/hemberedskap/) för det som gäller när vi stannar hemma.
+- [Evakueringsväska](/krisberedskap/evakuering/evakueringsvaska/) – väskan som står packad. På engelska kallas den bug out bag, förkortat BOB.
+- [Reservboende](/krisberedskap/evakuering/reservboende/) – platsen vi åker till, och en reserv. På engelska kallas det bug out location, förkortat BOL.
+
+## Innan vi går
+
+- Följ myndigheternas besked om vart man ska ta sig och vilka vägar som gäller
+- Ta väskorna, mediciner, telefoner och laddare
+- Stäng av vatten, gas och spis, och lås
+- Lämna en lapp om vart vi åker, om det är säkert att göra det
+- Meddela familjen enligt planen på [Familj och grannar](/krisberedskap/familj-och-grannar/)
+
+Mötesplatserna på [Familj och grannar](/krisberedskap/familj-och-grannar/) hör till samma plan: kan vi inte nå varandra går vi dit först.
