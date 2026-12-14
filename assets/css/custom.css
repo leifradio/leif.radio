@@ -1424,12 +1424,18 @@ img.rounded-full {
   .prose .reservkraft-meters figure.reservkraft-meter { max-width: 540px; width: 100%; margin-left: auto; margin-right: auto; }
 }
 
-/* Luft under karusellen på förstasidan, innan texten "Syftet med Leif.radio…" börjar */
-.home-main .carousel-root { margin-bottom: 2.5rem; }
+/* Luft runt karusellen på förstasidan.
+   Ovanför: en tom <p> (med ett blanksteg) före karusellen ger 1,25 rem extra; ta bort den marginalen så blir
+   avståndet från välkomststycket till bilden ca 1,25 rem.
+   Nedanför: ca 1,25 rem från bildtexten till "Syftet med Leif.radio…". På mobil ligger
+   prickarna på bildtextraden och karusellen har 0,75 rem padding under, så marginalen minskas där. */
+.home-main section.prose > p:first-child { margin-bottom: 0; }
+.home-main .carousel-root { margin-bottom: 1.25rem; }
 
 /* Karusellen på mobil: prickarna ligger under bilden (till höger, på bildtextraden) så de inte täcker motivet */
 @media (max-width: 639px) {
   .carousel-root { padding-bottom: 0.75rem; }
+  .home-main .carousel-root { margin-bottom: 0.5rem; }
   [data-twe-carousel-init][style*="--carousel-aspect"] .carousel-indicators[data-twe-carousel-indicators] {
     top: auto !important;
     bottom: 0.75rem !important;
