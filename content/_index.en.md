@@ -11,6 +11,6 @@ The purpose of Leif.radio is to share information about radio communication, the
 
 Every morning I upload new Morse novels to the [YouTube channel](https://www.youtube.com/@Leifradio), short stories in English and Swedish at different speeds. Perfect if you want to practise listening to CW for a while each day.
 
-When I'm out on the air I usually bring a KX2, IC-705 or TX-500MP and a wire antenna. There are lots of nice places here in Dalarna you can go to for e.g. POTA or SOTA, that is, radio from nature reserves and mountain tops.
+When I'm out on the air I usually bring a KX2, IC-705 or TX-500MP and a wire antenna. There are lots of nice places here in Dalarna you can go to for e.g. POTA or SOTA, that is, radio from nature reserves and mountain tops, and I aim to do a few such activations every month.
 
 If you're in Borlänge or Dalarna and want to come along out into nature and operate portable, [get in touch](mailto:leif@leif.radio) and we can meet up! If you don't have a licence yet, you're just as welcome to come along and listen. It's a good way to see how it works.

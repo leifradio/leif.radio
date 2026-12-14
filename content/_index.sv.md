@@ -11,6 +11,6 @@ Syftet med Leif.radio är att sprida information om radiokommunikation, vilka ol
 
 Varje morgon lägger jag upp nya morsenoveller på [YouTube-kanalen](https://www.youtube.com/@Leifradio), korta berättelser på engelska och svenska i olika takt. Perfekt om du vill träna att lyssna på CW en stund om dagen.
 
-När jag är ute och kör har jag oftast med mig en KX2, IC-705 eller TX-500MP och en trådantenn. Det finns många fina platser här i Dalarna som man kan åka till för t.ex. POTA eller SOTA, alltså radio från naturreservat och bergstoppar.
+När jag är ute och kör har jag oftast med mig en KX2, IC-705 eller TX-500MP och en trådantenn. Det finns många fina platser här i Dalarna som man kan åka till för t.ex. POTA eller SOTA, alltså radio från naturreservat och bergstoppar, och jag siktar på att göra några såna aktiveringar varje månad.
 
 Om du är i Borlänge eller Dalarna och vill hänga med ut i naturen och köra portabelt, [hör av dig](mailto:leif@leif.radio) så kan vi ses! Har du inget certifikat än går det lika bra att följa med och lyssna. Det är ett bra sätt att se hur det går till.
