@@ -1,6 +1,6 @@
 +++
-url = "/about/utrustning/"
-aliases = ["/gear/", "/utrustning/", "/om/utrustning/"]
+url = "/om/utrustning/"
+aliases = ["/gear/", "/utrustning/", "/about/utrustning/"]
 title = "Utrustning"
 description = "Radioutrustningen hos SM4T: FlexRadio FLEX-8400 och DX Commander Signature 9 hemma, Lab599 TX-500MP, Elecraft KX2 och Chameleon-antenner portabelt."
 showDate = false

@@ -23,7 +23,7 @@ Så här kör jag Winlink portabelt, med Lab599 TX-500MP och DIY599 LiNK500MP MK
 - En Windows-laptop med Bluetooth
 - [Winlink Express](https://winlink.org/WinlinkExpress)
 - [VARA HF](https://rosmodem.wordpress.com/) (finns också via [Winlinks nedladdningssida](https://downloads.winlink.org/VARA%20Products/))
-- En antenn som fungerar på bandet, till exempel [Chameleon CHA LEFS4010 eller CHA Feather](/about/utrustning/#portabelt)
+- En antenn som fungerar på bandet, till exempel [Chameleon CHA LEFS4010 eller CHA Feather](/om/utrustning/#portabelt)
 
 ## 1. Koppla ihop LiNK500MP och TX-500MP
 
