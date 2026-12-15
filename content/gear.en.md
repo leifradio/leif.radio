@@ -21,7 +21,7 @@ Used for portable operation.
 
 - **Transceiver:** Lab599 TX-500MP with LiNK500MP MK3
 - **Transceiver:** Elecraft KX2, compact portable HF transceiver
-- **Antenna:** Chameleon Feather, EFHW
+- **Antenna:** Chameleon Feather, EFHW, wire antenna for portable use
 - **Antenna:** Chameleon CHA LEFS4010, EFHW, wire antenna for portable use
 - **Antenna:** Chameleon CHA LEFS8010, EFHW, wire antenna for portable use
 - **Antenna:** Chameleon CHA NVIS, NVIS antenna for portable use
