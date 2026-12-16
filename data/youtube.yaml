@@ -8,6 +8,27 @@
 # video steps through several speeds. Both can be inferred from the title.
 
 videos:
+  - id: BBGBmP5-B9o
+    date: 2026-12-16
+    title: "The Beekeeper in Winter (30 WPM)"
+    category: morsenovell
+    lang: en
+    wpm: 30
+    length: 4:33
+  - id: cp8nD4o-5QU
+    date: 2026-12-16
+    title: "The Beekeeper in Winter"
+    category: morsenovell
+    lang: en
+    wpm: 25
+    length: 5:27
+  - id: 4UbcKpsAVy4
+    date: 2026-12-16
+    title: "Pepparkakorna (svenska, 20 WPM)"
+    category: morsenovell
+    lang: sv
+    wpm: 20
+    length: 6:09
   - id: J6z8thlJFmQ
     date: 2026-12-15
     title: "The Last Boat in the Yard (30 WPM)"
