@@ -96,9 +96,9 @@ I sessionslistan väljer jag **Vara HF Winlink** och öppnar sessionen. Då star
 
 I sessionsfönstret, under **Settings → Radio Setup**:
 
-- **Radio:** Kenwood TS-2000 (det är den CAT-rigg LiNK-manualen anger)
+- **Radio:** Kenwood Amateur
 - **Radio Control Port:** Bluetooth-CAT-porten från avsnitt 2
-- **PTT:** via CAT på samma port
+- **PTT Port:** Kenwood TS-590S
 
 Om programmet byter frekvens åt dig fungerar CAT. **Kontrollera sedan att radion fortfarande står i DIG** innan du trycker på Start. LiNK-manualen varnar för att en del program sätter läget till USB via CAT, och då skickas inget ljud ut.
 

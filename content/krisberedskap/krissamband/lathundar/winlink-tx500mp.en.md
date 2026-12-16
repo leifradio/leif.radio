@@ -96,9 +96,9 @@ In the session list I select **Vara HF Winlink** and open the session. VARA HF t
 
 In the session window, under **Settings → Radio Setup**:
 
-- **Radio:** Kenwood TS-2000 (the CAT rig specified in the LiNK manual)
+- **Radio:** Kenwood Amateur
 - **Radio Control Port:** the Bluetooth CAT port from section 2
-- **PTT:** via CAT on the same port
+- **PTT Port:** Kenwood TS-590S
 
 If the program changes frequency for you, CAT is working. **Then check that the radio is still in DIG** before you press Start. The LiNK manual warns that some programs set the mode to USB via CAT, in which case no audio is sent.
 
