@@ -373,6 +373,9 @@ html:has(.home-with-notiser) { scrollbar-gutter: stable; }
   color: #3D3C32;
 }
 .notis-text p { margin: 0; }
+/* Multi-line notis bodies (e.g. merged Morse novels): keep one line per source line. */
+.notis-text p,
+.notis-single .prose p { white-space: pre-line; }
 .notis-text p + p { margin-top: 0.3rem; }
 .dark .notis-text { color: #D6CEB5; }
 .notiser-empty {
