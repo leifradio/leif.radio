@@ -52,6 +52,15 @@ content/posts/2026-11-15-hilltop-activation/
    ```
 
 3. Upload photos into the same folder (**Add file → Upload files**). A file named `feature.jpg` (or `feature.png`) becomes the cover image automatically; other images are shown where you reference them in the text, like `![caption](antenna.jpg)`. Keep photos around 1600 px wide.
+
+   The same cover image is used as the thumbnail in post lists. Two optional front-matter fields change only the list (the image at the top of the post stays):
+
+   ```
+   thumbnail = false          # no thumbnail in Senaste and other lists
+   thumbnail = "antenna.jpg"  # use this file in lists instead of feature.jpg
+   ```
+
+   `hideFeatureImage = true` also hides the list thumbnail. Put the field in both `index.sv.md` and `index.en.md`, or in one of them (the other language copies it).
 4. Commit to `main`. The post shows up on the site within a minute or two.
 
 A post without photos can also be a pair of single files, e.g. `content/posts/2026-11-15-cq-ww-cw.sv.md` and `content/posts/2026-11-15-cq-ww-cw.en.md`.

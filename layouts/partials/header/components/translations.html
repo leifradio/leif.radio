@@ -1,25 +1,60 @@
-{{- /* Override of Blowfish's language switcher: adds small SVG flags (assets/flags/<lang>.svg). */ -}}
+{{- /*
+  Language switch for a two-language site: one link to the other language.
+  The accessible name is the action, written in the language being switched to
+  ("Switch to English" on the Swedish site, "Byt till svenska" on the English
+  site). The visible code stays the current language (SV / EN).
+  With more than one other language, fall back to a menu.
+*/ -}}
 {{ if .IsTranslated }}
-  <div class="translation nested-menu">
-    <button class="cursor-pointer flex items-center" aria-label="{{ .Language.Params.displayName }}">
+  {{ $others := .Translations }}
+  {{ if eq (len $others) 1 }}
+    {{ $other := index $others 0 }}
+    {{ $label := printf "Switch to %s" ($other.Language.Params.displayName | default $other.Language.Lang) }}
+    {{ if eq $other.Language.Lang "en" }}{{ $label = "Switch to English" }}{{ end }}
+    {{ if eq $other.Language.Lang "sv" }}{{ $label = "Byt till svenska" }}{{ end }}
+    <a
+      href="{{ $other.RelPermalink }}"
+      lang="{{ $other.Language.Lang }}"
+      hreflang="{{ $other.Language.Lang }}"
+      class="lang-switch cursor-pointer flex items-center"
+      aria-label="{{ $label }}"
+      title="{{ $label }}">
       <span class="me-1 flex items-center">
         {{ partial "header/components/flag.html" .Language.Lang }}
       </span>
-      <span class="text-sm font-medium bf-icon-color-hover" title="{{ .Title }}">
+      <span class="text-sm font-medium bf-icon-color-hover">
         {{- i18n "global.language" | markdownify -}}
       </span>
-    </button>
-    <ul class="menuhide">
-      <li class="rounded-xl border border-neutral-200/80 bg-neutral/95 shadow-2xl shadow-neutral-900/20 dark:border-neutral-700/80 dark:bg-neutral-800/95 p-2 flex flex-col gap-1">
-        {{ range .AllTranslations }}
-          <a href="{{ .RelPermalink }}" lang="{{ .Language.Lang }}" hreflang="{{ .Language.Lang }}" class="flex items-center gap-2 bf-icon-color-hover px-3 py-1">
-            {{ partial "header/components/flag.html" .Language.Lang }}
-            <span class="text-sm font-sm" title="{{ .Title }}">
-              {{ .Language.Params.displayName | emojify }}
-            </span>
-          </a>
-        {{ end }}
-      </li>
-    </ul>
-  </div>
+    </a>
+  {{ else }}
+    {{ $menuLabel := cond (eq .Language.Lang "sv") "Välj språk" "Choose language" }}
+    <div class="translation nested-menu">
+      <button
+        type="button"
+        class="cursor-pointer flex items-center border-0 bg-transparent p-0"
+        aria-haspopup="true"
+        aria-expanded="false"
+        aria-label="{{ $menuLabel }}"
+        title="{{ $menuLabel }}">
+        <span class="me-1 flex items-center">
+          {{ partial "header/components/flag.html" .Language.Lang }}
+        </span>
+        <span class="text-sm font-medium bf-icon-color-hover">
+          {{- i18n "global.language" | markdownify -}}
+        </span>
+      </button>
+      <ul class="menuhide">
+        <li class="rounded-xl border border-neutral-200/80 bg-neutral/95 shadow-2xl shadow-neutral-900/20 dark:border-neutral-700/80 dark:bg-neutral-800/95 p-2 flex flex-col gap-1">
+          {{ range .AllTranslations }}
+            <a href="{{ .RelPermalink }}" lang="{{ .Language.Lang }}" hreflang="{{ .Language.Lang }}" class="flex items-center gap-2 bf-icon-color-hover px-3 py-1">
+              {{ partial "header/components/flag.html" .Language.Lang }}
+              <span class="text-sm font-sm" title="{{ .Title }}">
+                {{ .Language.Params.displayName | emojify }}
+              </span>
+            </a>
+          {{ end }}
+        </li>
+      </ul>
+    </div>
+  {{ end }}
 {{ end }}
