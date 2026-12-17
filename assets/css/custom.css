@@ -167,8 +167,11 @@ html:has(.home-with-notiser) { scrollbar-gutter: stable; }
 .home-with-notiser {
   display: flex;
   flex-direction: column;
-  gap: 2rem;
+  gap: 1.35rem;
 }
+/* Narrow screens: intro, then notiser, then the status widgets and the post list.
+   The aside sits between .home-lead and .home-follow in the markup, so it is not
+   left under Senaste. */
 @media (min-width: 1100px) {
   /* Grid instead of flex: the notiser column is reserved from the first paint, even
      while the browser has not yet parsed the <aside> (no sideways shift on arrival). */
@@ -180,21 +183,30 @@ html:has(.home-with-notiser) { scrollbar-gutter: stable; }
     grid-template-columns: min(663px, calc(100% - 16.25rem - 1.75rem)) minmax(0, 1fr);
     align-items: start;
     column-gap: 1.75rem;
-    row-gap: 1.75rem;
+    row-gap: 1.25rem;
   }
   .home-main {
     min-width: 0;
   }
+  .home-lead { grid-column: 1; grid-row: 1; }
+  .home-follow { grid-column: 1; grid-row: 2; }
   .home-notiser {
-    flex: 0 0 16.25rem;
+    grid-column: 2;
+    grid-row: 1 / span 2;
     width: 100%;
-    min-width: 16.25rem;
+    min-width: 0;
     position: sticky;
-    top: 1.25rem;
-    /* Match the intro: header py-1 + headline mt-4 + text-xl half-leading. */
-    margin-top: 1.5rem;
+    top: 5.25rem;
+    margin-top: 0;
   }
 }
+
+/* Front-page intro: left-aligned and tighter than the default prose rhythm,
+   so the start cards (placed after the carousel) sit higher. */
+.home-lead .home-welcome { max-width: 42rem; }
+.home-lead section.prose > p { margin-top: 0.7rem; margin-bottom: 0.7rem; }
+.home-main .carousel-root { margin-top: 0.85rem; margin-bottom: 0.35rem; }
+.home-main section.prose > p:first-child { margin-bottom: 0; }
 
 .notiser-box {
   text-align: left;
@@ -1161,6 +1173,9 @@ body > header .nested-menu > div, body > header [class*="bg-neutral/95"] { backg
 
 /* Mobile menu: solid bakelit panel */
 #mobile-menu-dialog { background: var(--surface-dark); color: #EDE6D3; }
+#mobile-menu-button,
+.mobile-submenu-toggle { font: inherit; color: inherit; line-height: 1; }
+#mobile-menu-dialog.is-open { visibility: visible; opacity: 1; }
 
 
 /* ---- Content photos: passe-partout frame + dark-mode dimming ---- */
@@ -1210,6 +1225,44 @@ body > header .nested-menu > div, body > header [class*="bg-neutral/95"] { backg
   object-fit: cover;
   /* radius comes from the frame, not a second cut on the hero */
   border-radius: var(--photo-radius-inner);
+}
+
+/* Senaste / list rows: a small framed thumb beside the text, including on
+   phones, so a pale screenshot is not a full-width empty band. The mat is a
+   step darker than the page so a near-white image still has an edge. */
+.article-link--simple {
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 0.75rem 0.85rem;
+}
+.article-link--simple .thumbnail {
+  width: 6.5rem;
+  min-height: 0;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  margin: 0;
+  flex: 0 0 auto;
+  background: #e4d9c2;
+  border-color: #b7ad92;
+}
+.article-link--simple .thumbnail picture { display: contents; }
+.article-link--simple .article-link__body { min-width: 0; margin-top: 0; }
+.article-link--simple .thumbnail img {
+  outline: 1px solid rgba(43, 42, 34, 0.35);
+  outline-offset: -1px;
+}
+.dark .article-link--simple .thumbnail {
+  background: #3a382e;
+  border-color: rgba(237, 230, 211, 0.28);
+}
+.dark .article-link--simple .thumbnail img {
+  outline-color: rgba(237, 230, 211, 0.35);
+}
+@media (min-width: 768px) {
+  .article-link--simple .thumbnail {
+    width: 13.75rem;
+    aspect-ratio: 3 / 2;
+  }
 }
 
 /* List/card thumbnails are absolutely positioned; fill the box inside the mat.
@@ -1333,21 +1386,24 @@ img.rounded-full {
 /* Front-page entry points: "Bli radioamatör" and "Lär dig morse" */
 .home-entries {
   width: 100%;
-  max-width: 40rem;
-  margin: 1.5rem auto 0;
+  max-width: none;
+  margin: 0.85rem 0 0.35rem;
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 0.85rem;
+  gap: 0.75rem;
   text-align: left;
 }
+.prose .home-entries,
+.prose .home-entries a,
+.prose a.home-entry { text-decoration: none; }
 @media (max-width: 639px) {
   .home-entries { grid-template-columns: 1fr; }
 }
 .home-entry {
   display: flex;
   align-items: flex-start;
-  gap: 0.9rem;
-  padding: 1rem 1.05rem 0.95rem;
+  gap: 0.75rem;
+  padding: 0.8rem 0.9rem 0.75rem;
   background: var(--card);
   border: 1px solid var(--line);
   border-top: 3px solid var(--amber);
@@ -1424,13 +1480,8 @@ img.rounded-full {
   .prose .reservkraft-meters figure.reservkraft-meter { max-width: 540px; width: 100%; margin-left: auto; margin-right: auto; }
 }
 
-/* Luft runt karusellen på förstasidan.
-   Ovanför: en tom <p> (med ett blanksteg) före karusellen ger 1,25 rem extra; ta bort den marginalen så blir
-   avståndet från välkomststycket till bilden ca 1,25 rem.
-   Nedanför: ca 1,25 rem från bildtexten till "Syftet med Leif.radio…". På mobil ligger
-   prickarna på bildtextraden och karusellen har 0,75 rem padding under, så marginalen minskas där. */
-.home-main section.prose > p:first-child { margin-bottom: 0; }
-.home-main .carousel-root { margin-bottom: 1.25rem; }
+/* Karusellens yttre avstånd sätts tillsammans med introt (se .home-lead ovan).
+   På mobil ligger prickarna på bildtextraden. */
 
 /* Karusellen på mobil: prickarna ligger under bilden (till höger, på bildtextraden) så de inte täcker motivet */
 @media (max-width: 639px) {

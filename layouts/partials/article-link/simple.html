@@ -1,4 +1,8 @@
-{{- /* Site copy of Blowfish article-link/simple.html: adds width/height to list thumbnails. */ -}}
+{{- /* Site copy of Blowfish article-link/simple.html.
+     List thumbnails are a responsive WebP <picture> (JPEG/PNG fallback).
+     Front matter: thumbnail = false hides the list image (the post hero stays),
+     thumbnail = "other.jpg" uses that file in lists instead of the feature image.
+     hideFeatureImage still hides the list image too. */ -}}
 {{/* Used by
   1. list.html and term.html (when the cardView option is not enabled)
   2. Recent articles template (when the cardView option is not enabled)
@@ -28,12 +32,31 @@
 {{ $page := .Page }}
 {{ $featured := "" }}
 {{ $featuredURL := "" }}
-{{ $thumbW := 0 }}
-{{ $thumbH := 0 }}
 {{ $featureImageHover := site.Params.list.featureImageHover | default false }}
 {{ if isset .Params "featureImageHover" }}{{ $featureImageHover = .Params.featureImageHover }}{{ end }}
 {{ $featureImagePosition := .Params.imagePositionFeature | default site.Params.imagePositionFeature | default site.Params.imagePosition }}
-{{ if not .Params.hideFeatureImage }}
+{{ $hideListThumb := .Params.hideFeatureImage | default false }}
+{{ $thumbFile := "" }}
+{{ $thumbSource := .Page }}
+{{ if isset .Params "thumbnail" }}
+  {{ if eq .Params.thumbnail false }}
+    {{ $hideListThumb = true }}
+  {{ else if ne .Params.thumbnail true }}
+    {{ $thumbFile = .Params.thumbnail }}
+  {{ end }}
+{{ else }}
+  {{ range .Translations }}
+    {{ if and (not $hideListThumb) (not $thumbFile) (isset .Params "thumbnail") }}
+      {{ if eq .Params.thumbnail false }}
+        {{ $hideListThumb = true }}
+      {{ else if ne .Params.thumbnail true }}
+        {{ $thumbFile = .Params.thumbnail }}
+        {{ $thumbSource = . }}
+      {{ end }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+{{ if not $hideListThumb }}
   {{/* frontmatter */}}
   {{ with $page }}
     {{ $p := . }}
@@ -70,36 +93,57 @@
       {{ end }}
     {{ end }}
 
-    {{/* generate image URL if not hotlink */}}
-    {{ if not $featuredURL }}
-      {{ with $featured }}
-        {{ $featuredURL = .RelPermalink }}
-        {{ if not (or $disableImageOptimization (eq .MediaType.SubType "svg")) }}
-          {{ with try (.Resize "600x") }}
-            {{ with .Value }}{{ $featuredURL = .RelPermalink }}{{ $thumbW = .Width }}{{ $thumbH = .Height }}{{ end }}
-          {{ end }}
-        {{ end }}
-      {{ end }}
+    {{ if $thumbFile }}
+      {{ $featured = $thumbSource.Resources.Get $thumbFile }}
+      {{ if not $featured }}{{ $featured = resources.Get $thumbFile }}{{ end }}
+      {{ $featuredURL = "" }}
+      {{ with $featured }}{{ $featuredURL = .RelPermalink }}{{ end }}
+    {{ end }}
+
+    {{/* URL for images Hugo cannot resize (SVG, hotlinked). Raster images use <picture> below. */}}
+    {{ if and $featured (not $featuredURL) }}
+      {{ $featuredURL = $featured.RelPermalink }}
     {{ end }}
   {{ end }}
 {{ end }}
 
 
+{{ $thumbClass := printf "nozoom not-prose absolute inset-0 h-full w-full object-cover transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)]%s" (cond $featureImageHover " group-hover:scale-[1.03]" "") }}
+{{ $thumbStyle := "" }}
+{{ with $featureImagePosition }}{{ $thumbStyle = printf "object-position: %s;" . }}{{ end }}
+{{ $canPicture := false }}
+{{ with $featured }}
+  {{ if and (not $disableImageOptimization) (ne .MediaType.SubType "svg") (in (slice "image/jpeg" "image/png" "image/webp") .MediaType.Type) }}
+    {{ $canPicture = true }}
+  {{ end }}
+{{ end }}
+
 <article class="article-link--simple group {{ $cardClasses }}">
-  {{ with $featuredURL }}
+  {{ if or $canPicture $featuredURL }}
     <div class="flex-none relative overflow-hidden {{ $imgWrapperClasses }} thumbnail">
+      {{ if $canPicture }}
+        {{ partial "photo-picture.html" (dict
+          "resource" $featured
+          "alt" $page.Title
+          "class" $thumbClass
+          "style" $thumbStyle
+          "sizes" "(max-width: 767px) 104px, 220px"
+          "widths" (slice 208 320 440)
+          "loading" "lazy"
+          "fetchpriority" "low") }}
+      {{ else }}
       <img
-        src="{{ . }}"
+        src="{{ $featuredURL }}"
         alt="{{ $page.Title }}"
-        {{ if $thumbW }}width="{{ $thumbW }}" height="{{ $thumbH }}"{{ end }}
         loading="lazy"
         decoding="async"
         fetchpriority="low"
-        class="nozoom not-prose absolute inset-0 h-full w-full object-cover transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] {{ if $featureImageHover }}group-hover:scale-[1.03]{{ end }}"
-        {{ with $featureImagePosition }}style="object-position: {{ . }};"{{ end }} />
+        class="{{ $thumbClass }}"
+        {{ with $thumbStyle }}style="{{ . | safeCSS }}"{{ end }} />
+      {{ end }}
     </div>
   {{ end }}
-  <div class="{{ $cardContentClasses }}">
+  <div class="article-link__body {{ $cardContentClasses }}">
     <header class="items-center text-start text-xl font-semibold">
       <a
         {{ with $page.Params.externalUrl }}
@@ -134,5 +178,4 @@
       </div>
     {{ end }}
   </div>
-  <div class="px-6 pt-4 pb-2"></div>
 </article>

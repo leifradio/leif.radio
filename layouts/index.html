@@ -1,6 +1,6 @@
 {{ define "main" }}
   <div class="home-with-notiser">
-    <div class="home-main">
+    <div class="home-main home-lead">
       {{ if .Site.Params.homepage.layoutSwitcher | default false }}
         {{ partial "home/layout-switcher.html" . }}
       {{ else }}
@@ -11,12 +11,17 @@
           {{ partial "home/profile.html" . }}
         {{ end }}
       {{ end }}
-      <section class="home-recent">
-        {{ partial "recent-articles/main.html" . }}
-      </section>
     </div>
     <aside class="home-notiser" aria-label="{{ i18n "notiser.title" }}">
       {{ partial "notiser-sidebar.html" . }}
     </aside>
+    <div class="home-main home-follow">
+      {{ partial "live-status.html" . }}
+      {{ partial "home-activity.html" . }}
+      {{ partial "bands-now.html" . }}
+      <section class="home-recent">
+        {{ partial "recent-articles/main.html" . }}
+      </section>
+    </div>
   </div>
 {{ end }}

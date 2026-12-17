@@ -51,7 +51,7 @@ Morse code is not required for either [certificate](/en/become-a-radio-amateur/)
 - **[CW Academy](https://cwops.org/cw-academy/)** from CWops is free and does not require membership. It offers classes from beginner level upwards, with two online sessions a week for eight weeks, three times a year (January–February, May–June and September–October). You need a paddle and a keyer with sidetone, and the classes are mostly in English. [Sign-up and information](https://cwops.org/cw-academy/cw-academy-options/).
 - **[Long Island CW Club](https://longislandcwclub.org/)** has classes and practice for beginners. I started there myself before I took the CW Academy classes.
 - **[Morse Code Ninja](https://morsecode.ninja/)**, Kurt Zoglmann, has lots of material on how to learn Morse code, and many [videos on YouTube](https://www.youtube.com/@KurtZoglmann).
-- **[SCAG](https://scag.se/)**, the Scandinavian CW Activity Group, is a society for Morse operators in the Nordic countries, with member meetings and on-air activities. There is a page [in English](https://scag.se/ny/n_english.htm).
+- **[SCAG](https://scag.se/)**, the Scandinavian CW Activity Group, is a society for Morse operators in the Nordic countries, with member meetings and on-air activities.
 
 ## Practise with my videos
 
