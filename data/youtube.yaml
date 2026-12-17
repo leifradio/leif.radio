@@ -8,6 +8,27 @@
 # video steps through several speeds. Both can be inferred from the title.
 
 videos:
+  - id: MNe9gS1i6UU
+    date: 2026-12-17
+    title: "The Weather Balloon (30 WPM)"
+    category: morsenovell
+    lang: en
+    wpm: 30
+    length: 4:34
+  - id: jYsZxnw0M4g
+    date: 2026-12-17
+    title: "The Weather Balloon"
+    category: morsenovell
+    lang: en
+    wpm: 25
+    length: 5:29
+  - id: GcAPHE7dtXk
+    date: 2026-12-17
+    title: "Postlådan vid grinden (svenska, 20 WPM)"
+    category: morsenovell
+    lang: sv
+    wpm: 20
+    length: 5:49
   - id: BBGBmP5-B9o
     date: 2026-12-16
     title: "The Beekeeper in Winter (30 WPM)"
