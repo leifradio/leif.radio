@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-18T12:12:58Z",
+  "generated": "2026-12-18T12:57:56Z",
   "callsign": "SM4T",
   "bookName": "SM4T Logbook",
-  "totalInLog": 259,
-  "plotted": 234,
+  "totalInLog": 260,
+  "plotted": 235,
   "skippedNoLocation": 25,
-  "withGrid": 234,
+  "withGrid": 235,
   "confirmed": 96,
   "dxcc": 55,
   "home": {
@@ -16,12 +16,12 @@
   },
   "bands": {
     "40m": 139,
-    "20m": 68,
+    "20m": 69,
     "30m": 40,
     "17m": 6,
     "15m": 6
   },
   "modes": {
-    "CW": 259
+    "CW": 260
   }
 }
