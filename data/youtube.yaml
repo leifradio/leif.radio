@@ -8,6 +8,34 @@
 # video steps through several speeds. Both can be inferred from the title.
 
 videos:
+  - id: HegKWGHveSQ
+    date: 2026-12-19
+    title: "Today's Jokes (27 WPM)"
+    category: morsenovell
+    lang: en
+    wpm: 27
+    length: 3:32
+  - id: iAMUvCmexWY
+    date: 2026-12-19
+    title: "The Brass Telescope (30 WPM)"
+    category: morsenovell
+    lang: en
+    wpm: 30
+    length: 4:11
+  - id: VOE1StuHnDY
+    date: 2026-12-19
+    title: "The Brass Telescope"
+    category: morsenovell
+    lang: en
+    wpm: 25
+    length: 5:01
+  - id: 9IK7FPOYKSE
+    date: 2026-12-19
+    title: "Skridskobanan på sjön (svenska, 20 WPM)"
+    category: morsenovell
+    lang: sv
+    wpm: 20
+    length: 5:53
   - id: c0Gliad8LKU
     date: 2026-12-18
     title: "Today's Jokes (27 WPM)"
