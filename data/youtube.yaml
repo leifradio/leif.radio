@@ -8,6 +8,34 @@
 # video steps through several speeds. Both can be inferred from the title.
 
 videos:
+  - id: POfFSPWoeEY
+    date: 2026-12-20
+    title: "Today's Jokes (27 WPM)"
+    category: morsenovell
+    lang: en
+    wpm: 27
+    length: 2:55
+  - id: QuKtlIP4vrI
+    date: 2026-12-20
+    title: "The Bookbinder on Elm Street (30 WPM)"
+    category: morsenovell
+    lang: en
+    wpm: 30
+    length: 4:18
+  - id: E_WWjpCWcpU
+    date: 2026-12-20
+    title: "The Bookbinder on Elm Street"
+    category: morsenovell
+    lang: en
+    wpm: 25
+    length: 5:10
+  - id: iw4-mu67SoI
+    date: 2026-12-20
+    title: "Bageriet vid torget (svenska, 20 WPM)"
+    category: morsenovell
+    lang: sv
+    wpm: 20
+    length: 5:21
   - id: HegKWGHveSQ
     date: 2026-12-19
     title: "Today's Jokes (27 WPM)"
