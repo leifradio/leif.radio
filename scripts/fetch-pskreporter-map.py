@@ -12,6 +12,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import gzip
 import html
 import json
 import math
@@ -173,7 +174,7 @@ def fetch_pskreporter_reports() -> list[dict[str, Any]] | None:
         "appcontact": APP_CONTACT,
     }
     url = PSK_URL + "?" + urllib.parse.urlencode(params)
-    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/xml,text/xml,*/*"})
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/xml,text/xml,*/*", "Accept-Encoding": "gzip"})
     try:
         with urllib.request.urlopen(req, timeout=30) as resp:
             status = getattr(resp, "status", 200)
@@ -181,6 +182,8 @@ def fetch_pskreporter_reports() -> list[dict[str, Any]] | None:
                 print(f"warning: PSKReporter HTTP {status}", file=sys.stderr)
                 return None
             raw = resp.read()
+            if raw[:2] == b"\x1f\x8b":
+                raw = gzip.decompress(raw)
     except (urllib.error.URLError, TimeoutError, OSError) as exc:
         print(f"warning: PSKReporter fetch failed: {exc}", file=sys.stderr)
         return None
@@ -201,6 +204,8 @@ def fetch_pskreporter_reports() -> list[dict[str, Any]] | None:
         if sender and not is_our_call(sender):
             continue
         receiver = (attrs.get("receivercallsign") or "").strip().upper()
+        if receiver and is_our_call(receiver):
+            continue
         locator = (attrs.get("receiverlocator") or "").strip().upper()
         dxcc = (attrs.get("receiverdxcc") or "").strip()
         freq_hz = parse_int(attrs.get("frequency"))
