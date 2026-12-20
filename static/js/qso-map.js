@@ -14,10 +14,10 @@
 
   var BAND_COLORS = {
     "160m": "#7c3aed", "80m": "#2563eb", "60m": "#0891b2", "40m": "#059669",
-    "30m": "#65a30d", "20m": "#ca8a04", "17m": "#ea580c", "15m": "#dc2626",
+    "30m": "#65a30d", "20m": "#eab308", "17m": "#ea580c", "15m": "#dc2626",
     "12m": "#db2777", "10m": "#c026d3", "6m": "#4f46e5", "2m": "#0ea5e9"
   };
-  var FALLBACK = "#64748b";
+  var FALLBACK = "#94a3b8";
   var i18n = {
     sv: {
       plotted: "QSO på kartan", confirmed: "bekräftade", dxcc: "DXCC",
@@ -57,10 +57,10 @@
   // Build the map NOW while window.L is still Leaflet.
   window.L = Leaflet;
   var map = Leaflet.map(el, { scrollWheelZoom: true, worldCopyJump: true }).setView([54, 10], 4);
-  // Use the same key-free OpenStreetMap background in both site themes.
-  Leaflet.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
-    maxZoom: 18,
-    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>'
+  // Key-free Esri Dark Gray Canvas tiles tinted to match leif.radio's warm bakelite palette.
+  Leaflet.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}", {
+    maxZoom: 16,
+    attribution: 'Tiles &copy; <a href="https://www.esri.com/">Esri</a> &mdash; Esri, DeLorme, NAVTEQ'
   }).addTo(map);
   var group = Leaflet.layerGroup().addTo(map);
 
@@ -147,11 +147,12 @@
       // 0,0 means "position unknown" in QRZ data; never plot it.
       if (Math.abs(q.lat) < 1e-6 && Math.abs(q.lon) < 1e-6) return;
       var marker = Leaflet.circleMarker([q.lat, q.lon], {
-        radius: 5,
-        color: q.confirmed ? "#fbbf24" : "#ffffff",
-        weight: 1.5,
+        radius: 5.5,
+        color: q.confirmed ? "#fbbf24" : "#EDE6D3",
+        weight: q.confirmed ? 1.8 : 1.2,
+        opacity: q.confirmed ? 1 : 0.82,
         fillColor: colorFor(q.band),
-        fillOpacity: 0.85
+        fillOpacity: 0.9
       });
       var lines = ["<div class='qso-popup'><strong>" + (q.call || "") + "</strong>"];
       if (q.band || q.mode) {
@@ -170,11 +171,20 @@
     });
 
     if (summary.home && typeof summary.home.lat === "number") {
+      Leaflet.circleMarker([summary.home.lat, summary.home.lon], {
+        radius: 13,
+        color: "#E0A030",
+        weight: 1.25,
+        opacity: 0.6,
+        fillColor: "#E0A030",
+        fillOpacity: 0.2,
+        interactive: false
+      }).addTo(map);
       var home = Leaflet.circleMarker([summary.home.lat, summary.home.lon], {
-        radius: 8,
-        color: "#ffffff",
+        radius: 7,
+        color: "#EDE6D3",
         weight: 2,
-        fillColor: "#f59e0b",
+        fillColor: "#E0A030",
         fillOpacity: 1
       });
       home.bindPopup(
@@ -206,7 +216,7 @@
           html += '<div class="qso-band-legend-row"><span class="qso-band-legend-swatch" style="background:' +
             colorFor(b) + '"></span><span>' + b + "</span></div>";
         });
-        html += '<div class="qso-band-legend-row"><span class="qso-band-legend-swatch" style="background:#f59e0b"></span><span>' +
+        html += '<div class="qso-band-legend-row"><span class="qso-band-legend-swatch" style="background:#E0A030"></span><span>' +
           t.home + "</span></div>";
         div.innerHTML = html;
         Leaflet.DomEvent.disableClickPropagation(div);

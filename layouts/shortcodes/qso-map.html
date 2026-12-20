@@ -1,4 +1,4 @@
-{{- /* QSO map: Leaflet + OSM, data from /data/qsos.json */ -}}
+{{- /* QSO map: Leaflet + Esri Dark Gray Canvas (bakelite theme), data from /data/qsos.json */ -}}
 <link rel="stylesheet" href="/vendor/leaflet-1.9.4/leaflet.css">
 <style>
   .qso-map-wrap { margin: 1rem 0 1.5rem; }
@@ -15,43 +15,87 @@
     min-height: 360px;
     border-radius: 0.75rem;
     overflow: hidden;
-    border: 1px solid #CFC6AC;
+    background: #2B2A22;
+    border: 1px solid #4A473A;
+    box-shadow: 0 4px 18px rgba(20, 19, 14, 0.22);
     z-index: 0;
   }
-  .dark #qso-map { border-color: rgba(237, 230, 211, 0.15); }
-  .qso-popup { font-size: 0.9rem; line-height: 1.35; }
-  .qso-popup strong { font-size: 1rem; }
-  .leaflet-container { font: inherit; background: #E3DBC4; }
-  .dark .leaflet-container { background: #22211B; }
-  .dark .leaflet-control-attribution,
-  .dark .leaflet-control-zoom a {
-    background: #3A392E !important; color: #D6CEB5 !important;
-    border-color: #4A4838 !important;
+  .dark #qso-map {
+    border-color: #4A473A;
+    box-shadow: 0 4px 22px rgba(0, 0, 0, 0.38);
   }
-  .dark .leaflet-control-attribution a { color: #A9B884 !important; }
-  .dark .leaflet-popup-content-wrapper,
-  .dark .leaflet-popup-tip {
-    background: #3A392E; color: #EDE6D3;
+  #qso-map.leaflet-container {
+    font: inherit;
+    background: #2B2A22;
   }
-  /* Band colour legend — Leaflet control on the map */
-  .qso-band-legend {
-    background: rgba(246, 241, 227, 0.96);
-    color: #2B2A22;
+  /* Warm bakelite tint on CartoDB Dark Matter tiles */
+  #qso-map .leaflet-tile-pane {
+    filter: sepia(0.38) hue-rotate(-10deg) brightness(1.08) contrast(0.95);
+  }
+  #qso-map .leaflet-control-zoom {
+    border: 1px solid #4A473A !important;
     border-radius: 0.5rem;
-    border: 1px solid #CFC6AC;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+  }
+  #qso-map .leaflet-control-zoom a {
+    background: rgba(43, 42, 34, 0.94) !important;
+    color: #E8E3D5 !important;
+    border-color: #4A473A !important;
+  }
+  #qso-map .leaflet-control-zoom a:hover,
+  #qso-map .leaflet-control-zoom a:focus {
+    background: #38362B !important;
+    color: #E0A030 !important;
+  }
+  #qso-map .leaflet-control-attribution {
+    background: rgba(43, 42, 34, 0.86) !important;
+    color: #A8A295 !important;
+    border-top: 1px solid rgba(74, 71, 58, 0.7);
+    border-left: 1px solid rgba(74, 71, 58, 0.7);
+    border-top-left-radius: 0.4rem;
+    font-size: 0.72rem;
+  }
+  #qso-map .leaflet-control-attribution a {
+    color: #E0A030 !important;
+  }
+  #qso-map .leaflet-popup-content-wrapper {
+    background: #2B2A22;
+    color: #E8E3D5;
+    border: 1px solid #4A473A;
+    border-radius: 0.5rem;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45);
+  }
+  #qso-map .leaflet-popup-tip {
+    background: #2B2A22;
+    border: 1px solid #4A473A;
+    box-shadow: none;
+  }
+  #qso-map .leaflet-popup-close-button {
+    color: #A8A295;
+  }
+  #qso-map .leaflet-popup-close-button:hover {
+    color: #E0A030;
+  }
+  .qso-popup { font-size: 0.88rem; line-height: 1.4; color: #E8E3D5; }
+  .qso-popup strong { font-size: 0.98rem; color: #E0A030; }
+  .qso-popup a { color: #E0A030; }
+  /* Band colour legend — dark bakelite Leaflet control on the map */
+  .qso-band-legend {
+    background: rgba(43, 42, 34, 0.92);
+    color: #E8E3D5;
+    border-radius: 0.5rem;
+    border: 1px solid #4A473A;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
     padding: 0.55rem 0.7rem;
     line-height: 1.25;
     font-size: 0.78rem;
     max-width: min(46vw, 11.5rem);
   }
-  .dark .qso-band-legend {
-    background: rgba(34, 33, 27, 0.94);
-    color: #EDE6D3;
-    border: 1px solid rgba(237, 230, 211, 0.2);
-  }
   .qso-band-legend-title {
     font-weight: 700;
     font-size: 0.8rem;
+    color: #E0A030;
     margin-bottom: 0.35rem;
   }
   .qso-band-legend-row {
@@ -61,14 +105,11 @@
     margin: 0.18rem 0;
   }
   .qso-band-legend-swatch {
-    width: 12px;
-    height: 12px;
+    width: 11px;
+    height: 11px;
     border-radius: 999px;
     flex-shrink: 0;
-    outline: 1px solid rgba(43, 42, 34, 0.35);
-  }
-  .dark .qso-band-legend-swatch {
-    outline: 1px solid rgba(237, 230, 211, 0.4);
+    outline: 1px solid rgba(232, 227, 213, 0.38);
   }
 
 
