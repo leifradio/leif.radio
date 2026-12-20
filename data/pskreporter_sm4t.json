@@ -6,13 +6,14 @@
     "grid": "JP70RM",
     "qth": "Borlänge"
   },
-  "updated": "2026-12-20T10:47:30Z",
+  "updated": "2026-12-20T12:52:19Z",
   "window_days": 7,
   "summary": {
-    "reports": 4,
-    "stations": 4,
-    "countries": 4,
+    "reports": 12,
+    "stations": 9,
+    "countries": 7,
     "bands": [
+      "40m",
       "20m"
     ],
     "modes": [
@@ -68,6 +69,102 @@
       "mode": "VarAC",
       "snr": -13,
       "epoch": 1797755923
+    },
+    {
+      "receiver": "DL1MPL",
+      "locator": "JO40JA",
+      "lat": 50.0208,
+      "lon": 8.7917,
+      "dxcc": "Fed. Rep. of Germany",
+      "freq_hz": 14105000,
+      "band": "20m",
+      "mode": "VarAC",
+      "snr": -14,
+      "epoch": 1797769582
+    },
+    {
+      "receiver": "DL0PP",
+      "locator": "JN49IX79",
+      "lat": 49.9792,
+      "lon": 8.7083,
+      "dxcc": "Fed. Rep. of Germany",
+      "freq_hz": 14105000,
+      "band": "20m",
+      "mode": "VarAC",
+      "snr": -15,
+      "epoch": 1797769583
+    },
+    {
+      "receiver": "DL9EAC",
+      "locator": "JO31GM43",
+      "lat": 51.5208,
+      "lon": 6.5417,
+      "dxcc": "Fed. Rep. of Germany",
+      "freq_hz": 14105000,
+      "band": "20m",
+      "mode": "VarAC",
+      "snr": -11,
+      "epoch": 1797769583
+    },
+    {
+      "receiver": "HB9DBL",
+      "locator": "JN47ID",
+      "lat": 47.1458,
+      "lon": 8.7083,
+      "dxcc": "Switzerland",
+      "freq_hz": 14105000,
+      "band": "20m",
+      "mode": "VarAC",
+      "snr": -10,
+      "epoch": 1797769583
+    },
+    {
+      "receiver": "HG5ACZ",
+      "locator": "JN87PQ",
+      "lat": 47.6875,
+      "lon": 17.2917,
+      "dxcc": "Hungary",
+      "freq_hz": 14105000,
+      "band": "20m",
+      "mode": "VarAC",
+      "snr": -21,
+      "epoch": 1797769583
+    },
+    {
+      "receiver": "PA2PWM",
+      "locator": "JO22MB",
+      "lat": 52.0625,
+      "lon": 5.0417,
+      "dxcc": "Netherlands",
+      "freq_hz": 14105000,
+      "band": "20m",
+      "mode": "VarAC",
+      "snr": -15,
+      "epoch": 1797769583
+    },
+    {
+      "receiver": "PD0TDK",
+      "locator": "JO21EU",
+      "lat": 51.8542,
+      "lon": 4.375,
+      "dxcc": "Netherlands",
+      "freq_hz": 14105000,
+      "band": "20m",
+      "mode": "VarAC",
+      "snr": -18,
+      "epoch": 1797769583
+    },
+    {
+      "receiver": "OH1GGJ",
+      "locator": "KP11EC",
+      "lat": 61.1042,
+      "lon": 22.375,
+      "dxcc": "Finland",
+      "freq_hz": 7105000,
+      "band": "40m",
+      "mode": "VarAC",
+      "snr": -13,
+      "epoch": 1797770026
     }
   ]
 }
