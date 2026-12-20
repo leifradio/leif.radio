@@ -1,0 +1,20 @@
+{
+  "callsign": "SM4T",
+  "home": {
+    "lat": 60.5208,
+    "lon": 15.4583,
+    "grid": "JP70RM",
+    "qth": "Borlänge"
+  },
+  "updated": "2026-12-20T10:38:16Z",
+  "window_days": 7,
+  "summary": {
+    "reports": 0,
+    "stations": 0,
+    "countries": 0,
+    "bands": [],
+    "modes": [],
+    "farthest_km": null
+  },
+  "reports": []
+}
