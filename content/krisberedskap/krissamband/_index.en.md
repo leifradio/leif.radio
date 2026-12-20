@@ -17,7 +17,7 @@ EmComm is the part of my preparedness that is about radio: being able to send an
 
 A radio in a box does not make you prepared. The important thing is to use the equipment, understand its limitations and practise under different conditions. When I operate portable, I practise setting up a working station with the equipment and power I have with me.
 
-To show that the station is actually being used, the map below updates automatically and shows where SM4T has been heard on [PSKReporter](https://pskreporter.info/pskmap.html?preset&callsign=SM4T&txrx=tx) over the past seven days, across all modes (VarAC, JS8Call, CW and others).
+The map below shows where my station SM4T has been heard over the past week.
 
 {{< figure src="/img/pskreporter-karta-en.svg" alt="World map showing where SM4T has been heard on PSKReporter over the past seven days" >}}
 
