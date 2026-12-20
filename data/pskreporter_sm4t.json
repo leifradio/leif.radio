@@ -6,20 +6,20 @@
     "grid": "JP70RM",
     "qth": "Borlänge"
   },
-  "updated": "2026-12-20T13:12:57Z",
+  "updated": "2026-12-20T14:58:11Z",
   "window_days": 7,
   "summary": {
-    "reports": 25,
-    "stations": 22,
-    "countries": 13,
+    "reports": 31,
+    "stations": 27,
+    "countries": 14,
     "bands": [
       "40m",
       "30m",
       "20m"
     ],
     "modes": [
-      "CW",
-      "VarAC"
+      "VarAC",
+      "CW"
     ],
     "farthest_km": 2465
   },
@@ -323,6 +323,78 @@
       "mode": "CW",
       "snr": 8,
       "epoch": 1797771454
+    },
+    {
+      "receiver": "DK3ACH",
+      "locator": "JO40CK",
+      "lat": 50.4375,
+      "lon": 8.2083,
+      "dxcc": "Fed. Rep. of Germany",
+      "freq_hz": 7105000,
+      "band": "40m",
+      "mode": "VarAC",
+      "snr": -17,
+      "epoch": 1797777816
+    },
+    {
+      "receiver": "DJ2KJ",
+      "locator": "JO30NT",
+      "lat": 50.8125,
+      "lon": 7.125,
+      "dxcc": "Fed. Rep. of Germany",
+      "freq_hz": 7105000,
+      "band": "40m",
+      "mode": "VarAC",
+      "snr": -13,
+      "epoch": 1797777823
+    },
+    {
+      "receiver": "DL0EL",
+      "locator": "JO43FF68",
+      "lat": 53.2292,
+      "lon": 8.4583,
+      "dxcc": "Fed. Rep. of Germany",
+      "freq_hz": 7105000,
+      "band": "40m",
+      "mode": "VarAC",
+      "snr": -7,
+      "epoch": 1797777823
+    },
+    {
+      "receiver": "DL0PP",
+      "locator": "JN49IX79",
+      "lat": 49.9792,
+      "lon": 8.7083,
+      "dxcc": "Fed. Rep. of Germany",
+      "freq_hz": 7105000,
+      "band": "40m",
+      "mode": "VarAC",
+      "snr": -12,
+      "epoch": 1797777823
+    },
+    {
+      "receiver": "F4DDK",
+      "locator": "JN19DF65",
+      "lat": 49.2292,
+      "lon": 2.2917,
+      "dxcc": "France",
+      "freq_hz": 7105000,
+      "band": "40m",
+      "mode": "VarAC",
+      "snr": -15,
+      "epoch": 1797777823
+    },
+    {
+      "receiver": "F5IQR",
+      "locator": "JN19CD72",
+      "lat": 49.1458,
+      "lon": 2.2083,
+      "dxcc": "France",
+      "freq_hz": 7105000,
+      "band": "40m",
+      "mode": "VarAC",
+      "snr": -8,
+      "epoch": 1797777823
     }
   ]
 }
