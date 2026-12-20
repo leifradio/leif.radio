@@ -211,8 +211,6 @@ def fetch_pskreporter_reports() -> list[dict[str, Any]] | None:
         freq_hz = parse_int(attrs.get("frequency"))
         band = band_from_freq_hz(freq_hz)
         mode = normalize_mode(attrs.get("mode") or "")
-        if mode.upper() == "CW":
-            continue
         snr = parse_int(attrs.get("snr"))
         epoch = parse_int(attrs.get("flowstartseconds"))
         if epoch is None:
@@ -258,8 +256,6 @@ def merge_and_prune(existing: list[dict[str, Any]], incoming: list[dict[str, Any
     cutoff = now_epoch - ROLLING_WINDOW_SEC
     by_key: dict[tuple[Any, ...], dict[str, Any]] = {}
     for rep in existing + incoming:
-        if (rep.get("mode") or "").strip().upper() == "CW":
-            continue
         ep = parse_int(str(rep.get("epoch"))) if rep.get("epoch") is not None else None
         if ep is None or ep < cutoff:
             continue
@@ -494,7 +490,7 @@ def render_svg(lang: str, reports: list[dict[str, Any]], summary: dict[str, Any]
         stats_line = " · ".join(stat_parts)
         desc_text = f"{title_text}: {stats_line}."
     else:
-        stats_line = "Digitala moder · 0 stationer" if sv else "Digital modes · 0 stations"
+        stats_line = "Alla moder · 0 stationer" if sv else "All modes · 0 stations"
         desc_text = (
             "Världskarta över var SM4T har hörts på PSKReporter senaste 7 dygnen. Inga mottagningsrapporter just nu."
             if sv

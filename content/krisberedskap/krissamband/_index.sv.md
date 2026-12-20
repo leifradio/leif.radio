@@ -17,7 +17,7 @@ Krissamband är den del av min krisberedskap som handlar om radio: att kunna ski
 
 En radio i en låda är ingen färdig beredskap. Det viktiga är att använda utrustningen, känna till dess begränsningar och öva under olika förhållanden. När jag kör portabelt övar jag på att ordna en fungerande station med den utrustning och energi jag har med mig.
 
-Kartan nedan visar var min station SM4T hörts den senaste veckan. Det som är markerat på kartan är alltså andra radioamatörer jag kunnat chatta och maila med, helt och hållet över radio (utan internet).
+Kartan nedan visar var min station SM4T hörts den senaste veckan. Det som är markerat på kartan är alltså andra radioamatörer jag kunnat antingen chatta, maila eller kört telegrafi med, helt och hållet över radio (utan internet).
 
 {{< figure src="/img/pskreporter-karta-sv.svg" alt="Världskarta över var SM4T har hörts på PSKReporter under de senaste sju dygnen" >}}
 

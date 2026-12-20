@@ -17,7 +17,7 @@ EmComm is the part of my preparedness that is about radio: being able to send an
 
 A radio in a box does not make you prepared. The important thing is to use the equipment, understand its limitations and practise under different conditions. When I operate portable, I practise setting up a working station with the equipment and power I have with me.
 
-The map below shows where my station SM4T has been heard over the past week. What is marked on the map are other radio amateurs I could chat and email with, entirely over radio (without the internet).
+The map below shows where my station SM4T has been heard over the past week. What is marked on the map are other radio amateurs I could chat, email or run Morse code with, entirely over radio (without the internet).
 
 {{< figure src="/img/pskreporter-karta-en.svg" alt="World map showing where SM4T has been heard on PSKReporter over the past seven days" >}}
 
