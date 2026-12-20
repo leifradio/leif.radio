@@ -6,11 +6,11 @@
     "grid": "JP70RM",
     "qth": "Borlänge"
   },
-  "updated": "2026-12-20T15:16:34Z",
+  "updated": "2026-12-20T19:13:02Z",
   "window_days": 7,
   "summary": {
-    "reports": 34,
-    "stations": 29,
+    "reports": 36,
+    "stations": 30,
     "countries": 14,
     "bands": [
       "40m",
@@ -431,6 +431,30 @@
       "mode": "VarAC",
       "snr": -12,
       "epoch": 1797779210
+    },
+    {
+      "receiver": "F4LYP",
+      "locator": "IN95PN",
+      "lat": 45.5625,
+      "lon": -0.7083,
+      "dxcc": "France",
+      "freq_hz": 7105000,
+      "band": "40m",
+      "mode": "VarAC",
+      "snr": -8,
+      "epoch": 1797793256
+    },
+    {
+      "receiver": "OE8RGL",
+      "locator": "JN66XN",
+      "lat": 46.5625,
+      "lon": 13.9583,
+      "dxcc": "Austria",
+      "freq_hz": 7105000,
+      "band": "40m",
+      "mode": "VarAC",
+      "snr": -14,
+      "epoch": 1797793256
     }
   ]
 }
