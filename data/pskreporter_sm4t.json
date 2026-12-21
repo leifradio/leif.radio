@@ -6,12 +6,12 @@
     "grid": "JP70RM",
     "qth": "Borlänge"
   },
-  "updated": "2026-12-20T19:13:02Z",
+  "updated": "2026-12-21T13:45:36Z",
   "window_days": 7,
   "summary": {
-    "reports": 36,
-    "stations": 30,
-    "countries": 14,
+    "reports": 38,
+    "stations": 32,
+    "countries": 15,
     "bands": [
       "40m",
       "30m",
@@ -21,7 +21,7 @@
       "VarAC",
       "CW"
     ],
-    "farthest_km": 2465
+    "farthest_km": 2466
   },
   "reports": [
     {
@@ -455,6 +455,30 @@
       "mode": "VarAC",
       "snr": -14,
       "epoch": 1797793256
+    },
+    {
+      "receiver": "SV1DOD",
+      "locator": "KM18IT",
+      "lat": 38.8125,
+      "lon": 22.7083,
+      "dxcc": "Greece",
+      "freq_hz": 14036100,
+      "band": "20m",
+      "mode": "CW",
+      "snr": 13,
+      "epoch": 1797858491
+    },
+    {
+      "receiver": "DL0PF",
+      "locator": "JN68RN16",
+      "lat": 48.5625,
+      "lon": 13.4583,
+      "dxcc": "Fed. Rep. of Germany",
+      "freq_hz": 14035900,
+      "band": "20m",
+      "mode": "CW",
+      "snr": 14,
+      "epoch": 1797859510
     }
   ]
 }
