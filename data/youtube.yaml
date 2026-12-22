@@ -8,6 +8,34 @@
 # video steps through several speeds. Both can be inferred from the title.
 
 videos:
+  - id: B5C-LDIcObY
+    date: 2026-12-22
+    title: "Today's Jokes (27 WPM)"
+    category: morsenovell
+    lang: en
+    wpm: 27
+    length: 3:10
+  - id: AqW-00bvcHI
+    date: 2026-12-22
+    title: "The Potter of Willow Creek (30 WPM)"
+    category: morsenovell
+    lang: en
+    wpm: 30
+    length: 4:08
+  - id: qgDHLGTXI78
+    date: 2026-12-22
+    title: "The Potter of Willow Creek"
+    category: morsenovell
+    lang: en
+    wpm: 25
+    length: 4:57
+  - id: kw7KUrvCAcg
+    date: 2026-12-22
+    title: "Lanthandeln vid korsningen (svenska, 20 WPM)"
+    category: morsenovell
+    lang: sv
+    wpm: 20
+    length: 5:30
   - id: NIwb7FWnam8
     date: 2026-12-21
     title: "Vintersolståndet vid viken (svenska, 20 WPM)"
