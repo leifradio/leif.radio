@@ -6,12 +6,12 @@
     "grid": "JP70RM",
     "qth": "Borlänge"
   },
-  "updated": "2026-12-23T14:18:31Z",
+  "updated": "2026-12-23T18:48:32Z",
   "window_days": 7,
   "summary": {
-    "reports": 60,
-    "stations": 39,
-    "countries": 16,
+    "reports": 70,
+    "stations": 43,
+    "countries": 17,
     "bands": [
       "40m",
       "30m",
@@ -21,7 +21,7 @@
       "CW",
       "VarAC"
     ],
-    "farthest_km": 2466
+    "farthest_km": 2628
   },
   "reports": [
     {
@@ -743,6 +743,126 @@
       "mode": "CW",
       "snr": 12,
       "epoch": 1798035065
+    },
+    {
+      "receiver": "IQ9RG",
+      "locator": "JM76GV",
+      "lat": 36.8958,
+      "lon": 14.5417,
+      "dxcc": "Italy",
+      "freq_hz": 7003500,
+      "band": "40m",
+      "mode": "CW",
+      "snr": 12,
+      "epoch": 1798050147
+    },
+    {
+      "receiver": "OE6ADD",
+      "locator": "JN77PA",
+      "lat": 47.0208,
+      "lon": 15.2917,
+      "dxcc": "Austria",
+      "freq_hz": 7003500,
+      "band": "40m",
+      "mode": "CW",
+      "snr": 3,
+      "epoch": 1798050147
+    },
+    {
+      "receiver": "OE8TED",
+      "locator": "JN76AO",
+      "lat": 46.6042,
+      "lon": 14.0417,
+      "dxcc": "Austria",
+      "freq_hz": 7003500,
+      "band": "40m",
+      "mode": "CW",
+      "snr": 6,
+      "epoch": 1798050147
+    },
+    {
+      "receiver": "OE9GHV",
+      "locator": "JN47WK",
+      "lat": 47.4375,
+      "lon": 9.875,
+      "dxcc": "Austria",
+      "freq_hz": 7003500,
+      "band": "40m",
+      "mode": "CW",
+      "snr": 27,
+      "epoch": 1798050147
+    },
+    {
+      "receiver": "DG1ELE",
+      "locator": "JO30FK",
+      "lat": 50.4375,
+      "lon": 6.4583,
+      "dxcc": "Fed. Rep. of Germany",
+      "freq_hz": 7003500,
+      "band": "40m",
+      "mode": "CW",
+      "snr": 9,
+      "epoch": 1798050148
+    },
+    {
+      "receiver": "S54L",
+      "locator": "JN75FV",
+      "lat": 45.8958,
+      "lon": 14.4583,
+      "dxcc": "Slovenia",
+      "freq_hz": 7003500,
+      "band": "40m",
+      "mode": "CW",
+      "snr": 23,
+      "epoch": 1798050148
+    },
+    {
+      "receiver": "EI4HQ",
+      "locator": "IO51UU43",
+      "lat": 51.8542,
+      "lon": -8.2917,
+      "dxcc": "Ireland",
+      "freq_hz": 7003485,
+      "band": "40m",
+      "mode": "CW",
+      "snr": 8,
+      "epoch": 1798050164
+    },
+    {
+      "receiver": "G7NVQ",
+      "locator": "IO91GG",
+      "lat": 51.2708,
+      "lon": -1.4583,
+      "dxcc": "England",
+      "freq_hz": 7003487,
+      "band": "40m",
+      "mode": "CW",
+      "snr": 10,
+      "epoch": 1798050164
+    },
+    {
+      "receiver": "WESSEX",
+      "locator": "IO80QR",
+      "lat": 50.7292,
+      "lon": -2.625,
+      "dxcc": "",
+      "freq_hz": 7003531,
+      "band": "40m",
+      "mode": "CW",
+      "snr": 21,
+      "epoch": 1798050164
+    },
+    {
+      "receiver": "IK4VET",
+      "locator": "JN54MM",
+      "lat": 44.5208,
+      "lon": 11.0417,
+      "dxcc": "Italy",
+      "freq_hz": 7003500,
+      "band": "40m",
+      "mode": "CW",
+      "snr": 7,
+      "epoch": 1798050165
     }
   ]
 }
