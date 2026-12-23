@@ -8,6 +8,46 @@
 # video steps through several speeds. Both can be inferred from the title.
 
 videos:
+  - id: EC2piZhsDpI
+    date: 2026-12-23
+    title: "Today's Jokes (27 WPM)"
+    category: morsenovell
+    lang: en
+    wpm: 27
+    length: 3:23
+    text: |
+      A visitor asked an old farmer, have you lived in this village all your life? The farmer looked up and answered, not yet.
+
+      A man went to his doctor and said, doctor, I keep forgetting everything. How long has this been going on? Asked the doctor. The man blinked and asked, how long has what been going on?
+
+      A teacher asked a boy, if you had five apples in one pocket and seven in the other, what would you have? The boy said, very large pockets.
+  - id: Y4SNV30TzBw
+    date: 2026-12-23
+    title: "The Night Train to Bergen (30 WPM)"
+    category: morsenovell
+    lang: en
+    wpm: 30
+    length: 3:50
+    text: |
+      The night train left oslo at eleven in a steady fall of dry snow. Inside car four, hannah sat by the window with a paper cup of hot tea and a small notebook. She had made this winter trip every year since her grandmother moved to the coast. Past the last suburbs, the tracks climbed into dark pine forests and wide white valleys. At two in the morning, the train slowed on the high plateau while a plow cleared drifts ahead. Passengers woke, checked their watches, and smiled at the quiet lamp light on the snow. An hour later the wheels rolled forward again. By dawn the fjords appeared below, calm and silver, and hannah stepped onto the platform ready for the holiday.
+  - id: c2eLgUW5wys
+    date: 2026-12-23
+    title: "The Night Train to Bergen"
+    category: morsenovell
+    lang: en
+    wpm: 25
+    length: 4:35
+    text: |
+      The night train left oslo at eleven in a steady fall of dry snow. Inside car four, hannah sat by the window with a paper cup of hot tea and a small notebook. She had made this winter trip every year since her grandmother moved to the coast. Past the last suburbs, the tracks climbed into dark pine forests and wide white valleys. At two in the morning, the train slowed on the high plateau while a plow cleared drifts ahead. Passengers woke, checked their watches, and smiled at the quiet lamp light on the snow. An hour later the wheels rolled forward again. By dawn the fjords appeared below, calm and silver, and hannah stepped onto the platform ready for the holiday.
+  - id: ZyscVRiWsGU
+    date: 2026-12-23
+    title: "Klockstapeln på kullen (svenska, 20 WPM)"
+    category: morsenovell
+    lang: sv
+    wpm: 20
+    length: 5:41
+    text: |
+      Uppe på kullen ovanför kyrkbyn står en gammal trästapel med två tunga malmklockor. Varje vinterkväll före jul går per uppför den branta stigen med en ficklampa i handen. Han skottar trappan, kontrollerar repen och lyssnar på vinden som susar genom de tjärade brädorna. När han drar i det grova repet svarar den stora klockan med en djup ton som bär långt ut över dalen. Nere vid gårdarna stannar folk på trapporna och lyssnar en stund i kylan. När klangen tonat ut låser per dörren, ser lyktorna glimma i byn och går långsamt hem genom den tysta snön.
   - id: B5C-LDIcObY
     date: 2026-12-22
     title: "Today's Jokes (27 WPM)"
