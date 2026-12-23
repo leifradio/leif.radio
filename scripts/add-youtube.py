@@ -14,7 +14,7 @@ import re
 import sys
 import urllib.error
 import urllib.request
-from datetime import date, datetime
+from datetime import date
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
@@ -57,6 +57,11 @@ def parse_args() -> argparse.Namespace:
         help="Spoken/written language of the video (sv or en). Inferred from the title if omitted.",
     )
     p.add_argument("--length", default=None, help="Duration as M:SS or MM:SS")
+    p.add_argument(
+        "--text-file",
+        default=None,
+        help="Optional path to a .txt file with the story or joke text.",
+    )
     return p.parse_args()
 
 
@@ -153,8 +158,102 @@ def infer_wpm(title: str) -> int | list[int] | None:
     return parse_wpm(match.group(1))
 
 
-def yaml_scalar(value: object) -> str:
+EN_ALWAYS_CAP = {
+    "i", "i'm", "i'll", "i've", "i'd",
+    "monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday",
+    "january", "february", "march", "april", "june", "july", "august",
+    "september", "october", "november", "december", "christmas",
+}
 
+
+def sentence_case_if_allcaps(text: str, lang: str | None = None) -> str:
+    """Convert ALL-CAPS Morse text to readable sentence case; leave mixed-case as is."""
+    letters = re.findall(r"[A-Za-zÅÄÖåäö]", text)
+    if not letters:
+        return text
+    lower_count = sum(1 for c in letters if c.islower())
+    if lower_count > len(letters) * 0.1:
+        return text
+
+    paragraphs = text.split("\n\n")
+    out_paras: list[str] = []
+    for para in paragraphs:
+        s = para.lower()
+        # Capitalize first letter of paragraph and after . ? !
+        s = re.sub(
+            r"(^|[.!?]\s+)([a-zåäö])",
+            lambda m: m.group(1) + m.group(2).upper(),
+            s,
+        )
+        if lang != "sv":
+            # Capitalize English I / days / months / Christmas
+            def cap_en(m: re.Match) -> str:
+                w = m.group(0)
+                lw = w.lower()
+                if lw in EN_ALWAYS_CAP:
+                    return lw[0].upper() + lw[1:]
+                return w
+
+            s = re.sub(r"\b[A-Za-z']+\b", cap_en, s)
+            s = re.sub(r"\b(in|by|of|every|last|next|this)\s+may\b", lambda m: f"{m.group(1)} May", s, flags=re.I)
+        out_paras.append(s)
+    return "\n\n".join(out_paras)
+
+
+def clean_story_text(raw: str, title: str | None = None, lang: str | None = None) -> str:
+    """Clean a Morse .txt file for human reading on the web.
+
+    - Strips a redundant leading title line (if it matches the video title).
+    - Converts standalone BT lines into paragraph breaks.
+    - Removes trailing AR/SK/KN prosigns.
+    - Converts ALL-CAPS Morse text to sentence case (preserves mixed-case text).
+    """
+    text = raw.replace("\r\n", "\n").replace("\r", "\n").strip()
+    if not text:
+        return ""
+
+    lines = [line.strip() for line in text.split("\n")]
+
+    # Strip redundant leading title line if present
+    if lines and title:
+        clean_title = re.sub(
+            r"\s*\((?:\d+\s*WPM|svenska,\s*\d+\s*WPM)\)\s*$",
+            "",
+            title,
+            flags=re.I,
+        ).strip()
+        first = lines[0]
+        if first and first.lower() == clean_title.lower():
+            lines = lines[1:]
+            while lines and not lines[0]:
+                lines = lines[1:]
+
+    # Build paragraphs: standalone BT lines or blank lines separate paragraphs;
+    # standalone AR/SK/KN lines are dropped.
+    paragraphs: list[str] = []
+    buf: list[str] = []
+    for line in lines:
+        if not line or re.fullmatch(r"<?BT>?", line, re.I):
+            if buf:
+                paragraphs.append(" ".join(buf))
+                buf = []
+            continue
+        if re.fullmatch(r"<?(?:AR|SK|KN)>?", line, re.I):
+            continue
+        buf.append(line)
+    if buf:
+        paragraphs.append(" ".join(buf))
+
+    # Strip trailing AR/SK/KN prosign if tacked onto the end of the last paragraph
+    if paragraphs:
+        paragraphs[-1] = re.sub(r"\s+<?(?:AR|SK|KN)>?\s*$", "", paragraphs[-1]).strip()
+        paragraphs = [p for p in paragraphs if p]
+
+    joined = "\n\n".join(paragraphs)
+    return sentence_case_if_allcaps(joined, lang=lang).strip()
+
+
+def yaml_scalar(value: object) -> str:
     if value is None:
         return ""
     if isinstance(value, bool):
@@ -166,10 +265,6 @@ def yaml_scalar(value: object) -> str:
     text = str(value)
     if text == "":
         return '""'
-    # Unquoted if plain enough (no leading specials, no colon+space, etc.)
-    if re.fullmatch(r"[A-Za-z0-9_./+-]+", text) and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", text):
-        # dates should stay unquoted actually; years-only too. Quote if unsure.
-        pass
     if re.fullmatch(r"[A-Za-z0-9_./+-]+", text) or re.fullmatch(r"\d{4}-\d{2}-\d{2}", text) or re.fullmatch(r"\d+:[0-5]\d", text):
         return text
     escaped = text.replace("\\", "\\\\").replace('"', '\\"')
@@ -205,7 +300,25 @@ def load_videos(path: Path) -> list[dict]:
     videos: list[dict] = []
     current: dict | None = None
     in_list = False
+    block_key: str | None = None
+    block_lines: list[str] = []
+
+    def finish_block() -> None:
+        nonlocal block_key, block_lines
+        if block_key is not None and current is not None:
+            while block_lines and block_lines[-1] == "":
+                block_lines.pop()
+            current[block_key] = "\n".join(block_lines)
+        block_key = None
+        block_lines = []
+
     for lineno, line in enumerate(text.splitlines(), 1):
+        if block_key is not None:
+            if line == "" or line.startswith("      "):
+                block_lines.append(line[6:] if line.startswith("      ") else "")
+                continue
+            finish_block()
+
         if not line.strip() or line.lstrip().startswith("#"):
             continue
         if re.fullmatch(r"videos:\s*", line):
@@ -217,13 +330,26 @@ def load_videos(path: Path) -> list[dict]:
         if m:
             if current:
                 videos.append(current)
-            current = {m.group(1): parse_yaml_value(m.group(2))}
+            key, val = m.group(1), m.group(2)
+            current = {}
+            if val in {"|", "|-", "|+"}:
+                block_key = key
+                block_lines = []
+            else:
+                current[key] = parse_yaml_value(val)
             continue
         m = re.match(r"^    (\w+):\s*(.*)$", line)
         if m and current is not None:
-            current[m.group(1)] = parse_yaml_value(m.group(2))
+            key, val = m.group(1), m.group(2)
+            if val in {"|", "|-", "|+"}:
+                block_key = key
+                block_lines = []
+            else:
+                current[key] = parse_yaml_value(val)
             continue
         die(f"{path} line {lineno}: could not parse {line!r}")
+
+    finish_block()
     if current:
         videos.append(current)
     return videos
@@ -234,12 +360,22 @@ HEADER = """# Videos on the @Leifradio YouTube channel (https://www.youtube.com/
 # newest first and groups by category: traning, morsenovell, ovrigt.
 #
 # Add or update an entry with:
-#   python3 scripts/add-youtube.py --id ID --date YYYY-MM-DD --title "..." --category morsenovell [--lang sv --wpm 25 --length 4:51]
+#   python3 scripts/add-youtube.py --id ID --date YYYY-MM-DD --title "..." --category morsenovell [--lang sv --wpm 25 --length 4:51 --text-file story.txt]
 # lang is sv or en; wpm is a number or a list such as [30, 35, 40, 50] when a
 # video steps through several speeds. Both can be inferred from the title.
 
 videos:
 """
+
+
+def dump_field(prefix: str, key: str, value: object) -> str:
+    if key == "text" or (isinstance(value, str) and "\n" in value):
+        lines = str(value).replace("\r\n", "\n").strip().split("\n")
+        out = [f"{prefix}{key}: |\n"]
+        for ln in lines:
+            out.append(f"      {ln}\n" if ln else "\n")
+        return "".join(out)
+    return f"{prefix}{key}: {yaml_scalar(value)}\n"
 
 
 def dump_videos(path: Path, videos: list[dict]) -> None:
@@ -248,7 +384,7 @@ def dump_videos(path: Path, videos: list[dict]) -> None:
         return (v.get("date") or "", v.get("title") or "", v.get("id") or "")
 
     videos = sorted(videos, key=sort_key, reverse=True)
-    order = ("id", "date", "title", "category", "lang", "wpm", "length")
+    order = ("id", "date", "title", "category", "lang", "wpm", "length", "text")
     chunks = [HEADER]
     for v in videos:
         first = True
@@ -256,20 +392,14 @@ def dump_videos(path: Path, videos: list[dict]) -> None:
             if key not in v or v[key] in (None, ""):
                 continue
             prefix = "  - " if first else "    "
-            chunks.append(f"{prefix}{key}: {yaml_scalar(v[key])}\n")
+            chunks.append(dump_field(prefix, key, v[key]))
             first = False
         extras = [k for k in v if k not in order and v[k] not in (None, "")]
         for key in extras:
             prefix = "  - " if first else "    "
-            chunks.append(f"{prefix}{key}: {yaml_scalar(v[key])}\n")
+            chunks.append(dump_field(prefix, key, v[key]))
             first = False
     path.write_text("".join(chunks), encoding="utf-8")
-
-
-def maybe_int(value: str) -> int | str:
-    if re.fullmatch(r"-?\d+", value):
-        return int(value)
-    return value
 
 
 def main() -> None:
@@ -295,6 +425,15 @@ def main() -> None:
     if length is None:
         length = (existing or {}).get("length") or None
 
+    text: str | None = None
+    if args.text_file:
+        tf = Path(args.text_file)
+        if not tf.is_file():
+            die(f"text file not found: {tf}")
+        text = clean_story_text(tf.read_text(encoding="utf-8"), title=title, lang=lang)
+    else:
+        text = (existing or {}).get("text") or None
+
     entry: dict = {
         "id": video_id,
         "date": day,
@@ -307,6 +446,8 @@ def main() -> None:
         entry["wpm"] = wpm
     if length is not None:
         entry["length"] = length
+    if text:
+        entry["text"] = text
 
     if existing:
         videos = [v for v in videos if v.get("id") != video_id]

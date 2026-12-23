@@ -3,7 +3,7 @@
 # newest first and groups by category: traning, morsenovell, ovrigt.
 #
 # Add or update an entry with:
-#   python3 scripts/add-youtube.py --id ID --date YYYY-MM-DD --title "..." --category morsenovell [--lang sv --wpm 25 --length 4:51]
+#   python3 scripts/add-youtube.py --id ID --date YYYY-MM-DD --title "..." --category morsenovell [--lang sv --wpm 25 --length 4:51 --text-file story.txt]
 # lang is sv or en; wpm is a number or a list such as [30, 35, 40, 50] when a
 # video steps through several speeds. Both can be inferred from the title.
 
@@ -15,6 +15,12 @@ videos:
     lang: en
     wpm: 27
     length: 3:10
+    text: |
+      A man called the waiter and said, please taste my soup. Is it too cold? Just taste it. Is it too salty? Just taste it. All right, said the waiter, where is the spoon? Aha, said the man.
+
+      A man saw a dog and asked its owner, does your dog bite? No, said the owner. The man petted the dog and it bit him. You said your dog does not bite. That is not my dog.
+
+      Why do scientists never trust atoms? Because they make up everything.
   - id: AqW-00bvcHI
     date: 2026-12-22
     title: "The Potter of Willow Creek (30 WPM)"
@@ -22,6 +28,8 @@ videos:
     lang: en
     wpm: 30
     length: 4:08
+    text: |
+      Every Tuesday morning, Arthur dug grey clay from the low bank behind his workshop at Willow Creek. He rinsed out small stones, wedged the clay on a pine table, and shaped simple pitchers and bowls on his foot wheel. Most neighbours came for sturdy soup mugs that kept their tea warm through long winter evenings. One crisp November day, a young chef from the coastal town stopped by and asked for twelve wide plates glazed in deep blue. Arthur spent two quiet weeks throwing, trimming, and firing the set in his wood kiln. He stacked dry birch logs each night to hold the heat steady until dawn. When the kiln cooled on Sunday morning, every plate came out smooth and bright, ready for its first winter supper.
   - id: qgDHLGTXI78
     date: 2026-12-22
     title: "The Potter of Willow Creek"
@@ -29,6 +37,8 @@ videos:
     lang: en
     wpm: 25
     length: 4:57
+    text: |
+      Every Tuesday morning, Arthur dug grey clay from the low bank behind his workshop at Willow Creek. He rinsed out small stones, wedged the clay on a pine table, and shaped simple pitchers and bowls on his foot wheel. Most neighbours came for sturdy soup mugs that kept their tea warm through long winter evenings. One crisp November day, a young chef from the coastal town stopped by and asked for twelve wide plates glazed in deep blue. Arthur spent two quiet weeks throwing, trimming, and firing the set in his wood kiln. He stacked dry birch logs each night to hold the heat steady until dawn. When the kiln cooled on Sunday morning, every plate came out smooth and bright, ready for its first winter supper.
   - id: kw7KUrvCAcg
     date: 2026-12-22
     title: "Lanthandeln vid korsningen (svenska, 20 WPM)"
@@ -36,6 +46,8 @@ videos:
     lang: sv
     wpm: 20
     length: 5:30
+    text: |
+      Vid den stora korsningen utanför byn ligger en liten röd lanthandel som har varit öppen sedan femtiotalet. Varje morgon klockan sju låser Karin upp dörren och tänder lampan över disken. I hyllorna står mjöl, kaffe, tändstickor och en burk med karameller för barnen. Strax efter åtta kommer de första kunderna in från kylan med snö på skorna. De handlar mjölk och bröd, men stannar gärna en stund vid kaffekannan för att prata om vädret och väglaget. För många i byn är affären inte bara en butik, utan den varma samlingspunkten mitt i vintern.
   - id: NIwb7FWnam8
     date: 2026-12-21
     title: "Vintersolståndet vid viken (svenska, 20 WPM)"
@@ -43,6 +55,8 @@ videos:
     lang: sv
     wpm: 20
     length: 5:54
+    text: |
+      Den tjugoförsta december vaknar hela byn i djupt vintermörker. Erik tar på sig den tjocka ulltröjan, fyller en termos med varmt kaffe och går ner mot viken. Isen ligger blank och tyst under en klar himmel full av stjärnor. Vid bryggan står redan grannen Anna med en lykta i handen. De sätter sig på träbänken, dricker kaffe och pratar lågmält om vintern som kommer. Vid niotiden färgas horisonten svagt rosa och gyllene över skogskanten. Solen stiger bara en liten bit över trädtopparna, men ljuset räcker för att värma deras ansikten. Från i dag vänder det äntligen mot ljusare dagar igen.
   - id: 4YR-oSLdPaM
     date: 2026-12-21
     title: "Today's Jokes (27 WPM)"
@@ -50,6 +64,14 @@ videos:
     lang: en
     wpm: 27
     length: 2:51
+    text: |
+      A visitor in New York asked a musician, how do I get to Carnegie Hall? The musician said, practice, practice, practice.
+
+      A man told his doctor, everyone ignores me. The doctor did not look up and called out, next please.
+
+      Why did the golfer bring two pairs of pants? In case he got a hole in one.
+
+      Why could the bicycle not stand up by itself? Because it was two tired.
   - id: VbPye8G9mqU
     date: 2026-12-21
     title: "The Sign Painter on River Road (30 WPM)"
@@ -57,6 +79,8 @@ videos:
     lang: en
     wpm: 30
     length: 4:03
+    text: |
+      Every spring, Clara mixed fresh paint in her small studio on River Road. She painted wooden signs for shops, boats, and country inns all across the valley. Her favourite work was gold leaf lettering on dark cedar boards. One cool Monday in October, an old harbour master brought in a weathered oak plank from the ferry landing. The letters had faded after thirty years of wind and rain. Clara sanded the surface by hand, sealed the grain with oil, and traced each curve with a fine sable brush. When she finished on Thursday evening, the new gold letters shone warmly in the lamp light. The next morning, the harbour master bolted the sign back above the pier, where travellers still read it from the water.
   - id: CZzI9SOE3Yg
     date: 2026-12-21
     title: "The Sign Painter on River Road"
@@ -64,6 +88,8 @@ videos:
     lang: en
     wpm: 25
     length: 4:52
+    text: |
+      Every spring, Clara mixed fresh paint in her small studio on River Road. She painted wooden signs for shops, boats, and country inns all across the valley. Her favourite work was gold leaf lettering on dark cedar boards. One cool Monday in October, an old harbour master brought in a weathered oak plank from the ferry landing. The letters had faded after thirty years of wind and rain. Clara sanded the surface by hand, sealed the grain with oil, and traced each curve with a fine sable brush. When she finished on Thursday evening, the new gold letters shone warmly in the lamp light. The next morning, the harbour master bolted the sign back above the pier, where travellers still read it from the water.
   - id: POfFSPWoeEY
     date: 2026-12-20
     title: "Today's Jokes (27 WPM)"
@@ -71,6 +97,14 @@ videos:
     lang: en
     wpm: 27
     length: 2:55
+    text: |
+      A man walked into a library and asked for fish and chips. Sir, said the librarian, this is a library. The man whispered, sorry, may I have fish and chips?
+
+      Why did the scarecrow win a prize? Because he was outstanding in his field.
+
+      A man told his friend, I lost my dog. Why not put an ad in the paper? Silly idea, my dog cannot read.
+
+      What has hands but cannot clap? A clock.
   - id: QuKtlIP4vrI
     date: 2026-12-20
     title: "The Bookbinder on Elm Street (30 WPM)"
@@ -78,6 +112,8 @@ videos:
     lang: en
     wpm: 30
     length: 4:18
+    text: |
+      For forty years, Arthur mended old books in a small shop on Elm Street. The air inside smelled of glue, paper, and warm leather. Every morning he opened the shutters, lit the brass lamp on his workbench, and sorted the volumes waiting for care. One rainy Tuesday, a young sailor brought in a faded logbook that had belonged to his grandfather. The spine was torn and several pages were loose. Arthur worked slowly for three days, drying each sheet, sewing the threads by hand, and pressing fresh linen along the cover. When the sailor returned on Friday, he held the book like treasure. He paid in silver coins and left a small brass compass on the counter as thanks. Arthur set the compass beside his lamp, where it still points north every morning.
   - id: E_WWjpCWcpU
     date: 2026-12-20
     title: "The Bookbinder on Elm Street"
@@ -85,6 +121,8 @@ videos:
     lang: en
     wpm: 25
     length: 5:10
+    text: |
+      For forty years, Arthur mended old books in a small shop on Elm Street. The air inside smelled of glue, paper, and warm leather. Every morning he opened the shutters, lit the brass lamp on his workbench, and sorted the volumes waiting for care. One rainy Tuesday, a young sailor brought in a faded logbook that had belonged to his grandfather. The spine was torn and several pages were loose. Arthur worked slowly for three days, drying each sheet, sewing the threads by hand, and pressing fresh linen along the cover. When the sailor returned on Friday, he held the book like treasure. He paid in silver coins and left a small brass compass on the counter as thanks. Arthur set the compass beside his lamp, where it still points north every morning.
   - id: iw4-mu67SoI
     date: 2026-12-20
     title: "Bageriet vid torget (svenska, 20 WPM)"
@@ -92,6 +130,8 @@ videos:
     lang: sv
     wpm: 20
     length: 5:21
+    text: |
+      Redan klockan fem på morgonen lyser fönstren i det lilla bageriet vid torget. Karin tänder ugnen och bär fram mjöl, smör och kardemumma. Utanför faller lätt snö över de tomma gatorna, men inne är det varmt och lugnt. När de första bullarna kommer ut sprider sig doften genom hela huset. Vid sjutiden öppnar hon dörren och hänger ut skylten. Snart kommer morgonpigga grannar in för att köpa färskt bröd och prata en stund vid disken. Karin skrattar och packar påsarna med vana händer, glad att få ge byn en god start på dagen.
   - id: HegKWGHveSQ
     date: 2026-12-19
     title: "Today's Jokes (27 WPM)"
@@ -99,6 +139,14 @@ videos:
     lang: en
     wpm: 27
     length: 3:32
+    text: |
+      A man looked for his key under a streetlight. Where did you drop it? Asked an officer. In the park, said the man. Then why look here? The light is better here.
+
+      Doctor, will I play the piano after this operation? Yes, of course. Wonderful, I never could before.
+
+      My dog has no nose, said a man. How does he smell? Asked his friend. Terrible.
+
+      Two hikers met a bear. One put on running shoes. You cannot outrun a bear, said his friend. I only have to outrun you.
   - id: iAMUvCmexWY
     date: 2026-12-19
     title: "The Brass Telescope (30 WPM)"
@@ -106,6 +154,8 @@ videos:
     lang: en
     wpm: 30
     length: 4:11
+    text: |
+      Every clear Saturday evening, Clara carried her old brass telescope out to the wooden porch. She had taught science for thirty years, and even in retirement she loved to share the night sky. At first only the baker from across the street stopped by to look at the moon. Soon children from nearby houses began to gather on the steps with wool hats and warm gloves. Clara adjusted the focus and let each visitor find the four bright moons of Jupiter or the pale rings of Saturn. Sometimes a quiet boy named Sam stayed late to sketch the craters in his notebook. Nobody ever hurried away. They talked softly in the cold air, drinking hot cocoa from paper cups, until clouds drifted over the rooftops and sent everyone home smiling.
   - id: VOE1StuHnDY
     date: 2026-12-19
     title: "The Brass Telescope"
@@ -113,6 +163,8 @@ videos:
     lang: en
     wpm: 25
     length: 5:01
+    text: |
+      Every clear Saturday evening, Clara carried her old brass telescope out to the wooden porch. She had taught science for thirty years, and even in retirement she loved to share the night sky. At first only the baker from across the street stopped by to look at the moon. Soon children from nearby houses began to gather on the steps with wool hats and warm gloves. Clara adjusted the focus and let each visitor find the four bright moons of Jupiter or the pale rings of Saturn. Sometimes a quiet boy named Sam stayed late to sketch the craters in his notebook. Nobody ever hurried away. They talked softly in the cold air, drinking hot cocoa from paper cups, until clouds drifted over the rooftops and sent everyone home smiling.
   - id: 9IK7FPOYKSE
     date: 2026-12-19
     title: "Skridskobanan på sjön (svenska, 20 WPM)"
@@ -120,6 +172,8 @@ videos:
     lang: sv
     wpm: 20
     length: 5:53
+    text: |
+      Varje vinter när isen på sjön blev tjock och säker tog Erik fram sin gamla snösläde. Redan vid gryningen skottade han en lång, bred bana runt den lilla holmen. Arbetet tog flera timmar, men han njöt av tystnaden och den friska morgonluften. På eftermiddagen kom byns barn och föräldrar med skridskor, varma vantar och termosar fulla med choklad. De åkte varv efter varv tills kinderna blev röda. Erik satt på en träbänk vid stranden, drack sitt kaffe och pratade med grannarna. När skymningen kom tände de små lyktor längs kanten, så att isen glimmade som ett silverband i vintermörkret.
   - id: c0Gliad8LKU
     date: 2026-12-18
     title: "Today's Jokes (27 WPM)"
@@ -127,6 +181,14 @@ videos:
     lang: en
     wpm: 27
     length: 2:56
+    text: |
+      A man told his doctor, it hurts when I lift my arm like this. The doctor said, then do not lift it like that.
+
+      A man asked the waiter, will my pancakes be long? No, sir, said the waiter, they will be round.
+
+      A traveler asked a farmer, does this road go to London? The farmer said, no, it stays right here.
+
+      A horse walked into a cafe. The owner looked up and asked, why the long face?
   - id: jdEbGZ37YGk
     date: 2026-12-18
     title: "The Cobbler on Oak Lane (30 WPM)"
@@ -134,6 +196,8 @@ videos:
     lang: en
     wpm: 30
     length: 4:18
+    text: |
+      For forty years, Arthur mended boots in a narrow shop on Oak Lane. His hands were stained with wax and polish, and the smell of leather greeted every visitor at the bell. Most people bought cheap shoes now and threw them away when the soles wore thin. One Friday in late autumn, a young runner pushed open the door holding a pair of torn work boots. They had belonged to her grandfather, who built stone walls in the valley. She asked if they could ever be worn again. Arthur turned them over, checked the stitching, and smiled. By Monday morning, with fresh leather soles and new brass eyelets, the boots were ready for another thirty years of rain.
   - id: OwJX-njd0m0
     date: 2026-12-18
     title: "The Cobbler on Oak Lane"
@@ -141,6 +205,8 @@ videos:
     lang: en
     wpm: 25
     length: 5:09
+    text: |
+      For forty years, Arthur mended boots in a narrow shop on Oak Lane. His hands were stained with wax and polish, and the smell of leather greeted every visitor at the bell. Most people bought cheap shoes now and threw them away when the soles wore thin. One Friday in late autumn, a young runner pushed open the door holding a pair of torn work boots. They had belonged to her grandfather, who built stone walls in the valley. She asked if they could ever be worn again. Arthur turned them over, checked the stitching, and smiled. By Monday morning, with fresh leather soles and new brass eyelets, the boots were ready for another thirty years of rain.
   - id: 2hXX1PlG4os
     date: 2026-12-18
     title: "Smeden vid bäcken (svenska, 20 WPM)"
@@ -148,6 +214,8 @@ videos:
     lang: sv
     wpm: 20
     length: 6:01
+    text: |
+      Längst ner vid bäcken stod en gammal smedja med röda väggar och tungt tak av skiffer. Där hade Bertil arbetat i femtio år, men nu hade ässjan varit släckt sedan länge. En lördag i december kom grannpojken Erik med en trasig kälke som hade tappat ett beslag av järn. Bertil tittade på skadan, gick in i verkstaden och tände kolen igen. Snart ljöd hammarslagen ut över dalen och gnistorna flög i vintermörkret. Erik höll i lampan och frågade om allt han såg. När beslaget svalnat skruvade de fast det tillsammans. Nästa dag susade kälken nerför backen, och Bertil stod vid fönstret med kaffekoppen och log.
   - id: 7H1FiqgbaGs
     date: 2026-12-17
     title: "Today's Jokes (27 WPM)"
@@ -155,6 +223,14 @@ videos:
     lang: en
     wpm: 27
     length: 2:57
+    text: |
+      Why did the chicken cross the road? To get to the other side.
+
+      Doctor, doctor, I think I am a dog. The doctor said, lie down on the couch. The man said, I cannot, I am not allowed on the furniture.
+
+      Waiter, there is a fly in my soup. Hush, sir, not so loud. Everybody will want one.
+
+      Doctor, doctor, I think I am invisible. The doctor looked around and said, who said that?
   - id: MNe9gS1i6UU
     date: 2026-12-17
     title: "The Weather Balloon (30 WPM)"
@@ -162,6 +238,8 @@ videos:
     lang: en
     wpm: 30
     length: 4:34
+    text: |
+      On a grey morning in January, Nils found a small white box tangled in the birches behind his farm. A torn orange balloon hung from it like a wilted flower. A label on the side asked the finder to return it to the weather service. Inside, a tiny circuit board still blinked a green light. Nils carried it to the kitchen and read the label to his daughter. The box had risen thirty kilometers into the sky, sending temperature and wind by radio, before the balloon burst. Elsa could not stop asking questions. How cold was it up there. Could it see the curve of the earth. They mailed it back with a letter. Three weeks later a reply arrived, with a map of the flight and an invitation to watch the next launch.
   - id: jYsZxnw0M4g
     date: 2026-12-17
     title: "The Weather Balloon"
@@ -169,6 +247,8 @@ videos:
     lang: en
     wpm: 25
     length: 5:29
+    text: |
+      On a grey morning in January, Nils found a small white box tangled in the birches behind his farm. A torn orange balloon hung from it like a wilted flower. A label on the side asked the finder to return it to the weather service. Inside, a tiny circuit board still blinked a green light. Nils carried it to the kitchen and read the label to his daughter. The box had risen thirty kilometers into the sky, sending temperature and wind by radio, before the balloon burst. Elsa could not stop asking questions. How cold was it up there. Could it see the curve of the earth. They mailed it back with a letter. Three weeks later a reply arrived, with a map of the flight and an invitation to watch the next launch.
   - id: GcAPHE7dtXk
     date: 2026-12-17
     title: "Postlådan vid grinden (svenska, 20 WPM)"
@@ -176,6 +256,8 @@ videos:
     lang: sv
     wpm: 20
     length: 5:49
+    text: |
+      Varje eftermiddag gick Gunnar ner till postlådan vid grinden. Oftast låg där bara räkningar och reklam, men han gick ändå. En dag i december låg ett tjockt kuvert där, med frimärken från Japan. Inne i köket satte han på kaffe och öppnade det försiktigt. Det var ett vykort från en radioamatör i Osaka, som han hade pratat med på kortvåg för fyrtio år sedan. Mannen skrev att han hade hittat Gunnars gamla kort i en låda på vinden och undrade om han fortfarande var igång. Sedan gick han upp till rummet under taket och torkade dammet av stationen. På kvällen skrev han ett svar.
   - id: BBGBmP5-B9o
     date: 2026-12-16
     title: "The Beekeeper in Winter (30 WPM)"
@@ -183,6 +265,8 @@ videos:
     lang: en
     wpm: 30
     length: 4:33
+    text: |
+      Every winter, when the hives stood quiet under the snow, Marta walked out to the orchard with a stethoscope. She pressed it against each wooden box and listened. A soft, steady hum meant the bees were alive, packed together around their queen, shivering to keep warm. Silence meant trouble. This year the cold came early, and the third hive made no sound at all. Marta lifted the lid and found a small cluster, weak but still moving. She slid a slab of sugar candy over the frames, wrapped the box in an old wool blanket, and closed it gently. Each morning she came back to listen. On the fifth day she heard it, faint as a distant radio. By May that hive gave her the best honey she had ever tasted.
   - id: cp8nD4o-5QU
     date: 2026-12-16
     title: "The Beekeeper in Winter"
@@ -190,6 +274,8 @@ videos:
     lang: en
     wpm: 25
     length: 5:27
+    text: |
+      Every winter, when the hives stood quiet under the snow, Marta walked out to the orchard with a stethoscope. She pressed it against each wooden box and listened. A soft, steady hum meant the bees were alive, packed together around their queen, shivering to keep warm. Silence meant trouble. This year the cold came early, and the third hive made no sound at all. Marta lifted the lid and found a small cluster, weak but still moving. She slid a slab of sugar candy over the frames, wrapped the box in an old wool blanket, and closed it gently. Each morning she came back to listen. On the fifth day she heard it, faint as a distant radio. By May that hive gave her the best honey she had ever tasted.
   - id: 4UbcKpsAVy4
     date: 2026-12-16
     title: "Pepparkakorna (svenska, 20 WPM)"
@@ -197,6 +283,8 @@ videos:
     lang: sv
     wpm: 20
     length: 6:09
+    text: |
+      Varje år i december bakade farmor pepparkakor med alla barnbarnen. Köket blev fullt av mjöl, deg och små händer. I år var det Malte som fick bestämma formerna. Han ville inte ha hjärtan eller grisar. Han ville ha en traktor, en älg och en radiomast. Farmor skrattade och hämtade en liten kniv. Tillsammans skar de ut formerna för hand. Masten blev lång och smal och bröts i två delar i ugnen. Malte blev ledsen, men farmor limmade ihop den med kristyr och satte en röd godisbit högst upp som lampa. På kvällen stod den i fönstret och lyste mot snön. Farfar sa att det var den finaste antenn han någonsin hade sett.
   - id: J6z8thlJFmQ
     date: 2026-12-15
     title: "The Last Boat in the Yard (30 WPM)"
@@ -204,6 +292,8 @@ videos:
     lang: en
     wpm: 30
     length: 4:07
+    text: |
+      In a small yard by the fjord, old Henrik had built wooden boats for fifty years. Now his hands shook, and he knew this would be his last one. Every day his granddaughter Lina came after school to hold the planks while he bent them over the steam box. She learned to read the grain of the oak, to drive the copper nails straight, and to fill the seams with tar and cotton. By spring the hull was finished. They painted it white with a blue stripe. On launch day the whole village came down to the water. Henrik handed Lina a small brush and a can of paint. She wrote the name on the bow. It was not his name. It said first boat.
   - id: JPM7UuMCZAc
     date: 2026-12-15
     title: "The Last Boat in the Yard"
@@ -211,6 +301,8 @@ videos:
     lang: en
     wpm: 25
     length: 4:56
+    text: |
+      In a small yard by the fjord, old Henrik had built wooden boats for fifty years. Now his hands shook, and he knew this would be his last one. Every day his granddaughter Lina came after school to hold the planks while he bent them over the steam box. She learned to read the grain of the oak, to drive the copper nails straight, and to fill the seams with tar and cotton. By spring the hull was finished. They painted it white with a blue stripe. On launch day the whole village came down to the water. Henrik handed Lina a small brush and a can of paint. She wrote the name on the bow. It was not his name. It said first boat.
   - id: JB17alWHWPk
     date: 2026-12-15
     title: "Julgranen (svenska, 20 WPM)"
@@ -218,6 +310,8 @@ videos:
     lang: sv
     wpm: 20
     length: 6:01
+    text: |
+      En vecka före jul gick pappa och hans två barn ut i skogen för att hämta en gran. I år var snön djup, och de fick gå med snöskor. Lilla Sara ville ha den största granen i hela skogen. Hennes bror Olle ville ha en liten och krokig, eftersom ingen annan skulle vilja ha den. De grälade hela vägen upp till berget. Där stannade pappa och hällde upp varm choklad ur termosen. Medan de drack såg de en räv smyga förbi i skymningen. När de gick hem bar de på två granar, en stor och en liten. Den lilla fick stå på farstubron med en enda röd kula, och Olle tyckte att den var vackrast av alla.
   - id: PVsNzbHQElM
     date: 2026-12-14
     title: "Tåget till Mora (svenska, 20 WPM)"
@@ -225,6 +319,8 @@ videos:
     lang: sv
     wpm: 20
     length: 6:15
+    text: |
+      Klockan sex en decembermorgon stod Elsa på perrongen i Borlänge. Hon skulle till Mora för att hälsa på sin syster, som hon inte hade träffat på tre år. Tåget var nästan tomt. Utanför fönstret gled mörka skogar och frusna sjöar förbi, och här och där lyste en ensam gård. I Leksand steg en gammal man på med en korg full av nybakade bullar. Han bjöd alla i vagnen, och snart pratade Elsa, konduktören och två studenter som om de var gamla vänner. När tåget rullade in i Mora hade solen precis gått upp över Siljan. På perrongen stod systern och vinkade. Mannen med korgen log och sade att han var hennes granne.
   - id: wxD-Yabo-tw
     date: 2026-12-14
     title: "The Ash in the Ice (30 WPM)"
@@ -232,6 +328,8 @@ videos:
     lang: en
     wpm: 30
     length: 4:16
+    text: |
+      Deep in the Antarctic winter, Maya worked alone in the cold lab at the research station. Her job was to cut long cylinders of ancient ice into thin slices. Each layer was one year of snow, pressed hard by time. She counted them under a bright lamp, like rings in a tree. One night she found a thin grey band, far down in the core. It was ash from a volcano that had erupted on the other side of the world, over seven hundred years ago. Somewhere, people had seen a red sky and wondered what it meant. Maya wrote the depth in her notebook. Then she stepped outside, looked up at the green aurora, and wondered who would one day find this winter in the ice.
   - id: wQadR5M5UkY
     date: 2026-12-14
     title: "The Ash in the Ice"
@@ -239,6 +337,8 @@ videos:
     lang: en
     wpm: 25
     length: 5:07
+    text: |
+      Deep in the Antarctic winter, Maya worked alone in the cold lab at the research station. Her job was to cut long cylinders of ancient ice into thin slices. Each layer was one year of snow, pressed hard by time. She counted them under a bright lamp, like rings in a tree. One night she found a thin grey band, far down in the core. It was ash from a volcano that had erupted on the other side of the world, over seven hundred years ago. Somewhere, people had seen a red sky and wondered what it meant. Maya wrote the depth in her notebook. Then she stepped outside, looked up at the green aurora, and wondered who would one day find this winter in the ice.
   - id: _ptuLBYi7Ik
     date: 2026-12-13
     title: "The Choir in the Empty Church (30 WPM)"
@@ -246,6 +346,8 @@ videos:
     lang: en
     wpm: 30
     length: 4:17
+    text: |
+      Every Thursday evening, the village choir met in the old stone church on the hill. Once there had been thirty singers, but now only Ruth and her brother Tom were left, with old Peter at the organ. They sang anyway, to rows of empty benches. One night in December a storm cut the power in the whole valley. The organ went silent, so Peter lit candles and Ruth started a song without music. Through the dark, people saw the warm light in the church windows. One by one they climbed the hill to get out of the cold. By midnight forty neighbors sat on the benches, singing along. The next Thursday, twelve of them came back with their own song books.
   - id: Xh5le5F37oY
     date: 2026-12-13
     title: "The Choir in the Empty Church"
@@ -253,6 +355,8 @@ videos:
     lang: en
     wpm: 25
     length: 5:08
+    text: |
+      Every Thursday evening, the village choir met in the old stone church on the hill. Once there had been thirty singers, but now only Ruth and her brother Tom were left, with old Peter at the organ. They sang anyway, to rows of empty benches. One night in December a storm cut the power in the whole valley. The organ went silent, so Peter lit candles and Ruth started a song without music. Through the dark, people saw the warm light in the church windows. One by one they climbed the hill to get out of the cold. By midnight forty neighbors sat on the benches, singing along. The next Thursday, twelve of them came back with their own song books.
   - id: 48xRTk3KcwQ
     date: 2026-12-13
     title: "Bastun vid älven (svenska, 20 WPM)"
@@ -260,6 +364,8 @@ videos:
     lang: sv
     wpm: 20
     length: 6:31
+    text: |
+      Nere vid älven stod en gammal bastu som ingen hade eldat i på tjugo år. Taket läckte och dörren hängde snett. En höst köpte Karin, en pensionerad snickare, gården bredvid. Varje morgon gick hon ner med verktyg och nya brädor. Grannarna skakade på huvudet och sade att det var slöseri med tid. I januari var bastun klar. Karin högg upp ett hål i isen och eldade hela eftermiddagen. På kvällen satte hon upp en lapp på anslagstavlan vid affären. Där stod det att bastun var varm varje lördag, och att alla var välkomna. Första lördagen kom två personer. I mars fick de stå i kö på bryggan, och någon hade byggt en bänk för dem som väntade.
   - id: i6u5G4VsyAA
     date: 2026-12-12
     title: "The Greenhouse in the Snow (30 WPM)"
@@ -267,6 +373,8 @@ videos:
     lang: en
     wpm: 30
     length: 4:06
+    text: |
+      When Anna bought the old farm, the glass house behind the barn was full of dead leaves and broken panes. The neighbors said nothing would grow there so far north. All autumn she replaced the glass, built a small wood stove and carried soil in a wheelbarrow. In December the snow reached the windows, but inside it was warm and green. She grew lettuce, herbs and one stubborn lemon tree. On the shortest day of the year she filled a basket and walked from house to house along the frozen road. At each door she left a bunch of fresh basil. In spring, the same neighbors came with tools and helped her build a second greenhouse.
   - id: eQg5kv3mGc0
     date: 2026-12-12
     title: "The Greenhouse in the Snow"
@@ -274,6 +382,8 @@ videos:
     lang: en
     wpm: 25
     length: 4:54
+    text: |
+      When Anna bought the old farm, the glass house behind the barn was full of dead leaves and broken panes. The neighbors said nothing would grow there so far north. All autumn she replaced the glass, built a small wood stove and carried soil in a wheelbarrow. In December the snow reached the windows, but inside it was warm and green. She grew lettuce, herbs and one stubborn lemon tree. On the shortest day of the year she filled a basket and walked from house to house along the frozen road. At each door she left a bunch of fresh basil. In spring, the same neighbors came with tools and helped her build a second greenhouse.
   - id: hC8ZQBr6iqQ
     date: 2026-12-12
     title: "Skridskobanan (svenska, 20 WPM)"
@@ -281,6 +391,8 @@ videos:
     lang: sv
     wpm: 20
     length: 6:12
+    text: |
+      Varje vinter när isen på sjön blev tjock nog gick gamle Bertil ut med sin snöskyffel. Han skottade en lång bana runt vassen, från bryggan till näset och tillbaka. Ingen hade bett honom om det, och han sade aldrig något om saken. Barnen i byn åkte där efter skolan, och på helgerna kom även deras föräldrar. En vinter blev Bertil sjuk och låg hemma i två veckor. Snön föll tjock, och banan försvann. När han äntligen kunde titta ut genom fönstret såg han tjugo människor med skyfflar på isen. De hade skottat hans bana, och vid bryggan stod en skylt. Där stod det Bertils bana, med stora röda bokstäver.
   - id: qNHhRfvnRcA
     date: 2026-12-11
     title: "The Crossword at the Corner Cafe (30 WPM)"
@@ -288,6 +400,8 @@ videos:
     lang: en
     wpm: 30
     length: 4:23
+    text: |
+      Every morning at seven, an old man named Harold sat by the window of the corner cafe with a newspaper and a pencil. He never finished the crossword. He always left one square empty, folded the paper and walked home. The young waitress, Nora, began to wonder why. The empty square was never a hard one. In spring she finally asked him. Harold smiled and said that his wife had solved the puzzles with him for fifty years, and she always wrote the last letter. Since she died, he could not do it. The next morning Nora brought his coffee, took the pencil from his hand and filled in the square. Harold laughed for the first time in months, and ordered a second cup.
   - id: PhFRsSCH7GA
     date: 2026-12-11
     title: "The Crossword at the Corner Cafe"
@@ -295,6 +409,8 @@ videos:
     lang: en
     wpm: 25
     length: 5:15
+    text: |
+      Every morning at seven, an old man named Harold sat by the window of the corner cafe with a newspaper and a pencil. He never finished the crossword. He always left one square empty, folded the paper and walked home. The young waitress, Nora, began to wonder why. The empty square was never a hard one. In spring she finally asked him. Harold smiled and said that his wife had solved the puzzles with him for fifty years, and she always wrote the last letter. Since she died, he could not do it. The next morning Nora brought his coffee, took the pencil from his hand and filled in the square. Harold laughed for the first time in months, and ordered a second cup.
   - id: CZoBskpPeoA
     date: 2026-12-11
     title: "Luciamorgonen (svenska, 20 WPM)"
@@ -302,6 +418,8 @@ videos:
     lang: sv
     wpm: 20
     length: 5:58
+    text: |
+      I byn vid sjön hade det aldrig funnits något luciatåg, för det bodde för få barn där. Men det året flyttade en familj in i det gamla skolhuset med dottern Maja, nio år. Hon frågade grannarna om de ville sjunga med. Alla sade nej. Maja gav inte upp. Hon lånade ett vitt lakan, köpte ljus och övade varje kväll. På morgonen den trettonde december gick hon ensam ut i mörkret med en krans på huvudet. Vid första huset stod bonden Olle i dörren och började sjunga. Vid nästa hus kom hans syster ut. När tåget nådde affären var de elva, och ingen av dem hade sjungit så högt på många år.
   - id: pxZzVbZcoCE
     date: 2026-12-10
     title: "The Keeper of the Canal Lock (30 WPM)"
@@ -309,6 +427,8 @@ videos:
     lang: en
     wpm: 30
     length: 4:06
+    text: |
+      For forty years, Martin opened and closed the old lock on the canal below the mill. Each boat that passed was written in his green book, with the name, the time and the weather. Most were barges with timber, but in summer came families in small wooden boats, and once a man rowing alone to the sea. When Martin retired, the county put in an automatic gate with a button and a camera. On his last day he left the green book on the bench by the water. A year later he walked back to see the new gate. The book was still there, wrapped in plastic, and half the empty pages were filled with names, times and weather, in many different hands.
   - id: Y5uizBFtzMg
     date: 2026-12-10
     title: "The Keeper of the Canal Lock"
@@ -316,6 +436,8 @@ videos:
     lang: en
     wpm: 25
     length: 4:55
+    text: |
+      For forty years, Martin opened and closed the old lock on the canal below the mill. Each boat that passed was written in his green book, with the name, the time and the weather. Most were barges with timber, but in summer came families in small wooden boats, and once a man rowing alone to the sea. When Martin retired, the county put in an automatic gate with a button and a camera. On his last day he left the green book on the bench by the water. A year later he walked back to see the new gate. The book was still there, wrapped in plastic, and half the empty pages were filled with names, times and weather, in many different hands.
   - id: uK2tCnHnZnY
     date: 2026-12-10
     title: "Biblioteksbussen (svenska, 20 WPM)"
@@ -323,6 +445,8 @@ videos:
     lang: sv
     wpm: 20
     length: 5:55
+    text: |
+      Varje tisdag körde Karin den gula biblioteksbussen genom byarna längs älven. Hon stannade vid affären, vid skolan och vid en ensam gård där gamla Elsa väntade vid brevlådan. Elsa lånade alltid tre böcker, och hon lämnade alltid tillbaka dem med en liten lapp om vad hon tyckte. En tisdag i november stod ingen vid brevlådan. Karin gick upp till huset och fann Elsa på köksgolvet med en bruten höft. Hon ringde ambulansen och satt kvar tills den kom. I tre månader körde Karin sedan en extra sväng till sjukhuset. När Elsa kom hem i mars stod det en ny bänk vid brevlådan, byggd av grannarna.
   - id: b4PtVq8LFcM
     date: 2026-12-09
     title: "The Baker on Harbor Street (30 WPM)"
@@ -330,6 +454,8 @@ videos:
     lang: en
     wpm: 30
     length: 4:48
+    text: |
+      Every night at three, old Signe unlocked her small bakery on Harbor Street and lit the big stone oven. While the town slept, she mixed flour, water and salt, and shaped round loaves by hand. The fishermen came first, at five, with cold fingers and empty stomachs. Then came the nurses from the night shift, and last the children on their way to school. One winter Signe fell on the ice and broke her wrist. The doctor told her to rest for six weeks. On the first morning she woke at three out of habit and smelled bread. She walked down to the shop in her coat. Inside, three fishermen and a nurse stood around the oven, covered in flour. The loaves were crooked and a little burnt. Signe sat down on a sack and told them what to do next.
   - id: 8q0zoGCU8ac
     date: 2026-12-09
     title: "The Baker on Harbor Street"
@@ -337,6 +463,8 @@ videos:
     lang: en
     wpm: 25
     length: 5:46
+    text: |
+      Every night at three, old Signe unlocked her small bakery on Harbor Street and lit the big stone oven. While the town slept, she mixed flour, water and salt, and shaped round loaves by hand. The fishermen came first, at five, with cold fingers and empty stomachs. Then came the nurses from the night shift, and last the children on their way to school. One winter Signe fell on the ice and broke her wrist. The doctor told her to rest for six weeks. On the first morning she woke at three out of habit and smelled bread. She walked down to the shop in her coat. Inside, three fishermen and a nurse stood around the oven, covered in flour. The loaves were crooked and a little burnt. Signe sat down on a sack and told them what to do next.
   - id: jcjkXNbUDaU
     date: 2026-12-09
     title: "Stationen i skogen (svenska, 20 WPM)"
@@ -344,6 +472,8 @@ videos:
     lang: sv
     wpm: 20
     length: 5:29
+    text: |
+      Vid en liten station mitt i skogen arbetade Anders i trettio år. Tågen stannade bara två gånger om dagen, och oftast steg ingen av. En kväll i februari kom en snöstorm som stoppade alla tåg. I väntsalen satt en mamma med två små barn och en gammal man med en fiol. Anders eldade i kaminen, kokade kaffe och hämtade filtar. Den gamle mannen spelade valser, och barnen dansade på det kalla golvet. Vid midnatt somnade alla på bänkarna. På morgonen kom plogtåget. Innan de steg på, skrev barnen sina namn i imman på fönstret. Anders tvättade aldrig bort dem.
   - id: 2mu4MMUAK4s
     date: 2026-12-08
     title: "The Bicycle on the Barn Wall (30 WPM)"
@@ -351,6 +481,8 @@ videos:
     lang: en
     wpm: 30
     length: 4:16
+    text: |
+      When Tomas moved to his grandmothers farm, he found a rusty bicycle hanging on the barn wall. The tires were flat, the chain was brown, and the bell would not ring. His grandmother said it had been hers when she was twelve, and that she had ridden it to school in rain and snow. All autumn Tomas worked on it after supper. He cleaned the chain with oil, patched the tubes, and painted the frame dark blue. The bell took longest. One cold morning in November he rolled the bicycle out into the yard and rang the bell twice. His grandmother came to the door in her apron. She laughed, took the handlebars, and rode one slow circle around the apple tree.
   - id: hE7yhgFQPow
     date: 2026-12-08
     title: "The Bicycle on the Barn Wall"
@@ -358,6 +490,8 @@ videos:
     lang: en
     wpm: 25
     length: 5:07
+    text: |
+      When Tomas moved to his grandmothers farm, he found a rusty bicycle hanging on the barn wall. The tires were flat, the chain was brown, and the bell would not ring. His grandmother said it had been hers when she was twelve, and that she had ridden it to school in rain and snow. All autumn Tomas worked on it after supper. He cleaned the chain with oil, patched the tubes, and painted the frame dark blue. The bell took longest. One cold morning in November he rolled the bicycle out into the yard and rang the bell twice. His grandmother came to the door in her apron. She laughed, took the handlebars, and rode one slow circle around the apple tree.
   - id: Qcg4eyfW5EQ
     date: 2026-12-08
     title: "Morfars radio (svenska, 20 WPM)"
@@ -365,6 +499,8 @@ videos:
     lang: sv
     wpm: 20
     length: 6:17
+    text: |
+      På vinden hos morfar stod en gammal radio med bruna rattar och en nyckel av mässing. Morfar hade varit telegrafist på ett fraktfartyg, men han pratade sällan om det. Ett jullov frågade Karin vad nyckeln var till. Morfar satte sig vid bordet, knackade försiktigt och sade att varje bokstav har sin egen melodi. Karin skrev upp tecknen i ett rutigt häfte och övade varje kväll. Först kunde hon bara E och T, sedan hela sitt namn. På nyårsafton blinkade hon ett kort meddelande med en ficklampa från gården, in genom köksfönstret. Morfar läste det långsamt och skrattade högt. Det stod gott nytt år, morfar. Tack för nyckeln.
   - id: C7kUxtYnOQ8
     date: 2026-12-07
     title: "The Red Sail (30 WPM)"
@@ -372,6 +508,8 @@ videos:
     lang: en
     wpm: 30
     length: 4:20
+    text: |
+      On a windy island, a girl named Linnea helped her father make sails for the fishing boats. He was slow now, and his hands shook, so she did most of the sewing. One spring an old fisherman asked for a new sail, but he had no money. Linnea found a roll of red cloth in the attic and worked for three nights by lamplight. The sail was not perfect, and one seam ran a little crooked. Still, the fisherman smiled like a boy when he saw it. All summer the red sail was the first thing people saw when the boats came home. Soon other fishermen wanted red sails too. Today the whole harbor is full of them, and every one has a small crooked seam, sewn on purpose.
   - id: utgMaHZF2bc
     date: 2026-12-07
     title: "The Red Sail"
@@ -379,6 +517,8 @@ videos:
     lang: en
     wpm: 25
     length: 5:11
+    text: |
+      On a windy island, a girl named Linnea helped her father make sails for the fishing boats. He was slow now, and his hands shook, so she did most of the sewing. One spring an old fisherman asked for a new sail, but he had no money. Linnea found a roll of red cloth in the attic and worked for three nights by lamplight. The sail was not perfect, and one seam ran a little crooked. Still, the fisherman smiled like a boy when he saw it. All summer the red sail was the first thing people saw when the boats came home. Soon other fishermen wanted red sails too. Today the whole harbor is full of them, and every one has a small crooked seam, sewn on purpose.
   - id: yngRX4JtnqE
     date: 2026-12-07
     title: "Fågelbordet (svenska, 20 WPM)"
@@ -386,6 +526,8 @@ videos:
     lang: sv
     wpm: 20
     length: 6:13
+    text: |
+      Utanför köksfönstret hade gamla Märta ett fågelbord som hennes man en gång hade snickrat. Varje morgon i december lade hon ut solrosfrön och en bit talg. Talgoxar, domherrar och en ensam nötväcka kom på besök. En vinter blev Märta sjuk och fick ligga på sjukhuset i två veckor. Hon tänkte mest på fåglarna. När hon kom hem var hon säker på att bordet stod tomt. Men det var fullt av fåglar. I snön såg hon små fotspår från grannhuset. Pojken som bodde där hade gått över varje morgon med en påse frön. Märta bakade en sockerkaka och knackade på hos honom. Sedan dess matar de fåglarna tillsammans.
   - id: 1Q0CEMBqVA0
     date: 2026-12-06
     title: "The Logbook in the Mountain Hut (30 WPM)"
@@ -393,6 +535,8 @@ videos:
     lang: en
     wpm: 30
     length: 4:21
+    text: |
+      Late in October, a young hiker named Petra reached a small stone hut high above the tree line. A storm was coming, so she lit the stove and waited. On the table lay a thick logbook. Every visitor for sixty years had written a few lines in it. She read about lost gloves, wild reindeer, a marriage proposal and a broken leg. One name came back again and again, a man called Einar who carried firewood up every summer. His last entry was from 1998. It said, the wood is stacked. Whoever comes next, keep the hut warm. Petra looked at the empty wood box. The next summer she came back with a heavy pack, filled the box, and wrote her own line below his.
   - id: l41MOR6NaaY
     date: 2026-12-06
     title: "The Logbook in the Mountain Hut"
@@ -400,6 +544,8 @@ videos:
     lang: en
     wpm: 25
     length: 5:13
+    text: |
+      Late in October, a young hiker named Petra reached a small stone hut high above the tree line. A storm was coming, so she lit the stove and waited. On the table lay a thick logbook. Every visitor for sixty years had written a few lines in it. She read about lost gloves, wild reindeer, a marriage proposal and a broken leg. One name came back again and again, a man called Einar who carried firewood up every summer. His last entry was from 1998. It said, the wood is stacked. Whoever comes next, keep the hut warm. Petra looked at the empty wood box. The next summer she came back with a heavy pack, filled the box, and wrote her own line below his.
   - id: H1cRaLm4LT4
     date: 2026-12-06
     title: "Spåret genom skogen (svenska, 20 WPM)"
@@ -407,6 +553,8 @@ videos:
     lang: sv
     wpm: 20
     length: 6:19
+    text: |
+      Varje morgon i januari gick gamle Erik ut i skogen med sina träskidor. Han drog ett smalt spår från byn, förbi tjärnen och upp mot fäboden. Ingen visste varför han gjorde det, för han åkte alltid ensam. En dag kom en flicka från granngården efter honom i spåret. Hon hade nya skidor och föll ofta, men hon gav inte upp. Erik väntade vid varje backe och visade hur man stakar. Snart åkte hon fortare än han. När Erik blev för gammal för skogen stod han vid fönstret och tittade ut. Tidigt en morgon såg han ett nytt spår längs tjärnen. Det var flickan, som nu drog spåret åt alla i byn. Erik log och satte på kaffe.
   - id: iQV-rE6dbHY
     date: 2026-12-05
     title: "The Orchard in December (30 WPM)"
@@ -414,6 +562,8 @@ videos:
     lang: en
     wpm: 30
     length: 4:21
+    text: |
+      In a small village by the river, old Agnes kept an apple orchard that nobody else wanted. Every December, when the snow lay deep, she walked between the bare trees with a ladder and a sharp knife. Children laughed and asked why she worked when nothing could grow. Agnes only smiled and cut small twigs from her oldest tree, wrapped them in cloth, and stored them in the cold cellar. In spring she joined each twig to a young tree, binding it with wax and string. Years later the children were grown, and their own children ate sweet red apples from that orchard. They asked who had planted such fine trees. Somebody remembered Agnes, the woman who worked in winter.
   - id: ZEtz6TsfO-8
     date: 2026-12-05
     title: "The Orchard in December"
@@ -421,6 +571,8 @@ videos:
     lang: en
     wpm: 25
     length: 5:13
+    text: |
+      In a small village by the river, old Agnes kept an apple orchard that nobody else wanted. Every December, when the snow lay deep, she walked between the bare trees with a ladder and a sharp knife. Children laughed and asked why she worked when nothing could grow. Agnes only smiled and cut small twigs from her oldest tree, wrapped them in cloth, and stored them in the cold cellar. In spring she joined each twig to a young tree, binding it with wax and string. Years later the children were grown, and their own children ate sweet red apples from that orchard. They asked who had planted such fine trees. Somebody remembered Agnes, the woman who worked in winter.
   - id: NB2zrGZgQK8
     date: 2026-12-05
     title: "Lyktan vid vägen (svenska, 20 WPM)"
@@ -428,6 +580,8 @@ videos:
     lang: sv
     wpm: 20
     length: 6:38
+    text: |
+      Mellan två byar i Dalarna stod en gammal lykta som nästan ingen längre lade märke till. En kväll i december gick en ung man hem genom snön, med tunn jacka och frusna händer. Vinden tog i, och vägen försvann i snöyra. Då såg han ett svagt sken framför sig. Vid lyktan stod en äldre kvinna och fyllde olja i glaskupan. Hon sade att hon tände lyktan varje kväll när snön föll, så att ingen skulle gå vilse mellan byarna. Mannen hjälpte henne att tända veken, och ljuset blev starkt och varmt i mörkret. Många år senare, när han själv var äldre, stannade han vid samma väg i snöväder och tände lyktan igen. Nu förstod han varför den alltid hade brunnit.
   - id: 1fgfEIHfdhk
     date: 2026-12-04
     title: "The Bus Driver Who Sang"
@@ -435,6 +589,8 @@ videos:
     lang: en
     wpm: 25
     length: 5:12
+    text: |
+      Every morning at six, Marta drove the number 12 bus through the sleeping town. The passengers were always the same. A nurse going home, two students, an old man with a newspaper and a baker who smelled of cinnamon. Nobody spoke. One dark December day the heater broke and everyone sat shivering in silence. Marta had sung in a choir as a girl, so she started to hum an old winter song. At the next stop she sang the first verse out loud. The old man lowered his newspaper. The baker laughed and joined in. By the bridge the students knew the chorus, and the nurse sang harmony. The heater was fixed a week later, but the singing never stopped. Now the number 12 is the most crowded bus in town, and people wait in the cold just to ride it, even when they have nowhere to go.
   - id: zqU_pSQXebI
     date: 2026-12-03
     title: "The Woodcarver and the Winter Wolf"
@@ -442,6 +598,8 @@ videos:
     lang: en
     wpm: 25
     length: 5:23
+    text: |
+      In a small village north of the river lived an old woodcarver named Arvid. Every winter he carved toys for the children. One cold night he heard scratching at his door. Outside stood a thin grey wolf with a wounded paw. The villagers feared wolves, but Arvid saw only a tired animal. He cleaned the paw, wrapped it in linen and gave the wolf a bowl of soup. The wolf slept by the stove while Arvid worked. For nine days it stayed, watching his knife move through the birch wood. On the tenth morning the door was open and the wolf was gone. That spring, when a storm knocked down the bridge, a child was lost in the forest. At dusk a grey wolf led her safely back to Arvids door, then vanished. Arvid carved one more toy that year, a small wooden wolf, and he never sold it.
   - id: GJ8L36r3vC4
     date: 2026-12-02
     title: "The Taxi Driver and the Snowstorm"
@@ -449,6 +607,8 @@ videos:
     lang: en
     wpm: 25
     length: 5:10
+    text: |
+      At midnight on Christmas eve, old Bengt was the only taxi driver still working in the small town. The snow fell so hard that he could barely see the road. Near the railway station a young woman waved at him. She carried a suitcase and a small box wrapped in gold paper. Her train had been cancelled, and her father lived sixty kilometers away in a village by the lake. Bengt smiled and turned off the meter. They drove slowly through white forests, talking about music, fishing and old winters. Twice they stopped to dig the car out. At three in the morning they saw a warm light in a kitchen window. Her father ran out in his slippers. Inside, the table was set for three. Bengt stayed for coffee and cake, and drove home at dawn, happier than he had been in years.
   - id: 6VsFVCUtvGQ
     date: 2026-12-01
     title: "The Girl Who Counted Stars"
@@ -456,6 +616,8 @@ videos:
     lang: en
     wpm: 25
     length: 5:15
+    text: |
+      Every clear night, nine year old Astrid climbed the hill behind her grandmothers farm with a notebook and a small red torch. She wanted to count every star in the sky. Her brother laughed and said it was impossible. Her teacher said there were billions. Astrid did not care. She drew the sky in small squares and counted one square each night, slowly and carefully. In February she noticed a faint new light near the constellation of Orion. It had not been there in any of her drawings. Her grandmother drove her to the observatory in town, and the astronomers looked at her notebook for a long time. The light was a comet that nobody had seen before. Today it carries her name. Astrid still climbs the hill. She has counted four thousand stars so far, and she is in no hurry.
   - id: kZtHfvaAprs
     date: 2026-11-30
     title: "The Candlemaker and the Blackout"
@@ -463,6 +625,8 @@ videos:
     lang: en
     wpm: 25
     length: 4:48
+    text: |
+      Old Tomas made candles in a small shop at the end of Elm Street. For years nobody bought them. People had lamps and screens and bright white bulbs. His nephew told him to close the shop and retire. Tomas only smiled and kept dipping wicks into warm wax, one hundred every day. Then in January a storm broke the power lines across the valley. The town went dark for five nights. The cold came into every house, and the phones died one by one. On the first evening a line of neighbors stood outside his door. Tomas gave every family a box of candles and refused any money. He worked all night to make more, by the glow of his own flames. When the lights came back, the shop was never empty again.
   - id: TKIUxUmmapE
     date: 2026-11-29
     title: "The Bridge at Millers Crossing"
@@ -470,6 +634,8 @@ videos:
     lang: en
     wpm: 25
     length: 4:32
+    text: |
+      Every spring, the river at Millers Crossing rose and washed away the wooden bridge. The farmers on the east side had to wait weeks to sell their eggs in town. A young carpenter named Anna decided to fix this for good. She studied the water all winter, marking the ice with red flags. She learned where the current was strong and where the rock was solid. In March she built a bridge of stone and oak, with a high arch and thick pillars. The old men shook their heads and said the river always wins. In April the flood came, loud and brown and angry. The whole village watched from the hill. At dawn the bridge still stood, and the first cart of eggs rolled across to town.
   - id: 4SPtM8D5WRQ
     date: 2026-11-28
     title: "The Night Guard at the Museum"
@@ -477,6 +643,8 @@ videos:
     lang: en
     wpm: 25
     length: 4:44
+    text: |
+      For twenty years, old Henrik guarded the city museum at night. He walked the same long halls with a small torch and a flask of coffee. His favorite room held a painting of a red boat on a calm blue lake. Every night he stopped and said good evening to the fisherman in the boat. One winter night, he noticed something strange. The boat had moved. It was closer to the shore than before. He rubbed his eyes and called the curator at dawn. She laughed at first, then she looked closely with a lamp. Under the old paint was a second boat, hidden for two hundred years. The cold dry air had made the top layer thin. The museum held a grand show, and Henrik stood by the painting, proud as a captain.
   - id: FzQrFmVPl0k
     date: 2026-11-27
     title: "The Piano Tuner of the Mountain Village"
@@ -484,6 +652,8 @@ videos:
     lang: en
     wpm: 25
     length: 5:01
+    text: |
+      Once a year, in the first week of winter, a piano tuner named Karl walked up the steep road to a small mountain village. There was only one piano in the whole village, and it stood in the corner of the old school. Nobody knew how to play it, but every year the teacher paid Karl to make it sing again. This year a young girl sat quietly beside him and watched his hands for three hours. When he was done, she asked if she could try. She played a simple song, slowly, with only one finger, but every note was true. Karl left his old tuning hammer on the piano when he walked home. The next winter, he heard the music from far down the road, and he knew that the village no longer needed him. He smiled and kept walking up the hill anyway.
   - id: Le7Ot48jmeI
     date: 2026-11-26
     title: "The Last Tram of the Night"
@@ -491,6 +661,8 @@ videos:
     lang: en
     wpm: 25
     length: 4:48
+    text: |
+      Every night at midnight, Anna drove the last tram through the sleeping city. Most nights the carriage was empty, except for an old man in a grey hat who always sat in the front seat and never said a word. He rode to the end of the line, nodded politely, and walked away into the dark. After one year, Anna finally asked him where he was going. He smiled and said that he had driven this same tram for forty years, and he only wanted to make sure it was in good hands. The next night he did not come. On the front seat lay his grey hat and a small brass bell. Anna hung the bell above her window, and she rings it once at every stop, just for him. Some nights, she is sure she hears a second bell answer from far away.
   - id: 4D8qHuynQBU
     date: 2026-11-25
     title: "The Watchman of the Salt Mine"
@@ -498,6 +670,8 @@ videos:
     lang: en
     wpm: 25
     length: 5:10
+    text: |
+      Deep below the village, in a mine that had closed fifty years ago, an old watchman named Tomas still walked the tunnels every night with a lantern. Nobody paid him anymore, and nobody remembered why he stayed. The white walls glittered like frost, and his footsteps echoed for miles. One winter evening a storm cut the power in the village, and a school bus slid off the road near the old entrance. The children were cold and frightened. Tomas led them down into the mine, where the air stayed mild all year. He lit candles along the salt walls, and the whole cave shone like a cathedral. He told them stories about the miners until morning. When the rescuers arrived, they found twenty children asleep, and one old man smiling, finally knowing why he had waited.
   - id: GHOG8HzHjTA
     date: 2026-11-24
     title: "The Ice Fisherman"
@@ -505,6 +679,8 @@ videos:
     lang: en
     wpm: 25
     length: 4:49
+    text: |
+      Every January, old Arvid walked out onto the frozen lake before sunrise, dragging a wooden sled with a drill, a stool and a thermos of coffee. He drilled the same hole in the same place, four hundred steps from the boathouse, and waited. The young men from town came with sonar and heated tents, and they laughed at him. By noon their buckets were full of perch, and his was empty. One afternoon a boy asked why he never moved. Arvid pointed at the sky, where a pale green light was beginning to dance above the pines. My wife and I sat here for forty winters, he said. I do not come for the fish. The boy sat down beside him on the ice, and together they watched the northern lights until the stars came out.
   - id: wPHIq01wUqM
     date: 2026-11-23
     title: "The Trumpet in the Attic"
@@ -512,6 +688,8 @@ videos:
     lang: en
     wpm: 25
     length: 4:40
+    text: |
+      When her grandfather died, nine year old Maja found a dented brass trumpet in his attic. Nobody in the family knew he had ever played. Each day after school she climbed the narrow stairs and blew into it, but only a sad, flat honk came out. Her mother asked her to stop, and the neighbor closed his windows. Maja kept trying. In the trumpet case she found an old photo of a young man on a stage in 1958, smiling under bright lights. On the back he had written, practice ten minutes, every day, no excuses. So she did. By spring the honk had become a note, and the note had become a song. On midsummer eve she played it on the porch, and the neighbor opened all his windows.
   - id: N5UN9y5TnyE
     date: 2026-11-22
     title: "The Blind Sled Dog"
@@ -519,6 +697,8 @@ videos:
     lang: en
     wpm: 25
     length: 5:08
+    text: |
+      In a small village near the Arctic circle, an old musher named Astrid kept eleven dogs. The oldest, a grey husky called Balder, had slowly lost his sight. The young men at the store said she should leave him home, but Astrid still hitched him beside the lead dog every morning. One February afternoon a whiteout rolled down from the mountains. Snow filled the air so thickly that Astrid could not see her own mittens. The young dogs stopped and whined, turning in circles. Only Balder kept pulling, nose low, ears forward, following the smell of wood smoke and the sound of the river under the ice. Two hours later the sled stopped at her own gate. That night Balder slept by the stove, and nobody at the store ever mentioned leaving him home again.
   - id: ewAUGsq1osI
     date: 2026-11-21
     title: "The Lighthouse Cat"
@@ -526,6 +706,8 @@ videos:
     lang: en
     wpm: 25
     length: 4:39
+    text: |
+      Every autumn the keeper of the old lighthouse rowed to the mainland for oil, flour and news. One grey morning he returned with something else, a thin black cat he found shivering under a fish crate on the pier. He named her soot. She slept on the warm brass rail beside the lamp and watched the beam turn across the dark water. In December a storm cut the telegraph line and the keeper fell ill with fever. On the third night soot screamed and scratched at his door until he climbed the stairs. The lamp had gone out. He lit it again just as a small ferry came out of the snow, only a hundred meters from the rocks. In spring the ferry captain brought a basket of fresh fish, and soot ate like a queen.
   - id: 8zqI9CZQ9qw
     date: 2026-11-20
     title: "The Rooftop Garden"
@@ -533,6 +715,8 @@ videos:
     lang: en
     wpm: 25
     length: 4:48
+    text: |
+      On the roof of an old apartment block, a widow named Ingrid kept six wooden boxes of soil. Nobody in the building knew why she carried water up nine flights of stairs every evening. In May she planted beans, carrots and sunflowers. The boy from apartment twelve, who was lonely after his family moved to the city, followed her one night and asked if he could help. She gave him a small can and the sunflowers to look after. By July the flowers were taller than the boy, and neighbors began to come up with chairs to watch the sunset. In autumn Ingrid handed him a jar of seeds. Next year, she said, the garden is yours. He planted twelve boxes, and he always saved the best chair for Ingrid.
   - id: DdQ6KymlNU0
     date: 2026-11-19
     title: "The Postman of the Last Island"
@@ -540,6 +724,8 @@ videos:
     lang: en
     wpm: 25
     length: 5:54
+    text: |
+      Every Tuesday Olaf rowed his small boat to the last island with a bag of letters. Only one person lived there, a retired sea captain named Brita, and she never got any mail. Still Olaf came, rain or snow, because the rules said every house must be visited. Brita would meet him on the rocks with hot coffee and ask the same question. Anything for me today. Nothing, he would say, and they would laugh. One November the office decided the route was too costly and closed it. On his last trip Olaf brought a single envelope. Inside was a letter he had written himself, full of stories from the mainland. Brita read it twice. The next spring a letter arrived at his door, and they wrote to each other for twenty years.
   - id: OWLAFU1Z0I0
     date: 2026-11-19
     title: "Sifferträning 1–9, fem i rad – 30/35/40/50 WPM"
@@ -560,6 +746,8 @@ videos:
     lang: en
     wpm: 25
     length: 4:40
+    text: |
+      Unit seven was built to weld steel beams, but the factory closed one winter and nobody came to switch him off. He wandered into town and stopped at a small shop full of wool. An old woman named Hilda looked up from her chair. You are too big for my door, she said, but you may sit on the step. She gave him two needles and a ball of blue yarn. His first scarf had forty holes. His second had twelve. By spring his stitches were perfect, too perfect, and Hilda frowned. A good scarf needs one small mistake, she told him, so people know a heart made it. Unit seven thought about this for three days. Then he knitted a red scarf with one crooked row, and he gave it to her.
   - id: roL_ZOXpm7A
     date: 2026-11-16
     title: "The Ferryman and the Fog"
@@ -567,6 +755,8 @@ videos:
     lang: en
     wpm: 25
     length: 5:08
+    text: |
+      Every morning at six, old Bjorn took his small ferry across the lake to the village of Norrvik. He had done it for forty years and knew every rock below the water. One November day a fog came down so thick that he could not see the bow of his own boat. His only passenger was a young doctor, pale and quiet, who had to reach a sick child on the far shore. Bjorn cut the engine and listened. Far away a dog barked, and a church bell rang twice. He turned the wheel a little to the left. You cannot see, said the doctor. No, said Bjorn, but the shore is talking. Twenty minutes later the hull touched the wooden dock, soft as a hand. The doctor ran up the hill. Bjorn poured coffee from his flask and waited for the bell to ring again.
   - id: U_ziDpYXvQQ
     date: 2026-11-15
     title: "The Glassblower and the Broken Bowl"
@@ -574,6 +764,8 @@ videos:
     lang: en
     wpm: 25
     length: 5:19
+    text: |
+      In a small town by the river, old Tomas blew glass in a workshop that glowed orange all night. His hands were slow now, and he had not made anything new for years. One rainy afternoon a girl named Lina came in with a box of blue shards. She said it had been her grandmothers bowl, and she had dropped it on the kitchen floor. She asked if he could make it whole again. Tomas shook his head. Broken glass cannot be glued into the same thing, he said. But it can be melted into something new. For three evenings Lina watched him work. She pumped the bellows, and he turned the pipe, breathing softly into the fire. On the fourth day he handed her a small blue bird with open wings. Inside its chest, a tiny bubble of air caught the light. That, he said, is your grandmother laughing.
   - id: DCuVfDQe08U
     date: 2026-11-12
     title: "The Pearl Diver and the Old Turtle"
@@ -581,6 +773,8 @@ videos:
     lang: en
     wpm: 25
     length: 5:15
+    text: |
+      On a small island in the warm southern sea, a girl named Malia learned to dive from her grandmother. Every morning they rowed out beyond the reef, and every morning Malia came up with empty hands. The other divers laughed kindly and called her little fish. One day, deep below the boat, she saw an old turtle tangled in a fishing net. Her lungs burned, but she pulled out her knife and cut the ropes one by one. The turtle swam away slowly, then turned and looked at her. The next morning it was waiting beside the boat. Malia followed it down to a hidden bed of shells that no diver had ever found. That evening she placed one perfect pearl in her grandmothers hand. The old woman smiled and said, the sea always remembers who was kind to it. Nobody called her little fish again.
   - id: oPnOPahBoP4
     date: 2026-11-11
     title: "The Snowplow on the Mountain Road"
@@ -588,6 +782,8 @@ videos:
     lang: en
     wpm: 25
     length: 5:13
+    text: |
+      At four in the morning, Gunnar started the old orange snowplow and drove up the mountain road. The radio said nobody should travel. Halfway up, his lights found a small red car stuck in a drift. Inside sat a young woman with a violin case on her lap. She explained that she had a concert in the village at noon. Gunnar pulled the car free with a chain, then told her to follow close behind him. For two hours they climbed together through the white darkness. At dawn the clouds opened and the peaks turned pink. In the village, the people came out with shovels and hot coffee. At noon the small church was full. Gunnar sat in the back row. Before she began, the young woman looked at him and said, this first piece is for the man who brought the road to me.
   - id: gpQcEABQwAU
     date: 2026-11-09
     title: "The Kite on the Winter Beach"
@@ -595,3 +791,5 @@ videos:
     lang: en
     wpm: 25
     length: 5:22
+    text: |
+      Every November, when the tourists had gone home, old Marta walked down to the empty beach with a red kite under her arm. The wind was cold and strong, and the gulls screamed above the grey waves. For ten years she had flown the same kite, always alone. One Saturday a small boy named Leo stood watching her from the dunes, his hands deep in his pockets. Marta waved him closer and gave him the string. The kite jumped and dived, and Leo laughed so loud that the gulls flew away. The next week he came back with his father, and the week after that with two friends from school. By December there were seven kites on the beach, blue, yellow and green, dancing together in the wind. Marta sat on a driftwood log and drank hot tea from her flask. She had not felt this warm in winter for many years.

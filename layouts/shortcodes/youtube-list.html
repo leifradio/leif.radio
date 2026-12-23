@@ -103,6 +103,18 @@
             {{- with $meta -}}<span class="yt-meta">{{ delimit . " · " }}</span>{{- end -}}
           </span>
         </a>
+        {{- with .text }}
+        <details class="yt-text">
+          <summary class="yt-text-toggle">{{ cond $sv "Visa text" "Show text" }}</summary>
+          <div class="yt-text-body">
+            {{- range (split (replace (strings.TrimSpace .) "\r\n" "\n") "\n\n") -}}
+              {{- with (strings.TrimSpace .) }}
+            <p>{{ . }}</p>
+              {{- end -}}
+            {{- end }}
+          </div>
+        </details>
+        {{- end }}
       </li>
       {{- $index = add $index 1 -}}
     {{- end -}}
