@@ -6,10 +6,10 @@
     "grid": "JP70RM",
     "qth": "Borlänge"
   },
-  "updated": "2026-12-23T07:43:52Z",
+  "updated": "2026-12-23T08:40:59Z",
   "window_days": 7,
   "summary": {
-    "reports": 56,
+    "reports": 57,
     "stations": 39,
     "countries": 16,
     "bands": [
@@ -695,6 +695,18 @@
       "mode": "CW",
       "snr": 8,
       "epoch": 1798011630
+    },
+    {
+      "receiver": "IZ0FKE",
+      "locator": "JN61FW",
+      "lat": 41.9375,
+      "lon": 12.4583,
+      "dxcc": "Italy",
+      "freq_hz": 7008000,
+      "band": "40m",
+      "mode": "CW",
+      "snr": 13,
+      "epoch": 1798014665
     }
   ]
 }
