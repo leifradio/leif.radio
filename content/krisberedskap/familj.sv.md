@@ -2,7 +2,7 @@
 title = "Familj och grannar"
 url = "/krisberedskap/familj-och-grannar/"
 aliases = ["/krissamband/familj-och-grannar/"]
-description = "Hur familj och grannar utan certifikat kan nå mig när telefonen inte fungerar: PMR446, jaktradio på 155 MHz och Meshtastic på 868 MHz, plus en enkel kommunikationsplan på papper att fylla i."
+description = "Hur familj och grannar utan certifikat kan nå mig när telefonen inte fungerar: PMR446, jaktradio på 155 MHz och MeshCore på 868 MHz, plus en enkel kommunikationsplan på papper att fylla i."
 weight = 4
 showDate = false
 showAuthor = false
@@ -25,13 +25,13 @@ Reglerna kommer från PTS föreskrifter.
 | --- | --- | --- | --- | --- |
 | PMR446 | 446,0–446,2 MHz | Högst 500 mW e.r.p. Handhållen radio med fast antenn. Ingen basstation och ingen repeater (128 §) | Ofta några hundra meter till ungefär en kilometer, mer med fri sikt (se [Komradio](/krisberedskap/krissamband/lathundar/komradio/)) | PTSFS 2025:1, [ECC/DEC/(15)05](https://docdb.cept.org/download/b8797390-4577/ECCDec1505.pdf) |
 | Jaktradio | 155,400, 155,425, 155,450, 155,475, 155,500 och 155,525 MHz | Högst 5 W e.r.p., 25 kHz kanaldelning. Utrustningen ska vara avsedd för det och CE-märkt (109 §) | Typiskt längre än PMR, men begränsas av kullar, hus och skog (se Komradio) | PTSFS 2025:1, [SRFA](https://srfa.se/kunskap/samhallsviktig-radio/jakt-och-friluftsradio/) |
-| Meshtastic (LoRa) | 869,40–869,65 MHz (region EU_868) | Högst 500 mW e.r.p. Sändningscykel högst 10 % om man inte använder annan godkänd teknik (146 §) | Beror på terräng och antennhöjd. Jag har inga egna mätvärden att redovisa | PTSFS 2025:1, [Meshtastic](https://meshtastic.org/docs/configuration/radio/lora/) |
+| MeshCore (LoRa) | 869,40–869,65 MHz (region EU_868) | Högst 500 mW e.r.p. Sändningscykel högst 10 % om man inte använder annan godkänd teknik (146 §) | Beror på terräng och antennhöjd. Jag har inga egna mätvärden att redovisa | PTSFS 2025:1, [Meshtastic](https://meshtastic.org/docs/configuration/radio/lora/) |
 
 Fler detaljer, med fotnoter om kanalnummer och om vad som gäller för jaktradio:
 
 - **PMR446.** PTS anger inga kanalnummer. De 16 analoga kanalerna med 12,5 kHz kanaldelning kommer från CEPT:s beslut ECC/DEC/(15)05, och äldre apparater har bara 8 kanaler. Alla apparater måste vara inställda på samma kanal.
 - **Jaktradio.** Frekvenserna anges i PTS föreskrifter för *mobila radiosändare för jord- och skogsbruk samt jakt*. De fyra lägsta (155,400–155,475 MHz) får inte användas på svenskt inre vatten eller i territorialvatten. Paragrafen nämner inget jaktkort, och SRFA skriver att alla får sända om utrustningen och användningen följer reglerna. Den är ändå avsedd för just det användningsområdet, så för vardagligt familjebruk är PMR446 det enklare valet. Kontrollera med PTS om du är osäker. En amatörradio som kan ställas in på 155 MHz gör inte sändningen tillståndsfri.
-- **Meshtastic.** Alla noder måste ha samma region (EU_868), samma modempreset och samma frekvensplats.
+- **MeshCore.** Det är MeshCore jag använder. MeshCore och Meshtastic är två olika LoRa-nät som inte kan prata med varandra, så alla som ska nå varandra behöver använda samma system. Alla noder måste dessutom ha samma region (EU_868) och samma radioinställningar.
 
 **Mina amatörradior är inte PMR446-apparater.** Jag behöver därför en egen godkänd PMR446-handapparat för att kunna svara familjen på deras kanal. Samma sak gäller jaktradio.
 
@@ -71,7 +71,7 @@ Fyll i en rad för varje person. Några förslag att utgå från:
 | --- | --- | --- | --- |
 | PMR446, kanal |  |  | Alla apparater på samma kanal |
 | Jaktradio, frekvens |  |  | Kom överens om frekvens och inte om kanalnummer, eftersom tillverkare numrerar olika |
-| Meshtastic |  |  | Region EU_868, samma preset och frekvensplats |
+| MeshCore |  |  | Region EU_868, samma radioinställningar |
 | Amatörradio (Leif) |  |  | Se [Frekvenser och passningstider](/krisberedskap/krissamband/frekvenser/) |
 
 ### Mötesplatser

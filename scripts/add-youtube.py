@@ -166,6 +166,50 @@ EN_ALWAYS_CAP = {
 }
 
 
+# Names and places that have appeared in the Morse stories. The ALL-CAPS Morse
+# text carries no capital letters, so sentence casing alone loses them.
+PROPER_NOUNS = {
+    "agnes", "anders", "antarctic", "bertil", "carnegie hall", "anna", "arctic circle", "arthur", "arvid", "astrid",
+    "balder", "bengt", "bergen", "bjorn", "borlänge", "brita", "clara",
+    "dalarna", "david", "einar", "elm street", "elsa", "erik", "granite point",
+    "gunnar", "hannah", "harbor street", "harold", "henrik", "hilda", "ingrid",
+    "japan", "jupiter", "karin", "karl", "leksand", "leo", "lina", "linnea",
+    "london", "maja", "malia", "malte", "marta", "martin", "millers crossing",
+    "mora", "märta", "maya", "new york", "nils", "nora", "norrvik", "oak lane",
+    "olaf", "olle", "olof", "orion", "osaka", "oslo", "per", "peter", "petra",
+    "river road", "ruth", "sam", "saturn", "sara", "signe", "siljan", "soot", "tom", "tomas",
+    "willow creek", "christmas eve", "midsummer eve", "new year's eve",
+}
+
+# "named x", "heter x" and similar: the next word is a name.
+NAMED_RE = re.compile(
+    r"\b(named|name is|heter|hette)\s+(?!her\b|him\b|it\b|them\b)([a-zåäö]+)",
+)
+
+def restore_proper_nouns(text: str) -> str:
+    """Put back capital letters on names and places after ALL-CAPS sentence casing."""
+    names = set(PROPER_NOUNS)
+    for name in sorted(names, key=len, reverse=True):
+        pattern = r"\b" + r"\s+".join(re.escape(part) for part in name.split()) + r"(?:s)?\b"
+
+        def cap(m: re.Match) -> str:
+            return " ".join(
+                part[0].upper() + part[1:] if part else part
+                for part in m.group(0).split(" ")
+            )
+
+        text = re.sub(pattern, cap, text, flags=re.I)
+
+    text = re.sub(r"\b([a-z])(?= och [a-z]\b)", lambda m: m.group(1).upper(), text)
+    text = re.sub(r"(?<= och )([a-z])\b(?=,)", lambda m: m.group(1).upper(), text)
+
+    def cap_named(m: re.Match) -> str:
+        w = m.group(2)
+        return f"{m.group(1)} {w[0].upper()}{w[1:]}"
+
+    return NAMED_RE.sub(cap_named, text)
+
+
 def sentence_case_if_allcaps(text: str, lang: str | None = None) -> str:
     """Convert ALL-CAPS Morse text to readable sentence case; leave mixed-case as is."""
     letters = re.findall(r"[A-Za-zÅÄÖåäö]", text)
@@ -197,7 +241,7 @@ def sentence_case_if_allcaps(text: str, lang: str | None = None) -> str:
             s = re.sub(r"\b[A-Za-z']+\b", cap_en, s)
             s = re.sub(r"\b(in|by|of|every|last|next|this)\s+may\b", lambda m: f"{m.group(1)} May", s, flags=re.I)
         out_paras.append(s)
-    return "\n\n".join(out_paras)
+    return restore_proper_nouns("\n\n".join(out_paras))
 
 
 def clean_story_text(raw: str, title: str | None = None, lang: str | None = None) -> str:
@@ -207,6 +251,7 @@ def clean_story_text(raw: str, title: str | None = None, lang: str | None = None
     - Converts standalone BT lines into paragraph breaks.
     - Removes trailing AR/SK/KN prosigns.
     - Converts ALL-CAPS Morse text to sentence case (preserves mixed-case text).
+    - Restores capital letters on names and places (known names and words after "named").
     """
     text = raw.replace("\r\n", "\n").replace("\r", "\n").strip()
     if not text:

@@ -15,6 +15,8 @@ showTableOfContents = true
 
 Den här sidan samlar frekvenser och tider för krissamband. Frekvenser, tider och repeatrar ändras, så använd sidan som en startpunkt och kontrollera alltid själv att de stämmer och är aktuella.
 
+Senast kontrollerad: 24 december 2026.
+
 Sidan hör ihop med [NVIS och antenner för närområdet](/krisberedskap/krissamband/nvis/), som förklarar vilka band som passar när, med [Familj och grannar](/krisberedskap/familj-och-grannar/), som handlar om dem utan certifikat, och med [E-post](/krisberedskap/krissamband/epost/), [Chatt](/krisberedskap/krissamband/chatt/) och [Komradio](/krisberedskap/krissamband/lathundar/komradio/).
 
 ## HF: IARU Region 1:s mötespunkter
@@ -53,7 +55,7 @@ Mer om vad man gör med dessa kanaler, och om rutiner som anrop och korta meddel
 
 ## Licensfritt
 
-Kanaler för dem som inte har certifikat, som PMR446, jaktradio på 155 MHz och Meshtastic på 868/869 MHz, står på [Familj och grannar](/krisberedskap/familj-och-grannar/), med regler och källor.
+Kanaler för dem som inte har certifikat, som PMR446, jaktradio på 155 MHz och MeshCore på 868/869 MHz, står på [Familj och grannar](/krisberedskap/familj-och-grannar/), med regler och källor.
 
 ## Mina förslag till passningstider
 

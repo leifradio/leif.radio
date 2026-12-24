@@ -2,7 +2,7 @@
 title = "Winlink exercises in December"
 date = 2026-12-11T21:55:00+01:00
 draft = false
-tags = ["winlink", "emcomm", "SSA", "news"]
+tags = ["winlink", "preparedness", "SSA", "news"]
 description = "SSA's community support section has put together Winlink exercises for the period between Lucia and New Year, 13–31 December 2026."
 +++
 

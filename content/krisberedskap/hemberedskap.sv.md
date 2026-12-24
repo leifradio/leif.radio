@@ -2,7 +2,7 @@
 title = "Hemberedskap"
 url = "/krisberedskap/hemberedskap/"
 description = "Vatten, mat, värme, ljus och information för att klara minst en vecka hemma."
-tags = ["beredskap"]
+tags = ["Krisberedskap"]
 weight = 1
 showDate = false
 showAuthor = false

@@ -2,7 +2,7 @@
 title = "Winlink Wednesday 2026-11-18"
 date = 2026-11-18T09:50:00+01:00
 draft = false
-tags = ["winlink", "TX500MP", "LiNK500MP"]
+tags = ["winlink", "TX-500MP", "LiNK500MP"]
 description = "Winlink Wednesday with the ICS-213 General Message form, connected via OH8STN in Finland. TX-500MP, LiNK500MP and the home vertical, about 10 watts."
 featureimagecaption = "The Winlink Wednesday check-in in Winlink Express"
 alt = "Winlink Express showing the ICS-213 check-in via OH8STN"

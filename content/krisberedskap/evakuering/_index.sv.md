@@ -2,7 +2,7 @@
 title = "Evakuering"
 url = "/krisberedskap/evakuering/"
 description = "När vi måste lämna hemmet – väskan, platsen vi åker till och hur vi tar oss dit."
-tags = ["beredskap"]
+tags = ["Krisberedskap"]
 weight = 2
 showDate = false
 showAuthor = false

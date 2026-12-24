@@ -1,8 +1,8 @@
 +++
-title = "Winlink Wednesday Check-in"
+title = "Winlink till Italien med 10 watt"
 date = 2026-12-23T08:00:00+01:00
 showHero = false
-tags = ["Winlink", "Winlink Wednesday", "TX-500MP", "krisberedskap"]
+tags = ["Winlink", "Winlink Wednesday", "TX-500MP", "Krisberedskap"]
 description = "Check-in via IK2MMR i Italien, cirka 174 mil bort med 10 watt."
 featureimagecaption = "Karta över förbindelsen till IK2MMR i Pieve San Giacomo"
 alt = "Karta över förbindelsen till IK2MMR i Pieve San Giacomo"

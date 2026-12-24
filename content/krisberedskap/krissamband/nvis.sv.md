@@ -98,10 +98,10 @@ Jag har Chameleon NVIS, CHA LEFS4010, CHA LEFS8010 och CHA Feather, och alla är
 
 - **Bestäm band före avfärd.** Titta på tiden på dygnet och välj 40 m på dagen och 80 m på kvällen. Har du en tvåbands dipol kan du växla på plats.
 - **Klipp antennwiren hemma.** Använd tabellen ovan som start, klipp lite för långt och trimma på plats. En inverted V blir något kortare än en vågrät dipol.
-- **Få upp centrum några meter.** En glasfibermast på ungefär 6 m räcker för att komma upp till en bra nivå. Träd, stolpar och staket fungerar också.
+- **Få upp centrum några meter.** En glasfibermast på 6–10 m räcker bra för 40 och 60 m. På 80 m vill antennen gärna sitta lite högre, ungefär 8–21 m enligt tabellen ovan, men en lägre höjd fungerar som kompromiss. Träd, stolpar och staket fungerar också.
 - **Håll ändarna utom räckhåll.** Ändarna på en låg dipol sitter nära marken. Markera gärna ändarna så ingen snubblar på dem.
 - **Matning och brus.** Lägg matarkabeln så att den inte hänger i antennen, och sätt gärna en choke på antennsidan. Placera antennen bort från hus och elektronik. Brus är ofta det som begränsar på de låga banden, och det gäller att ha en tyst plats. Batteridrift är ofta tystare än nätaggregat, se [Reservkraft](/krisberedskap/reservkraft/).
-- **QRP.** Siffrorna ovan räknas med 100 W. Med QRP har jag mindre marginal, så antennhöjd och tyst plats betyder mer. CW med smalt filter hjälper mot bruset.
+- **QRP.** Med QRP har jag mindre marginal än en vanlig station på 100 W, så antennhöjd och tyst plats betyder mer. CW med smalt filter hjälper mot bruset.
 - **Prova i förväg.** SSA:s JS8Call- och Winlink-övningar på 7 110 kHz är ett tillfälle att höra hur 40 m fungerar inom Sverige. SK5UM i Flen, ungefär 170 km från Borlänge, är ett exempel på en Winlink-station inom NVIS-avstånd, se [E-post](/krisberedskap/krissamband/epost/). Kontrollera aktuell gateway-lista innan du räknar med den.
 
 ## Se också

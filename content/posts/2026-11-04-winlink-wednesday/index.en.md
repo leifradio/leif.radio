@@ -2,7 +2,7 @@
 title = "Antenna fixes and Winlink Wednesday"
 date = 2026-11-04T14:00:00+01:00
 draft = false
-tags = ["winlink", "40m", "DX Commander", "TX500MP", "LiNK500MP", "antennas"]
+tags = ["winlink", "40m", "DX Commander", "TX-500MP", "LiNK500MP", "antennas"]
 description = "The DX Commander Signature 9 is working again after some care for the radials, and Winlink Wednesday from home with the TX-500MP and LiNK500MP MK3."
 featureimagecaption = "The DX Commander Signature 9"
 alt = "The DX Commander Signature 9 against a blue sky"

@@ -2,7 +2,7 @@
 title = "Reservboende"
 url = "/krisberedskap/evakuering/reservboende/"
 description = "Platsen vi åker till om vi måste lämna hemmet, och hur jag håller radiokontakt därifrån."
-tags = ["beredskap"]
+tags = ["Krisberedskap"]
 weight = 2
 showDate = false
 showAuthor = false

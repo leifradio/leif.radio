@@ -2,7 +2,7 @@
 title = "Up on Gimsklack"
 date = 2026-11-02T07:30:00+01:00
 draft = false
-tags = ["portable", "20m", "rbn", "dalarna", "TX500MP", "CHA Feather"]
+tags = ["portable", "20m", "rbn", "dalarna", "TX-500MP", "CHA Feather"]
 description = "Taking the radio up to Gimsklack: a great view, lots of European signals, and RBN spots on 20 m."
 featureimagecaption = "View from Gimsklack, Dalarna, Sweden"
 alt = "View from Gimsklack, Dalarna, Sweden"

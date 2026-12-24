@@ -2,7 +2,7 @@
 title = "Winlinkövningar i december"
 date = 2026-12-11T21:55:00+01:00
 draft = false
-tags = ["winlink", "krissamband", "SSA", "nyheter"]
+tags = ["winlink", "Krisberedskap", "SSA", "nyheter"]
 description = "SSA:s sektion samhällsstöd har tagit fram Winlinkövningar för tiden mellan lucia och nyår, 13–31 december 2026."
 +++
 

@@ -15,6 +15,8 @@ Amatörradio är en hobby där du pratar med människor över hela världen med 
 
 Den här sidan är en kort vägvisare för dig som vill börja i Sverige. Reglerna och avgifterna ändras ibland, så titta alltid på källorna längst ner innan du bestämmer dig.
 
+Senast kontrollerad: 24 december 2026.
+
 ## Vem bestämmer?
 
 **PTS** (Post- och telestyrelsen) är myndigheten som reglerar amatörradion i Sverige. Du behöver normalt inget särskilt tillstånd från dem. Det krävs bara i vissa fall, till exempel vid högre effekt än 200 W eller vid experimentverksamhet. I stället måste du ha ett **certifikat** som visar att du kan reglerna och tekniken.

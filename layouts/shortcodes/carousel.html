@@ -224,6 +224,84 @@
       >Next</span
     >
   </button>
+  {{ $sv := eq .Page.Language.Lang "sv" }}
+  <button
+    type="button"
+    class="carousel-pause"
+    data-carousel-pause
+    aria-pressed="false"
+    aria-label="{{ cond $sv "Pausa bildspelet" "Pause slideshow" }}"
+    title="{{ cond $sv "Pausa bildspelet" "Pause slideshow" }}"
+    data-label-pause="{{ cond $sv "Pausa bildspelet" "Pause slideshow" }}"
+    data-label-play="{{ cond $sv "Starta bildspelet" "Play slideshow" }}">
+    <svg class="carousel-pause-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
+    <svg class="carousel-pause-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg>
+  </button>
+  <script>
+    (() => {
+      const root = document.getElementById("{{ $id }}");
+      if (!root) return;
+      const btn = root.querySelector("[data-carousel-pause]");
+      if (!btn) return;
+      const reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      let paused = false;
+      let userPaused = false;
+
+      const instance = () => (window.twe && window.twe.Carousel)
+        ? (window.twe.Carousel.getInstance(root) || window.twe.Carousel.getOrCreateInstance(root))
+        : null;
+
+      const render = () => {
+        btn.setAttribute("aria-pressed", paused ? "true" : "false");
+        const label = paused ? btn.dataset.labelPlay : btn.dataset.labelPause;
+        btn.setAttribute("aria-label", label);
+        btn.setAttribute("title", label);
+      };
+
+      const pause = () => {
+        paused = true;
+        const c = instance();
+        if (c) {
+          c.pause();
+          // Stop manual slides (arrows, dots, swipe) from restarting the automatic change.
+          if (c._config) c._config.ride = false;
+        }
+        root.removeAttribute("data-twe-ride");
+        render();
+      };
+
+      const play = () => {
+        paused = false;
+        root.setAttribute("data-twe-ride", "carousel");
+        const c = instance();
+        if (c) {
+          if (c._config) c._config.ride = "carousel";
+          c.cycle();
+        }
+        render();
+      };
+
+      btn.addEventListener("click", () => {
+        if (paused) { userPaused = false; play(); } else { userPaused = true; pause(); }
+      });
+
+      // Keyboard and screen reader users get time to look: pause while focus is inside.
+      root.addEventListener("focusin", (e) => {
+        if (e.target === btn || paused) return;
+        pause();
+      });
+      root.addEventListener("focusout", (e) => {
+        if (root.contains(e.relatedTarget) || userPaused || reduceMotion) return;
+        play();
+      });
+
+      const start = () => { if (reduceMotion) { userPaused = true; pause(); } else { render(); } };
+      if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start, { once: true });
+      else start();
+      window.addEventListener("load", () => { if (reduceMotion || userPaused) pause(); }, { once: true });
+    })();
+  </script>
+
 </div>
 
   {{ if $captionsParam }}

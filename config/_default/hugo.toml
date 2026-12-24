@@ -3,6 +3,7 @@ theme = "blowfish"
 defaultContentLanguage = "sv"
 defaultContentLanguageInSubdir = false
 enableRobotsTXT = true
+enableGitInfo = true
 summaryLength = 30
 
 [pagination]

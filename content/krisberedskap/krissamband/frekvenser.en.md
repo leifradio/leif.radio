@@ -15,6 +15,8 @@ showTableOfContents = true
 
 This page collects frequencies and times for emergency communications. Frequencies, times and repeaters change, so use the page as a starting point and always check for yourself that they are correct and up to date.
 
+Last checked: 24 December 2026.
+
 The page goes with [NVIS and local-area antennas](/en/preparedness/emcomm/nvis/), which explains which bands suit which time, with [Family and neighbours](/en/preparedness/family-and-neighbours/), which is about people without a licence, and with [Email](/en/preparedness/emcomm/email/), [Chat](/en/preparedness/emcomm/chat/) and [Handheld radio](/en/preparedness/emcomm/quick-guides/komradio/).
 
 ## HF: IARU Region 1 centres of activity
@@ -53,7 +55,7 @@ More about what to do with these channels, and about routines such as calling an
 
 ## Licence-free
 
-Channels for people without a licence, such as PMR446, hunting radio on 155 MHz and Meshtastic on 868/869 MHz, are on [Family and neighbours](/en/preparedness/family-and-neighbours/), with rules and sources.
+Channels for people without a licence, such as PMR446, hunting radio on 155 MHz and MeshCore on 868/869 MHz, are on [Family and neighbours](/en/preparedness/family-and-neighbours/), with rules and sources.
 
 ## My suggestions for listening times
 

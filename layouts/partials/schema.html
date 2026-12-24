@@ -69,6 +69,22 @@
     {{ with partial "seo/description.html" . }}"description": "{{ . | safeJS }}",{{ end }}
     {{ with .Site.Language.Locale }}"inLanguage": "{{ . }}",{{ end }}
     "url" : {{ .Permalink }},
+    {{- /* image: front matter featureimage, else a feature, cover or thumbnail page resource, else the first image in the page bundle. Omitted if there is none. */ -}}
+    {{- $img := "" -}}
+    {{- with partial "functions/feature-image.html" . -}}
+      {{- if or (strings.HasPrefix . "http://") (strings.HasPrefix . "https://") -}}
+        {{- $img = . -}}
+      {{- else -}}
+        {{- with $.Resources.Get . }}{{ $img = .Permalink }}{{ else }}{{ with resources.Get . }}{{ $img = .Permalink }}{{ end }}{{ end -}}
+      {{- end -}}
+    {{- end -}}
+    {{- $imgs := .Resources.ByType "image" -}}
+    {{- if not $img }}{{ with $imgs.GetMatch "*feature*" }}{{ $img = .Permalink }}{{ end }}{{ end -}}
+    {{- if not $img }}{{ with $imgs.GetMatch "{*cover*,*thumbnail*}" }}{{ $img = .Permalink }}{{ end }}{{ end -}}
+    {{- if not $img }}{{ with index (or $imgs (slice)) 0 }}{{ $img = .Permalink }}{{ end }}{{ end -}}
+    {{- with $img }}
+    "image": {{ . | absURL }},
+    {{- end }}
     "author" : {
       "@type": "Person",
       "name": "{{ $author.name | safeJS }}"{{ with $author.image }},

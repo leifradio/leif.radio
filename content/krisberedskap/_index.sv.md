@@ -2,7 +2,7 @@
 title = "Krisberedskap"
 url = "/krisberedskap/"
 description = "Så förbereder jag mig och familjen för strömavbrott, störningar och kris – hemma, på väg och via radio."
-tags = ["beredskap"]
+tags = ["Krisberedskap"]
 showDate = false
 showAuthor = false
 showReadingTime = false

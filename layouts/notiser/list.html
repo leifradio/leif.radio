@@ -4,6 +4,8 @@
     {{ with .Description }}
       <p class="mt-2 text-neutral-500 dark:text-neutral-400">{{ . }}</p>
     {{ end }}
+    {{ $rss := "/notiser/index.xml" }}{{ if eq .Language.Lang "en" }}{{ $rss = "/en/notes/index.xml" }}{{ end }}
+    <p class="notiser-rss mt-2 text-sm"><a class="underline decoration-1 underline-offset-2" href="{{ $rss | relURL }}" type="application/rss+xml">{{ if eq .Language.Lang "en" }}Subscribe to the notes via RSS{{ else }}Prenumerera på notiserna via RSS{{ end }}</a></p>
   </header>
   {{ if .RegularPages }}
     <section class="notiser-page-list" aria-label="{{ .Title }}">

@@ -14,7 +14,7 @@ showHero = false
 showTableOfContents = true
 +++
 
-When the usual channels are not working – a prolonged power outage, an overloaded mobile network, or the internet being down – a handheld radio is the simplest way to keep local contact. For me it belongs with the rest of [emergency communications](/en/preparedness/emcomm/): regular HF, Winlink and VarAC for longer distances, and handheld radio plus MeshCore-like systems for the local area.
+When the usual channels are not working – a prolonged power outage, an overloaded mobile network, or the internet being down – a handheld radio is the simplest way to keep local contact. For me it belongs with the rest of [emergency communications](/en/preparedness/emcomm/): regular HF, Winlink and VarAC for longer distances, and handheld radio plus MeshCore for the local area.
 
 This quick guide is about local communication in Sweden: what is licence-exempt, what requires an amateur radio certificate, which channels actually apply, and a few habits that make it work when it is needed.
 
@@ -135,11 +135,11 @@ Rakel may only be used by the authorised user group that has duties in public or
 
 **Privacy.** Everything that is said can be heard by others. Do not send information that cannot stand being made public: precise alarm details about a third person, door codes, and the like. A subtone, digital "privacy" and the privacy codes on cheap radios are not encryption.
 
-## MeshCore and similar LoRa networks
+## MeshCore and other LoRa networks
 
-As a complement to voice radio I like to use MeshCore-like systems: small LoRa nodes that send text and position in a mesh, without a mobile network. In Sweden this is licence-exempt as short-range devices in the 868 MHz range, provided you stay within the correct sub-band, power and duty cycle.
+As a complement to voice radio I like to use MeshCore: small LoRa nodes that send text and position in a mesh, without a mobile network. In Sweden this is licence-exempt as short-range devices in the 868 MHz range, provided you stay within the correct sub-band, power and duty cycle.
 
-A common mode, which Meshtastic calls EU_868, is in 869.40–869.65 MHz. There, PTS allows a maximum of 500 mW e.r.p. and, unless another approved technique is used to avoid interference, a duty cycle of at most 10 percent. Other sub-bands, for example 868.0–868.6 MHz, have lower power (25 mW) and a stricter duty cycle. Region and settings must be the same on all nodes that are to hear each other, and the duty cycle must not be circumvented.
+MeshCore and Meshtastic are two different LoRa networks that cannot talk to each other, so anyone who wants to reach me on LoRa needs MeshCore. Both often use the same sub-band in Europe, 869.40–869.65 MHz, which Meshtastic calls EU_868. There, PTS allows a maximum of 500 mW e.r.p. and, unless another approved technique is used to avoid interference, a duty cycle of at most 10 percent. Other sub-bands, for example 868.0–868.6 MHz, have lower power (25 mW) and a stricter duty cycle. Region and settings must be the same on all nodes that are to hear each other, and the duty cycle must not be circumvented.
 
 This does not replace voice on a handheld radio. It is a good complement for short messages and status information, especially if the nodes are placed high. Just as with other licence-exempt radio, the traffic is in principle something others can receive.
 

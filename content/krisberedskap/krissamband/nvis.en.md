@@ -98,10 +98,10 @@ I have the Chameleon NVIS, CHA LEFS4010, CHA LEFS8010 and CHA Feather, and they 
 
 - **Decide the band before you leave.** Look at the time of day and choose 40 m by day and 80 m in the evening. With a dual-band dipole you can switch on site.
 - **Cut the antenna wire at home.** Use the table above as a start, cut a little long and trim on site. An inverted V comes out slightly shorter than a horizontal dipole.
-- **Get the centre up a few metres.** A fibreglass mast of about 6 m is enough to reach a good height. Trees, posts and fences also work.
+- **Get the centre up a few metres.** A fibreglass mast of 6–10 m is plenty for 40 and 60 m. On 80 m the antenna likes to sit a bit higher, about 8–21 m according to the table above, but a lower height works as a compromise. Trees, posts and fences also work.
 - **Keep the ends out of reach.** The ends of a low dipole are near the ground. It is a good idea to mark the ends so that nobody trips over them.
 - **Feed line and noise.** Lay the feed line so that it does not hang in the antenna, and preferably put a choke on the antenna side. Place the antenna away from houses and electronics. Noise is often what limits you on the low bands, so a quiet spot matters. Battery operation is often quieter than a mains supply, see [Backup power](/en/preparedness/backup-power/).
-- **QRP.** The figures above assume 100 W. With QRP I have less margin, so antenna height and a quiet spot matter more. CW with a narrow filter helps against the noise.
+- **QRP.** With QRP I have less margin than a normal 100 W station, so antenna height and a quiet spot matter more. CW with a narrow filter helps against the noise.
 - **Try it beforehand.** SSA's JS8Call and Winlink exercises on 7,110 kHz are a chance to hear how 40 m works within Sweden. SK5UM in Flen, about 170 km from Borlänge, is an example of a Winlink station within NVIS distance, see [Email](/en/preparedness/emcomm/email/). Check the current gateway list before you count on it.
 
 ## See also

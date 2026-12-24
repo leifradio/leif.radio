@@ -135,7 +135,7 @@ VarAC is a free program for radio amateurs built on the VARA HF modem. It is wri
 
 ## Practise
 
-SSA's section for community support (sektion för samhällsstöd) has organised exercises with JS8Call and Winlink. According to SSA's information for spring 2026, they run on the last Sunday of the month from 19:00 to 20:00 Swedish time on the net `@SSASET` and the frequency 7110 kHz, with SM7MWA and SG5DXT as net control stations. According to SSA, that frequency is the emergency communications frequency agreed within IARU Region 1, not the usual JS8 frequency 7,078 kHz. Check current times with [SSA](https://www.ssa.se/js8call-och-winlink-ovningar-var-2026/).
+SSA's section for community support (sektion för samhällsstöd) has organised exercises with JS8Call and Winlink. According to SSA's information for spring 2026, they run on the last Sunday of the month from 19:00 to 20:00 Swedish time on the net `@SSASET` and the frequency 7110 kHz, with SM7MWA and SG5DXT as net control stations. According to SSA, that frequency is the emergency communications frequency agreed within IARU Region 1, not the usual JS8 frequency 7.078 MHz. Check current times with [SSA](https://www.ssa.se/js8call-och-winlink-ovningar-var-2026/).
 
 According to its website, VarAC has a weekly broadcast chat room (net) on Sundays from 14:00 to 16:00 UTC on 14.10875 MHz (20 m, slot 15).
 

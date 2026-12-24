@@ -14,7 +14,7 @@ showHero = false
 showTableOfContents = true
 +++
 
-När de vanliga vägarna inte fungerar – längre strömavbrott, överbelastat mobilnät eller internet som ligger nere – är en handhållen komradio det enklaste sättet att hålla lokal kontakt. För mig hör det ihop med övrigt [krissamband](/krisberedskap/krissamband/): vanlig HF, Winlink och VarAC för längre håll, och komradio plus MeshCore-liknande system för närområdet.
+När de vanliga vägarna inte fungerar – längre strömavbrott, överbelastat mobilnät eller internet som ligger nere – är en handhållen komradio det enklaste sättet att hålla lokal kontakt. För mig hör det ihop med övrigt [krissamband](/krisberedskap/krissamband/): vanlig HF, Winlink och VarAC för längre håll, och komradio plus MeshCore för närområdet.
 
 Den här lathunden handlar om närkommunikation i Sverige: vad som är tillståndsfritt, vad som kräver amatörradiocertifikat, vilka kanaler som faktiskt gäller, och några vanor som gör att det fungerar när det behövs.
 
@@ -135,11 +135,11 @@ Rakel får bara användas av den behöriga användarkrets som har uppgifter inom
 
 **Integritet.** Allt som sägs kan höras av andra. Skicka inte uppgifter som inte tål att bli offentliga: exakta larmuppgifter om tredje person, dörrkoder, och liknande. Subton, digital "privacy" och smutskod på billiga radior är inte kryptering.
 
-## MeshCore och liknande LoRa-nät
+## MeshCore och andra LoRa-nät
 
-Som komplement till röstadio använder jag gärna MeshCore-liknande system: små LoRa-noder som skickar text och position i ett mesh, utan mobilnät. I Sverige är det tillståndsfritt som kortdistansutrustning i 868 MHz-området, förutsatt att man håller sig till rätt delband, effekt och sändningscykel.
+Som komplement till röstadio använder jag gärna MeshCore: små LoRa-noder som skickar text och position i ett mesh, utan mobilnät. I Sverige är det tillståndsfritt som kortdistansutrustning i 868 MHz-området, förutsatt att man håller sig till rätt delband, effekt och sändningscykel.
 
-Ett vanligt läge, som Meshtastic kallar EU_868, ligger i 869,40–869,65 MHz. Där tillåter PTS högst 500 mW e.r.p. och, om man inte använder annan godkänd teknik för att undvika störning, en sändningscykel på högst 10 procent. Andra delband, till exempel 868,0–868,6 MHz, har lägre effekt (25 mW) och strängare sändningscykel. Region och inställningar måste vara samma hos alla noder som ska höra varandra, och sändningscykeln ska inte kringgås.
+MeshCore och Meshtastic är två olika LoRa-nät som inte kan prata med varandra, så den som vill nå mig på LoRa behöver MeshCore. Båda använder ofta samma delband i Europa, 869,40–869,65 MHz, som Meshtastic kallar EU_868. Där tillåter PTS högst 500 mW e.r.p. och, om man inte använder annan godkänd teknik för att undvika störning, en sändningscykel på högst 10 procent. Andra delband, till exempel 868,0–868,6 MHz, har lägre effekt (25 mW) och strängare sändningscykel. Region och inställningar måste vara samma hos alla noder som ska höra varandra, och sändningscykeln ska inte kringgås.
 
 Det här ersätter inte röst på komradio. Det är ett bra komplement för korta meddelanden och lägesinformation, särskilt om noderna sitter högt. Precis som övrig tillståndsfri radio är trafiken i grunden något andra kan ta emot.
 

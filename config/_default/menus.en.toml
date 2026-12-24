@@ -32,10 +32,6 @@
   pageRef = "gear"
   parent = "about"
   weight = 4
-[[main]]
-  name = "Tags"
-  pageRef = "tags"
-  weight = 50
 
 [[main]]
   name = "CW"
@@ -144,3 +140,17 @@
   pageRef = "activities/qrp"
   parent = "activities"
   weight = 40
+
+# Footer: Tags moved here from the main menu, plus the RSS feeds.
+[[footer]]
+  name = "Tags"
+  pageRef = "tags"
+  weight = 10
+[[footer]]
+  name = "RSS posts"
+  url = "/en/index.xml"
+  weight = 20
+[[footer]]
+  name = "RSS notes"
+  url = "/en/notes/index.xml"
+  weight = 30

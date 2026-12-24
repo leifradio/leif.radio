@@ -15,6 +15,8 @@ Amateur radio is a hobby where you talk to people around the world with your own
 
 This page is a short guide for anyone who wants to start in Sweden. The rules and fees change from time to time, so check the sources at the bottom before you decide. Most of them are in Swedish.
 
+Last checked: 24 December 2026.
+
 ## Who makes the rules?
 
 **PTS** (the Swedish Post and Telecom Authority) regulates amateur radio in Sweden. You normally do not need a licence from them. A permit is only needed in certain cases, such as power above 200 W or experimental use. What you do need is a **certificate** showing that you know the rules and the technology.

@@ -50,6 +50,8 @@ jobs:
         uses: actions/checkout@v4
         with:
           submodules: recursive
+          # Full history so enableGitInfo can date every page (lastmod in the sitemap).
+          fetch-depth: 0
       - name: Setup Pages
         id: pages
         uses: actions/configure-pages@v5

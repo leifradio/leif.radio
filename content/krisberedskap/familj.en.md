@@ -2,7 +2,7 @@
 title = "Family and neighbours"
 url = "/en/preparedness/family-and-neighbours/"
 aliases = ["/emcomm/family-and-neighbours/"]
-description = "How family and neighbours without a licence can reach me when the phone does not work: PMR446, hunting radio on 155 MHz and Meshtastic on 868 MHz, plus a simple communication plan on paper to fill in."
+description = "How family and neighbours without a licence can reach me when the phone does not work: PMR446, hunting radio on 155 MHz and MeshCore on 868 MHz, plus a simple communication plan on paper to fill in."
 weight = 4
 showDate = false
 showAuthor = false
@@ -25,13 +25,13 @@ The rules come from the PTS regulations.
 | --- | --- | --- | --- | --- |
 | PMR446 | 446.0–446.2 MHz | Max 500 mW e.r.p. Handheld radio with a fixed antenna. No base station and no repeater (section 128) | Often a few hundred metres to about a kilometre, more with a clear line of sight (see [Handheld radio](/en/preparedness/emcomm/quick-guides/komradio/)) | PTSFS 2025:1, [ECC/DEC/(15)05](https://docdb.cept.org/download/b8797390-4577/ECCDec1505.pdf) |
 | Hunting radio | 155.400, 155.425, 155.450, 155.475, 155.500 and 155.525 MHz | Max 5 W e.r.p., 25 kHz channel spacing. The equipment must be intended for it and CE marked (section 109) | Typically longer than PMR, but limited by hills, houses and forest (see Handheld radio) | PTSFS 2025:1, [SRFA](https://srfa.se/kunskap/samhallsviktig-radio/jakt-och-friluftsradio/) |
-| Meshtastic (LoRa) | 869.40–869.65 MHz (region EU_868) | Max 500 mW e.r.p. Duty cycle max 10% unless other approved technology is used (section 146) | Depends on terrain and antenna height. I have no measurements of my own to report | PTSFS 2025:1, [Meshtastic](https://meshtastic.org/docs/configuration/radio/lora/) |
+| MeshCore (LoRa) | 869.40–869.65 MHz (region EU_868) | Max 500 mW e.r.p. Duty cycle max 10% unless other approved technology is used (section 146) | Depends on terrain and antenna height. I have no measurements of my own to report | PTSFS 2025:1, [Meshtastic](https://meshtastic.org/docs/configuration/radio/lora/) |
 
 More details, with notes on channel numbers and on what applies to hunting radio:
 
 - **PMR446.** PTS gives no channel numbers. The 16 analogue channels with 12.5 kHz spacing come from the CEPT decision ECC/DEC/(15)05, and older sets have only 8 channels. All sets must be set to the same channel.
 - **Hunting radio.** The frequencies are given in the PTS regulations for *mobile radio transmitters for agriculture, forestry and hunting*. The four lowest (155.400–155.475 MHz) may not be used on Swedish inland waters or in territorial waters. The section mentions no hunting licence, and SRFA writes that anyone may transmit if the equipment and use follow the rules. It is still intended for that field of use, so for everyday family use PMR446 is the simpler choice. Check with PTS if you are unsure. An amateur radio that can be set to 155 MHz does not make the transmission licence-free.
-- **Meshtastic.** All nodes must have the same region (EU_868), the same modem preset and the same frequency slot.
+- **MeshCore.** MeshCore is the system I use. MeshCore and Meshtastic are two different LoRa networks that cannot talk to each other, so everyone who wants to reach each other needs to use the same system. All nodes also need the same region (EU_868) and the same radio settings.
 
 **My amateur radios are not PMR446 devices.** So I need my own approved PMR446 handheld to be able to answer the family on their channel. The same goes for hunting radio.
 
@@ -71,7 +71,7 @@ Fill in one row for each person. Some suggestions to start from:
 | --- | --- | --- | --- |
 | PMR446, channel |  |  | All sets on the same channel |
 | Hunting radio, frequency |  |  | Agree on the frequency and not on a channel number, because manufacturers number them differently |
-| Meshtastic |  |  | Region EU_868, same preset and frequency slot |
+| MeshCore |  |  | Region EU_868, same radio settings |
 | Amateur radio (Leif) |  |  | See [Frequencies and listening schedule](/en/preparedness/emcomm/frequencies/) |
 
 ### Meeting places
