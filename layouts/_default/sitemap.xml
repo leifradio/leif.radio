@@ -16,9 +16,33 @@
 {{- $robots := .Params.robots | default (partial "seo/robots.html" .) }}
 {{- if and (not .Sitemap.Disable) (not (in .Site.Params.sitemap.excludedKinds .Kind)) (not (strings.Contains (lower (string $robots)) "noindex")) }}{{ if and (.Param "xml" | default true) (or (not .Params.externalUrl) (and (.Params.externalUrl) (and (not (hasPrefix .Params.externalUrl "http://")) (not (hasPrefix .Params.externalUrl "https://"))))) (not .Params.excludeFromSearch) }}
 {{- if .Permalink -}}{{ $link := .Permalink }}{{ if .Params.externalUrl }}{{ $link = printf "%s%s" .Site.BaseURL (substr .Params.externalUrl 1) }}{{ end }}
+{{- $lastmod := .Lastmod -}}
+{{- if .IsHome -}}
+  {{- range site.RegularPages -}}
+    {{- if .Lastmod.After $lastmod }}{{ $lastmod = .Lastmod }}{{ end -}}
+  {{- end -}}
+  {{- with site.GetPage "notiser" -}}
+    {{- range .RegularPages -}}
+      {{- if .Lastmod.After $lastmod }}{{ $lastmod = .Lastmod }}{{ end -}}
+    {{- end -}}
+  {{- end -}}
+{{- else if eq .Kind "taxonomy" -}}
+  {{- range .Pages -}}
+    {{- range .Pages -}}
+      {{- if .Lastmod.After $lastmod }}{{ $lastmod = .Lastmod }}{{ end -}}
+    {{- end -}}
+  {{- end -}}
+{{- else if .IsNode -}}
+  {{- range .RegularPagesRecursive -}}
+    {{- if .Lastmod.After $lastmod }}{{ $lastmod = .Lastmod }}{{ end -}}
+  {{- end -}}
+  {{- range .Pages -}}
+    {{- if .Lastmod.After $lastmod }}{{ $lastmod = .Lastmod }}{{ end -}}
+  {{- end -}}
+{{- end }}
   <url>
-    <loc>{{ $link }}</loc>{{ if not .Lastmod.IsZero }}
-    <lastmod>{{ safeHTML ( .Lastmod.Format "2006-01-02T15:04:05-07:00" ) }}</lastmod>{{ end }}{{ with .Sitemap.ChangeFreq }}
+    <loc>{{ $link }}</loc>{{ if not $lastmod.IsZero }}
+    <lastmod>{{ safeHTML ( $lastmod.Format "2006-01-02T15:04:05-07:00" ) }}</lastmod>{{ end }}{{ with .Sitemap.ChangeFreq }}
     <changefreq>{{ . }}</changefreq>{{ end }}{{ if ge .Sitemap.Priority 0.0 }}
     <priority>{{ .Sitemap.Priority }}</priority>{{ end }}{{ if .IsTranslated }}{{ range .Translations }}
     <xhtml:link
