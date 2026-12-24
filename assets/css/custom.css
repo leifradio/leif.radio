@@ -1657,3 +1657,8 @@ html { scroll-padding-top: 78px; }
 .carousel-pause .carousel-pause-play { display: none; }
 .carousel-pause[aria-pressed="true"] .carousel-pause-play { display: block; }
 .carousel-pause[aria-pressed="true"] .carousel-pause-pause { display: none; }
+
+/* Keep "Ctrl K" shortcut badge in the search button on a single line. */
+#search-button, #search-button kbd, #search-button span {
+  white-space: nowrap;
+}
