@@ -8,6 +8,46 @@
 # video steps through several speeds. Both can be inferred from the title.
 
 videos:
+  - id: 6-x55sdRwjE
+    date: 2026-12-24
+    title: "Today's Jokes (27 WPM)"
+    category: morsenovell
+    lang: en
+    wpm: 27
+    length: 3:14
+    text: |
+      A man went to his doctor and said, doctor, I broke my arm in two places. The doctor looked at him and said, well, stay out of those two places.
+
+      A customer called the waiter and said, waiter, this coffee tastes like mud. The waiter replied, that is no surprise, sir, it was ground this morning.
+
+      A teacher asked a boy, can you name two pronouns? The boy looked surprised and answered, who, me? Very good, said the teacher.
+  - id: f86nGZBbJnw
+    date: 2026-12-24
+    title: "The Lighthouse on Granite Point (30 WPM)"
+    category: morsenovell
+    lang: en
+    wpm: 30
+    length: 3:56
+    text: |
+      For thirty winters, david kept the tall white lighthouse on granite point. Each evening before sunset, he climbed the spiral iron stairs with a small brass can of oil and a clean cotton cloth. He polished the heavy glass lens until it shone like clear ice, then switched on the warm beam that swept far across the dark sea. Fishing boats returning to harbor always flashed their deck lights in greeting as they passed the rocky headland and the frozen cove. On this cold December eve, the wind fell calm and a thin crescent moon rose above the quiet water. David brewed a pot of strong coffee, sat beside his old radio, and listened to the distant ships wish each other safe voyages home through the night.
+  - id: M_49dzEJjGU
+    date: 2026-12-24
+    title: "The Lighthouse on Granite Point"
+    category: morsenovell
+    lang: en
+    wpm: 25
+    length: 4:43
+    text: |
+      For thirty winters, david kept the tall white lighthouse on granite point. Each evening before sunset, he climbed the spiral iron stairs with a small brass can of oil and a clean cotton cloth. He polished the heavy glass lens until it shone like clear ice, then switched on the warm beam that swept far across the dark sea. Fishing boats returning to harbor always flashed their deck lights in greeting as they passed the rocky headland and the frozen cove. On this cold December eve, the wind fell calm and a thin crescent moon rose above the quiet water. David brewed a pot of strong coffee, sat beside his old radio, and listened to the distant ships wish each other safe voyages home through the night.
+  - id: 3BKBC6RD8Ow
+    date: 2026-12-24
+    title: "Snöplogen på julafton (svenska, 20 WPM)"
+    category: morsenovell
+    lang: sv
+    wpm: 20
+    length: 5:22
+    text: |
+      Tidigt på julaftons morgon faller tät snö över vägarna runt byn. Klockan sex startar olof sin gula traktor och kopplar på plogbladet. Han kör först till den branta backen vid skolan och vidare mot gårdarna längs sjön. I fönstren lyser adventsstjärnor och ljusstakar i mörkret. Vid den sista infarten kommer grannfamiljen ut på trappan med varmt kaffe och två nybakade saffransbullar. Olof tackar, vinkar och kör hemåt med rena vägar bakom sig. Klockan nio sitter han vid köksbordet och ser dagsljuset stiga över skogen.
   - id: EC2piZhsDpI
     date: 2026-12-23
     title: "Today's Jokes (27 WPM)"
