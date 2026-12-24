@@ -6,11 +6,11 @@
     "grid": "JP70RM",
     "qth": "Borlänge"
   },
-  "updated": "2026-12-24T14:19:08Z",
+  "updated": "2026-12-24T21:14:24Z",
   "window_days": 7,
   "summary": {
-    "reports": 74,
-    "stations": 44,
+    "reports": 76,
+    "stations": 45,
     "countries": 18,
     "bands": [
       "40m",
@@ -911,6 +911,30 @@
       "mode": "CW",
       "snr": 15,
       "epoch": 1798121591
+    },
+    {
+      "receiver": "LZ4UX",
+      "locator": "KN23TB48",
+      "lat": 43.0625,
+      "lon": 25.625,
+      "dxcc": "Bulgaria",
+      "freq_hz": 7028000,
+      "band": "40m",
+      "mode": "CW",
+      "snr": 5,
+      "epoch": 1798146188
+    },
+    {
+      "receiver": "SZ1A",
+      "locator": "KM08QR",
+      "lat": 38.7292,
+      "lon": 21.375,
+      "dxcc": "Greece",
+      "freq_hz": 7028000,
+      "band": "40m",
+      "mode": "CW",
+      "snr": 15,
+      "epoch": 1798146204
     }
   ]
 }
