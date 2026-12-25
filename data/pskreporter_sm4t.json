@@ -6,10 +6,10 @@
     "grid": "JP70RM",
     "qth": "Borlänge"
   },
-  "updated": "2026-12-24T21:14:24Z",
+  "updated": "2026-12-25T06:15:49Z",
   "window_days": 7,
   "summary": {
-    "reports": 76,
+    "reports": 77,
     "stations": 45,
     "countries": 18,
     "bands": [
@@ -935,6 +935,18 @@
       "mode": "CW",
       "snr": 15,
       "epoch": 1798146204
+    },
+    {
+      "receiver": "OE9GHV",
+      "locator": "JN47WK",
+      "lat": 47.4375,
+      "lon": 9.875,
+      "dxcc": "Austria",
+      "freq_hz": 7035500,
+      "band": "40m",
+      "mode": "CW",
+      "snr": 11,
+      "epoch": 1798177381
     }
   ]
 }
