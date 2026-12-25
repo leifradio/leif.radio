@@ -6,12 +6,12 @@
     "grid": "JP70RM",
     "qth": "Borlänge"
   },
-  "updated": "2026-12-25T08:40:30Z",
+  "updated": "2026-12-25T09:18:17Z",
   "window_days": 7,
   "summary": {
-    "reports": 79,
-    "stations": 46,
-    "countries": 18,
+    "reports": 83,
+    "stations": 48,
+    "countries": 19,
     "bands": [
       "40m",
       "30m",
@@ -21,7 +21,7 @@
       "CW",
       "VarAC"
     ],
-    "farthest_km": 2628
+    "farthest_km": 4165
   },
   "reports": [
     {
@@ -971,6 +971,54 @@
       "mode": "CW",
       "snr": 1,
       "epoch": 1798187687
+    },
+    {
+      "receiver": "IK4VET",
+      "locator": "JN54MM",
+      "lat": 44.5208,
+      "lon": 11.0417,
+      "dxcc": "Italy",
+      "freq_hz": 14052000,
+      "band": "20m",
+      "mode": "CW",
+      "snr": 5,
+      "epoch": 1798190197
+    },
+    {
+      "receiver": "EA8/DF4UE",
+      "locator": "IL38BP",
+      "lat": 28.6458,
+      "lon": -13.875,
+      "dxcc": "Canary Islands",
+      "freq_hz": 14051969,
+      "band": "20m",
+      "mode": "CW",
+      "snr": 3,
+      "epoch": 1798190229
+    },
+    {
+      "receiver": "YO5LD-1",
+      "locator": "KN05NR",
+      "lat": 45.7292,
+      "lon": 21.125,
+      "dxcc": "Romania",
+      "freq_hz": 14051972,
+      "band": "20m",
+      "mode": "CW",
+      "snr": 11,
+      "epoch": 1798190232
+    },
+    {
+      "receiver": "OE6ADD",
+      "locator": "JN77PA",
+      "lat": 47.0208,
+      "lon": 15.2917,
+      "dxcc": "Austria",
+      "freq_hz": 14052000,
+      "band": "20m",
+      "mode": "CW",
+      "snr": 5,
+      "epoch": 1798190255
     }
   ]
 }
