@@ -8,6 +8,46 @@
 # video steps through several speeds. Both can be inferred from the title.
 
 videos:
+  - id: yKKYYbCXoyI
+    date: 2026-12-25
+    title: "Today's Jokes (27 WPM)"
+    category: morsenovell
+    lang: en
+    wpm: 27
+    length: 3:21
+    text: |
+      A passenger on a ship asked the captain, how far are we from land? About two miles, said the captain. In which direction? Asked the passenger. Straight down, said the captain.
+
+      A diner told the waiter, this steak is very small. Yes, sir, said the waiter. And it is tough too. Well then, said the waiter, be glad it is small.
+
+      A judge asked a prisoner, are you guilty or not guilty? How should I know, said the man, I have not heard the evidence yet.
+  - id: ty9R8FfNTGk
+    date: 2026-12-25
+    title: "The Piano Tuner of Pine Valley (30 WPM)"
+    category: morsenovell
+    lang: en
+    wpm: 30
+    length: 4:03
+    text: |
+      Every autumn, Henry drove his blue van up the winding road to Pine Valley with a leather bag of tuning hammers and felt wedges. For thirty years he had kept every piano in the mountain parish in tune, from the small upright in the schoolhouse to the grand piano in the town hall. One December morning, an elderly woman named Ruth called him about an old piano that had stood silent in her parlor for twenty years. Two strings were broken and half the keys stuck in the cold air. Henry worked patiently for four hours, adjusting every pin by ear until each chord rang clear and warm. When he finished, Ruth sat down and played a simple hymn she had learned as a girl, and snow fell softly outside the window.
+  - id: _YPiWkqm7LM
+    date: 2026-12-25
+    title: "The Piano Tuner of Pine Valley"
+    category: morsenovell
+    lang: en
+    wpm: 25
+    length: 4:51
+    text: |
+      Every autumn, Henry drove his blue van up the winding road to Pine Valley with a leather bag of tuning hammers and felt wedges. For thirty years he had kept every piano in the mountain parish in tune, from the small upright in the schoolhouse to the grand piano in the town hall. One December morning, an elderly woman named Ruth called him about an old piano that had stood silent in her parlor for twenty years. Two strings were broken and half the keys stuck in the cold air. Henry worked patiently for four hours, adjusting every pin by ear until each chord rang clear and warm. When he finished, Ruth sat down and played a simple hymn she had learned as a girl, and snow fell softly outside the window.
+  - id: i47KEqbZZ9k
+    date: 2026-12-25
+    title: "Julottan i kapellet (svenska, 20 WPM)"
+    category: morsenovell
+    lang: sv
+    wpm: 20
+    length: 5:11
+    text: |
+      Tidigt på juldagens morgon är himlen klar och full av stjärnor över byn. Vid halv sex går Ingrid och hennes bror Lars längs den plogade vägen mot det lilla träkapellet vid sjön. Snön knarrar under kängorna och frosten biter i kinderna. Framme vid grinden brinner två marschaller i mörkret, och inifrån hörs redan de första tonerna från orgeln. När de öppnar dörren slår värmen emot dem och doften av granris och stearinljus fyller rummet. De sätter sig på sista bänken och sjunger med när hela byn stämmer in.
   - id: 6-x55sdRwjE
     date: 2026-12-24
     title: "Today's Jokes (27 WPM)"
