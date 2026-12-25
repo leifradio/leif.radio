@@ -6,11 +6,11 @@
     "grid": "JP70RM",
     "qth": "Borlänge"
   },
-  "updated": "2026-12-25T07:39:59Z",
+  "updated": "2026-12-25T08:40:30Z",
   "window_days": 7,
   "summary": {
-    "reports": 78,
-    "stations": 45,
+    "reports": 79,
+    "stations": 46,
     "countries": 18,
     "bands": [
       "40m",
@@ -959,6 +959,18 @@
       "mode": "CW",
       "snr": 13,
       "epoch": 1798184303
+    },
+    {
+      "receiver": "YO2KAR",
+      "locator": "KN15KV90",
+      "lat": 45.8958,
+      "lon": 22.875,
+      "dxcc": "Romania",
+      "freq_hz": 7003000,
+      "band": "40m",
+      "mode": "CW",
+      "snr": 1,
+      "epoch": 1798187687
     }
   ]
 }
