@@ -8,6 +8,46 @@
 # video steps through several speeds. Both can be inferred from the title.
 
 videos:
+  - id: NDN73bZcQQc
+    date: 2026-12-26
+    title: "Today's Jokes (27 WPM)"
+    category: morsenovell
+    lang: en
+    wpm: 27
+    length: 3:09
+    text: |
+      A man asked an old fisherman, are there any big fish in this lake? Last summer I caught one so large that even the photograph weighed three pounds.
+
+      A doctor asked a lawyer, what do you do when people ask for free advice at parties? I send them a bill the next morning. The next day the doctor got a bill.
+
+      A traveler stopped at a country inn and asked, does it always rain here? No, sir, said the innkeeper, sometimes it snows.
+  - id: YYvSbyiZC7E
+    date: 2026-12-26
+    title: "The Rooftop Beekeeper (30 WPM)"
+    category: morsenovell
+    lang: en
+    wpm: 30
+    length: 3:58
+    text: |
+      High above the busy streets of Bristol, Martin kept four white wooden hives on the flat roof of an old mill. Every Saturday morning at seven, he climbed six flights of stone stairs with his smoker, a brush, and a small canvas bag. While delivery vans rumbled through the lanes below, the roof stayed quiet except for the steady hum of thousands of bees. Martin lifted each frame with slow, calm hands, checking the golden comb and listening to the mood of the colony. From the parapet he could see church spires, red brick chimneys, and the silver curve of the canal. In late August he spun the clear amber honey and left small glass jars on the desk of every neighbor in the building.
+  - id: 4w3r1_JW2sg
+    date: 2026-12-26
+    title: "The Rooftop Beekeeper"
+    category: morsenovell
+    lang: en
+    wpm: 25
+    length: 4:45
+    text: |
+      High above the busy streets of Bristol, Martin kept four white wooden hives on the flat roof of an old mill. Every Saturday morning at seven, he climbed six flights of stone stairs with his smoker, a brush, and a small canvas bag. While delivery vans rumbled through the lanes below, the roof stayed quiet except for the steady hum of thousands of bees. Martin lifted each frame with slow, calm hands, checking the golden comb and listening to the mood of the colony. From the parapet he could see church spires, red brick chimneys, and the silver curve of the canal. In late August he spun the clear amber honey and left small glass jars on the desk of every neighbor in the building.
+  - id: pCRt9k9JA9Q
+    date: 2026-12-26
+    title: "Bokbussen på skogsvägen (svenska, 20 WPM)"
+    category: morsenovell
+    lang: sv
+    wpm: 20
+    length: 5:45
+    text: |
+      Varje onsdag kör Sven den gröna bokbussen längs de smala skogsvägarna norr om sjön. Inne i bussen doftar det av gammalt papper, varm luft och nybryggt kaffe från en termos vid förarplatsen. När han stannar vid den gamla skolan väntar redan fem grannar i vinterjackor och stickade mössor. De kliver in en efter en, lämnar tillbaka tjocka romaner och letar länge bland hyllorna efter ny läsning. Sven känner allas smak och har ofta sparat en särskild bok bakom disken. Innan han kör vidare mot nästa by pratar de en stund om vädret, väglaget och nyheter från grannbyarna.
   - id: yKKYYbCXoyI
     date: 2026-12-25
     title: "Today's Jokes (27 WPM)"
