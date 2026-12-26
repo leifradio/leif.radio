@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-21T06:55:23Z",
-  "count": 55,
+  "updated": "2026-12-26T06:10:47Z",
+  "count": 56,
   "entities": {
     "15": {
       "name": "Asiatic Russia",
@@ -53,6 +53,19 @@
       "dxcc": 29,
       "cont": "AF",
       "cqz": 33
+    },
+    "40": {
+      "name": "Crete",
+      "first": {
+        "date": "20261226",
+        "band": "40m",
+        "mode": "CW",
+        "call": "SW9AA",
+        "time": "0554"
+      },
+      "dxcc": 40,
+      "cont": "EU",
+      "cqz": 20
     },
     "52": {
       "name": "Estonia",

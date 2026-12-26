@@ -6,10 +6,10 @@
     "grid": "JP70RM",
     "qth": "Borlänge"
   },
-  "updated": "2026-12-25T13:44:46Z",
+  "updated": "2026-12-26T06:10:47Z",
   "window_days": 7,
   "summary": {
-    "reports": 103,
+    "reports": 107,
     "stations": 53,
     "countries": 21,
     "bands": [
@@ -1259,6 +1259,54 @@
       "mode": "CW",
       "snr": 9,
       "epoch": 1798205851
+    },
+    {
+      "receiver": "IQ9RG",
+      "locator": "JM76GV",
+      "lat": 36.8958,
+      "lon": 14.5417,
+      "dxcc": "Italy",
+      "freq_hz": 7023000,
+      "band": "40m",
+      "mode": "CW",
+      "snr": 2,
+      "epoch": 1798264509
+    },
+    {
+      "receiver": "LZ4UX",
+      "locator": "KN23TB48",
+      "lat": 43.0625,
+      "lon": 25.625,
+      "dxcc": "Bulgaria",
+      "freq_hz": 7023000,
+      "band": "40m",
+      "mode": "CW",
+      "snr": 11,
+      "epoch": 1798264509
+    },
+    {
+      "receiver": "EA8/DF4UE",
+      "locator": "IL38BP",
+      "lat": 28.6458,
+      "lon": -13.875,
+      "dxcc": "Canary Islands",
+      "freq_hz": 7022985,
+      "band": "40m",
+      "mode": "CW",
+      "snr": 3,
+      "epoch": 1798264525
+    },
+    {
+      "receiver": "WESSEX",
+      "locator": "IO80QR",
+      "lat": 50.7292,
+      "lon": -2.625,
+      "dxcc": "",
+      "freq_hz": 7022988,
+      "band": "40m",
+      "mode": "CW",
+      "snr": 4,
+      "epoch": 1798264546
     }
   ]
 }
