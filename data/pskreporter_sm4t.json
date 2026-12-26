@@ -6,12 +6,12 @@
     "grid": "JP70RM",
     "qth": "Borlänge"
   },
-  "updated": "2026-12-26T07:47:00Z",
+  "updated": "2026-12-26T08:40:50Z",
   "window_days": 7,
   "summary": {
-    "reports": 108,
-    "stations": 53,
-    "countries": 21,
+    "reports": 113,
+    "stations": 55,
+    "countries": 22,
     "bands": [
       "40m",
       "30m",
@@ -1319,6 +1319,66 @@
       "mode": "CW",
       "snr": 13,
       "epoch": 1798270126
+    },
+    {
+      "receiver": "IK4VET",
+      "locator": "JN54MM",
+      "lat": 44.5208,
+      "lon": 11.0417,
+      "dxcc": "Italy",
+      "freq_hz": 14037000,
+      "band": "20m",
+      "mode": "CW",
+      "snr": 15,
+      "epoch": 1798273839
+    },
+    {
+      "receiver": "OE9GHV",
+      "locator": "JN47WK",
+      "lat": 47.4375,
+      "lon": 9.875,
+      "dxcc": "Austria",
+      "freq_hz": 14037000,
+      "band": "20m",
+      "mode": "CW",
+      "snr": 19,
+      "epoch": 1798273839
+    },
+    {
+      "receiver": "OE6ADD",
+      "locator": "JN77PA",
+      "lat": 47.0208,
+      "lon": 15.2917,
+      "dxcc": "Austria",
+      "freq_hz": 14037000,
+      "band": "20m",
+      "mode": "CW",
+      "snr": 13,
+      "epoch": 1798273841
+    },
+    {
+      "receiver": "HA8TKS",
+      "locator": "JN96UV18",
+      "lat": 46.8958,
+      "lon": 19.7083,
+      "dxcc": "Hungary",
+      "freq_hz": 14036957,
+      "band": "20m",
+      "mode": "CW",
+      "snr": 7,
+      "epoch": 1798273843
+    },
+    {
+      "receiver": "EA1DAV",
+      "locator": "IN53UG",
+      "lat": 43.2708,
+      "lon": -8.2917,
+      "dxcc": "Spain",
+      "freq_hz": 14036975,
+      "band": "20m",
+      "mode": "CW",
+      "snr": 14,
+      "epoch": 1798273869
     }
   ]
 }
