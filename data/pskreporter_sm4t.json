@@ -6,11 +6,11 @@
     "grid": "JP70RM",
     "qth": "Borlänge"
   },
-  "updated": "2026-12-27T06:09:51Z",
+  "updated": "2026-12-27T08:14:45Z",
   "window_days": 7,
   "summary": {
-    "reports": 122,
-    "stations": 56,
+    "reports": 125,
+    "stations": 57,
     "countries": 22,
     "bands": [
       "40m",
@@ -1487,6 +1487,42 @@
       "mode": "CW",
       "snr": 12,
       "epoch": 1798351075
+    },
+    {
+      "receiver": "DL0PF",
+      "locator": "JN68RN16",
+      "lat": 48.5625,
+      "lon": 13.4583,
+      "dxcc": "Fed. Rep. of Germany",
+      "freq_hz": 10108900,
+      "band": "30m",
+      "mode": "CW",
+      "snr": 15,
+      "epoch": 1798358817
+    },
+    {
+      "receiver": "STUEY3D",
+      "locator": "IO92NH",
+      "lat": 52.3125,
+      "lon": -0.875,
+      "dxcc": "Sudan",
+      "freq_hz": 10109005,
+      "band": "30m",
+      "mode": "CW",
+      "snr": 4,
+      "epoch": 1798358880
+    },
+    {
+      "receiver": "S59DGO",
+      "locator": "JN75CN",
+      "lat": 45.5625,
+      "lon": 14.2083,
+      "dxcc": "Slovenia",
+      "freq_hz": 10108900,
+      "band": "30m",
+      "mode": "CW",
+      "snr": 26,
+      "epoch": 1798359164
     }
   ]
 }
