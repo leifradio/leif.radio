@@ -8,6 +8,46 @@
 # video steps through several speeds. Both can be inferred from the title.
 
 videos:
+  - id: tlLc1gq2DSg
+    date: 2026-12-27
+    title: "Today's Jokes (27 WPM)"
+    category: morsenovell
+    lang: en
+    wpm: 27
+    length: 3:21
+    text: |
+      A man on a street corner snapped his fingers again and again. Why do you do that? Asked a stranger. To keep the elephants away. But there are no elephants here. You see, it works.
+
+      A boy asked his father, can you write your name in the dark? I think so. Good, then please turn off the light and sign my school report.
+
+      An old man said, at fourteen I thought my father knew nothing. At twenty one I was amazed at how much he had learned in seven years.
+  - id: WVDYfohsRz8
+    date: 2026-12-27
+    title: "The Kite Maker of the Dunes (30 WPM)"
+    category: morsenovell
+    lang: en
+    wpm: 30
+    length: 3:44
+    text: |
+      On the windy coast of northern denmark, an old woman named Ingrid built kites in a small shed behind the dunes. She cut thin strips of bamboo, stretched bright silk over the frames, and tied long tails of red and yellow ribbon. Every Sunday in spring, children from the village came down the sandy path to watch her test a new design. She would lick a finger, hold it up to the wind, and then let the string run out through her gloved hands. One morning a great blue kite shaped like a whale rose high above the beach, and even the fishermen stopped mending their nets to look up. Ingrid smiled, handed the string to the smallest girl, and walked back to her shed.
+  - id: mWp96mR03QU
+    date: 2026-12-27
+    title: "The Kite Maker of the Dunes"
+    category: morsenovell
+    lang: en
+    wpm: 25
+    length: 4:28
+    text: |
+      On the windy coast of northern denmark, an old woman named Ingrid built kites in a small shed behind the dunes. She cut thin strips of bamboo, stretched bright silk over the frames, and tied long tails of red and yellow ribbon. Every Sunday in spring, children from the village came down the sandy path to watch her test a new design. She would lick a finger, hold it up to the wind, and then let the string run out through her gloved hands. One morning a great blue kite shaped like a whale rose high above the beach, and even the fishermen stopped mending their nets to look up. Ingrid smiled, handed the string to the smallest girl, and walked back to her shed.
+  - id: vLZ4y9jUohk
+    date: 2026-12-27
+    title: "Isfisket på tjärnen (svenska, 20 WPM)"
+    category: morsenovell
+    lang: sv
+    wpm: 20
+    length: 5:37
+    text: |
+      En klar lördag i januari gick britt och hennes bror Olle ut på den frusna tjärnen bakom gården. Isen var tjock och blåsvart, och snön knarrade under kängorna. Olle borrade tre hål med den gamla isborren medan britt dukade fram varm choklad och smörgåsar på en renfäll. De satt tyst på var sin pall och väntade med pimpelspöna i händerna. Efter en timme ryckte det till i britts Lina, och upp kom en blank abborre. Vid lunch hade de sju fiskar i hinken. När solen sjönk bakom granarna packade de ihop och gick hem, där mamma redan hade tänt i vedspisen.
   - id: NDN73bZcQQc
     date: 2026-12-26
     title: "Today's Jokes (27 WPM)"
