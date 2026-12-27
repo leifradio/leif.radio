@@ -6,12 +6,12 @@
     "grid": "JP70RM",
     "qth": "Borlänge"
   },
-  "updated": "2026-12-27T08:14:45Z",
+  "updated": "2026-12-27T08:49:20Z",
   "window_days": 7,
   "summary": {
-    "reports": 125,
+    "reports": 122,
     "stations": 57,
-    "countries": 22,
+    "countries": 21,
     "bands": [
       "40m",
       "30m",
@@ -24,54 +24,6 @@
     "farthest_km": 4165
   },
   "reports": [
-    {
-      "receiver": "HG5ACZ",
-      "locator": "JN87PQ",
-      "lat": 47.6875,
-      "lon": 17.2917,
-      "dxcc": "Hungary",
-      "freq_hz": 14105000,
-      "band": "20m",
-      "mode": "VarAC",
-      "snr": -18,
-      "epoch": 1797755565
-    },
-    {
-      "receiver": "OE8RGL",
-      "locator": "JN66XN",
-      "lat": 46.5625,
-      "lon": 13.9583,
-      "dxcc": "Austria",
-      "freq_hz": 14105000,
-      "band": "20m",
-      "mode": "VarAC",
-      "snr": -15,
-      "epoch": 1797755565
-    },
-    {
-      "receiver": "HB9DBL",
-      "locator": "JN47ID",
-      "lat": 47.1458,
-      "lon": 8.7083,
-      "dxcc": "Switzerland",
-      "freq_hz": 14105000,
-      "band": "20m",
-      "mode": "VarAC",
-      "snr": -17,
-      "epoch": 1797755918
-    },
-    {
-      "receiver": "DL0PP",
-      "locator": "JO49IX",
-      "lat": 49.9792,
-      "lon": 8.7083,
-      "dxcc": "Germany",
-      "freq_hz": 14105000,
-      "band": "20m",
-      "mode": "VarAC",
-      "snr": -13,
-      "epoch": 1797755923
-    },
     {
       "receiver": "DL1MPL",
       "locator": "JO40JA",
@@ -1523,6 +1475,18 @@
       "mode": "CW",
       "snr": 26,
       "epoch": 1798359164
+    },
+    {
+      "receiver": "DL0PF",
+      "locator": "JN68RN16",
+      "lat": 48.5625,
+      "lon": 13.4583,
+      "dxcc": "Fed. Rep. of Germany",
+      "freq_hz": 10109000,
+      "band": "30m",
+      "mode": "CW",
+      "snr": 17,
+      "epoch": 1798360309
     }
   ]
 }
