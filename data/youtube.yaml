@@ -8,6 +8,46 @@
 # video steps through several speeds. Both can be inferred from the title.
 
 videos:
+  - id: OspS96gNM9w
+    date: 2026-12-28
+    title: "Today's Jokes (27 WPM)"
+    category: morsenovell
+    lang: en
+    wpm: 27
+    length: 3:14
+    text: |
+      A traveler complained at the station, your trains are always late. Then why do you print a timetable? The porter answered, sir, how else would you know they are late?
+
+      A man told his doctor, I keep seeing spots before my eyes. Have you seen an oculist? No, said the man, only spots.
+
+      A farmer was asked how his new scarecrow worked. Very well, he said. The crows are so scared that they bring back the corn they took last year.
+  - id: W67-xaUtyZw
+    date: 2026-12-28
+    title: "The Winter Ferry (30 WPM)"
+    category: morsenovell
+    lang: en
+    wpm: 30
+    length: 3:55
+    text: |
+      Every winter morning at six, Henrik started the engine of the little red ferry that crossed the fjord to the island of holm. The water was black and still, and thin ice clinked against the bow like broken glass. His first passengers were always the same, a nurse going to the clinic, two school children with heavy bags, and a farmer with a crate of eggs. Henrik kept a thermos of coffee in the wheelhouse and poured a cup for anyone who looked cold. One foggy day the radar failed halfway across. Henrik slowed down, listened for the bell on the harbor buoy, and steered by sound alone. When the pier appeared out of the grey, the children cheered, and the farmer gave him six eggs.
+  - id: g_ToXGs0cvk
+    date: 2026-12-28
+    title: "The Winter Ferry"
+    category: morsenovell
+    lang: en
+    wpm: 25
+    length: 4:42
+    text: |
+      Every winter morning at six, Henrik started the engine of the little red ferry that crossed the fjord to the island of holm. The water was black and still, and thin ice clinked against the bow like broken glass. His first passengers were always the same, a nurse going to the clinic, two school children with heavy bags, and a farmer with a crate of eggs. Henrik kept a thermos of coffee in the wheelhouse and poured a cup for anyone who looked cold. One foggy day the radar failed halfway across. Henrik slowed down, listened for the bell on the harbor buoy, and steered by sound alone. When the pier appeared out of the grey, the children cheered, and the farmer gave him six eggs.
+  - id: sYwXpIN1cfg
+    date: 2026-12-28
+    title: "Hundspannet över myren (svenska, 20 WPM)"
+    category: morsenovell
+    lang: sv
+    wpm: 20
+    length: 5:47
+    text: |
+      En kall morgon i februari spände Maja för sina sex hundar framför stugan i jokkmokk. Hundarna skällde och drog i linorna, ivriga att komma iväg. Hon kontrollerade selarna en efter en, klappade ledarhunden saga på huvudet och steg upp på medarna. Spannet rusade ut över den snötäckta myren, och kylan nypte i kinderna. Norrskenet hade slocknat, men himlen var fortfarande rosa i öster. Vid en frusen bäck stannade hon och gav hundarna torkat kött och vatten ur en termos. Sedan vände hon hemåt, och när stugan syntes kom hennes pappa ut på trappan med en kopp kaffe i handen.
   - id: tlLc1gq2DSg
     date: 2026-12-27
     title: "Today's Jokes (27 WPM)"
