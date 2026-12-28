@@ -6,12 +6,12 @@
     "grid": "JP70RM",
     "qth": "Borlänge"
   },
-  "updated": "2026-12-28T13:19:42Z",
+  "updated": "2026-12-28T13:41:02Z",
   "window_days": 7,
   "summary": {
-    "reports": 128,
-    "stations": 45,
-    "countries": 21,
+    "reports": 141,
+    "stations": 46,
+    "countries": 22,
     "bands": [
       "40m",
       "30m",
@@ -23,18 +23,6 @@
     "farthest_km": 4165
   },
   "reports": [
-    {
-      "receiver": "DL0PF",
-      "locator": "JN68RN16",
-      "lat": 48.5625,
-      "lon": 13.4583,
-      "dxcc": "Fed. Rep. of Germany",
-      "freq_hz": 14035900,
-      "band": "20m",
-      "mode": "CW",
-      "snr": 14,
-      "epoch": 1797859510
-    },
     {
       "receiver": "SV1DOD",
       "locator": "KM18IT",
@@ -1558,6 +1546,174 @@
       "mode": "CW",
       "snr": 14,
       "epoch": 1798463721
+    },
+    {
+      "receiver": "OE9GHV",
+      "locator": "JN47WK",
+      "lat": 47.4375,
+      "lon": 9.875,
+      "dxcc": "Austria",
+      "freq_hz": 10125100,
+      "band": "30m",
+      "mode": "CW",
+      "snr": 18,
+      "epoch": 1798464696
+    },
+    {
+      "receiver": "STUEY3D",
+      "locator": "IO92NH",
+      "lat": 52.3125,
+      "lon": -0.875,
+      "dxcc": "Sudan",
+      "freq_hz": 10125133,
+      "band": "30m",
+      "mode": "CW",
+      "snr": 2,
+      "epoch": 1798464697
+    },
+    {
+      "receiver": "DG1ELE",
+      "locator": "JO30FK",
+      "lat": 50.4375,
+      "lon": 6.4583,
+      "dxcc": "Fed. Rep. of Germany",
+      "freq_hz": 10125100,
+      "band": "30m",
+      "mode": "CW",
+      "snr": 11,
+      "epoch": 1798464698
+    },
+    {
+      "receiver": "JN68JA",
+      "locator": "JN68JA",
+      "lat": 48.0208,
+      "lon": 12.7917,
+      "dxcc": "Japan",
+      "freq_hz": 10125100,
+      "band": "30m",
+      "mode": "CW",
+      "snr": 19,
+      "epoch": 1798464698
+    },
+    {
+      "receiver": "MM0ZBH",
+      "locator": "IO86IB",
+      "lat": 56.0625,
+      "lon": -3.2917,
+      "dxcc": "Scotland",
+      "freq_hz": 10125126,
+      "band": "30m",
+      "mode": "CW",
+      "snr": 14,
+      "epoch": 1798464709
+    },
+    {
+      "receiver": "PD2RPS",
+      "locator": "JO22VW59",
+      "lat": 52.9375,
+      "lon": 5.7917,
+      "dxcc": "Netherlands",
+      "freq_hz": 10125131,
+      "band": "30m",
+      "mode": "CW",
+      "snr": 15,
+      "epoch": 1798464709
+    },
+    {
+      "receiver": "OE6ADD",
+      "locator": "JN77PA",
+      "lat": 47.0208,
+      "lon": 15.2917,
+      "dxcc": "Austria",
+      "freq_hz": 10125100,
+      "band": "30m",
+      "mode": "CW",
+      "snr": 15,
+      "epoch": 1798464710
+    },
+    {
+      "receiver": "EI4HQ",
+      "locator": "IO51UU43",
+      "lat": 51.8542,
+      "lon": -8.2917,
+      "dxcc": "Ireland",
+      "freq_hz": 10125132,
+      "band": "30m",
+      "mode": "CW",
+      "snr": 6,
+      "epoch": 1798464711
+    },
+    {
+      "receiver": "GM0UDL",
+      "locator": "IO77VO",
+      "lat": 57.6042,
+      "lon": -4.2083,
+      "dxcc": "Scotland",
+      "freq_hz": 10125136,
+      "band": "30m",
+      "mode": "CW",
+      "snr": 7,
+      "epoch": 1798464711
+    },
+    {
+      "receiver": "DL2AKT",
+      "locator": "JO50NV40",
+      "lat": 50.8958,
+      "lon": 11.125,
+      "dxcc": "Fed. Rep. of Germany",
+      "freq_hz": 10125100,
+      "band": "30m",
+      "mode": "CW",
+      "snr": 4,
+      "epoch": 1798464712
+    },
+    {
+      "receiver": "S54L",
+      "locator": "JN75FV",
+      "lat": 45.8958,
+      "lon": 14.4583,
+      "dxcc": "Slovenia",
+      "freq_hz": 10125100,
+      "band": "30m",
+      "mode": "CW",
+      "snr": 7,
+      "epoch": 1798464738
+    },
+    {
+      "receiver": "AK2PGQ",
+      "locator": "",
+      "lat": null,
+      "lon": null,
+      "dxcc": "United States",
+      "freq_hz": 10125117,
+      "band": "30m",
+      "mode": "CW",
+      "snr": 17,
+      "epoch": 1798464743
+    },
+    {
+      "receiver": "WESSEX",
+      "locator": "IO80QR",
+      "lat": 50.7292,
+      "lon": -2.625,
+      "dxcc": "",
+      "freq_hz": 10125134,
+      "band": "30m",
+      "mode": "CW",
+      "snr": 21,
+      "epoch": 1798464763
+    },
+    {
+      "receiver": "YO2KAR",
+      "locator": "KN15KV90",
+      "lat": 45.8958,
+      "lon": 22.875,
+      "dxcc": "Romania",
+      "freq_hz": 10125100,
+      "band": "30m",
+      "mode": "CW",
+      "snr": 4,
+      "epoch": 1798464763
     }
   ]
 }
