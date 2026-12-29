@@ -6,11 +6,11 @@
     "grid": "JP70RM",
     "qth": "Borlänge"
   },
-  "updated": "2026-12-29T10:49:11Z",
+  "updated": "2026-12-29T11:46:22Z",
   "window_days": 7,
   "summary": {
-    "reports": 171,
-    "stations": 62,
+    "reports": 177,
+    "stations": 63,
     "countries": 27,
     "bands": [
       "40m",
@@ -2075,6 +2075,78 @@
       "mode": "VarAC",
       "snr": -8,
       "epoch": 1798541033
+    },
+    {
+      "receiver": "DK6AH",
+      "locator": "JN48EV02",
+      "lat": 48.8958,
+      "lon": 8.375,
+      "dxcc": "Fed. Rep. of Germany",
+      "freq_hz": 14105000,
+      "band": "20m",
+      "mode": "VarAC",
+      "snr": -17,
+      "epoch": 1798542834
+    },
+    {
+      "receiver": "OH1GGJ",
+      "locator": "KP11EC",
+      "lat": 61.1042,
+      "lon": 22.375,
+      "dxcc": "Finland",
+      "freq_hz": 7105000,
+      "band": "40m",
+      "mode": "VarAC",
+      "snr": -17,
+      "epoch": 1798542958
+    },
+    {
+      "receiver": "GM0UDL",
+      "locator": "IO77VO",
+      "lat": 57.6042,
+      "lon": -4.2083,
+      "dxcc": "Scotland",
+      "freq_hz": 7005995,
+      "band": "40m",
+      "mode": "CW",
+      "snr": 7,
+      "epoch": 1798543325
+    },
+    {
+      "receiver": "WESSEX",
+      "locator": "IO80QR",
+      "lat": 50.7292,
+      "lon": -2.625,
+      "dxcc": "",
+      "freq_hz": 7006008,
+      "band": "40m",
+      "mode": "CW",
+      "snr": 12,
+      "epoch": 1798543344
+    },
+    {
+      "receiver": "DG1ELE",
+      "locator": "JO30FK",
+      "lat": 50.4375,
+      "lon": 6.4583,
+      "dxcc": "Fed. Rep. of Germany",
+      "freq_hz": 7006000,
+      "band": "40m",
+      "mode": "CW",
+      "snr": 7,
+      "epoch": 1798543966
+    },
+    {
+      "receiver": "MM0ZBH",
+      "locator": "IO86IB",
+      "lat": 56.0625,
+      "lon": -3.2917,
+      "dxcc": "Scotland",
+      "freq_hz": 7005989,
+      "band": "40m",
+      "mode": "CW",
+      "snr": 4,
+      "epoch": 1798544389
     }
   ]
 }
