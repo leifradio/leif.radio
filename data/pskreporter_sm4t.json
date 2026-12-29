@@ -6,12 +6,12 @@
     "grid": "JP70RM",
     "qth": "Borlänge"
   },
-  "updated": "2026-12-29T09:38:58Z",
+  "updated": "2026-12-29T10:49:11Z",
   "window_days": 7,
   "summary": {
-    "reports": 163,
-    "stations": 55,
-    "countries": 25,
+    "reports": 171,
+    "stations": 62,
+    "countries": 27,
     "bands": [
       "40m",
       "30m",
@@ -1979,6 +1979,102 @@
       "mode": "CW",
       "snr": 16,
       "epoch": 1798536817
+    },
+    {
+      "receiver": "FIX/HB9MHB/CL1",
+      "locator": "JN36SU89",
+      "lat": 46.8542,
+      "lon": 7.5417,
+      "dxcc": "France",
+      "freq_hz": 14105001,
+      "band": "20m",
+      "mode": "VarAC",
+      "snr": -22,
+      "epoch": 1798540843
+    },
+    {
+      "receiver": "MW0RUH",
+      "locator": "IO81IK",
+      "lat": 51.4375,
+      "lon": -3.2917,
+      "dxcc": "Wales",
+      "freq_hz": 14105000,
+      "band": "20m",
+      "mode": "VarAC",
+      "snr": -12,
+      "epoch": 1798540843
+    },
+    {
+      "receiver": "SP9AB",
+      "locator": "JO90VD",
+      "lat": 50.1458,
+      "lon": 19.7917,
+      "dxcc": "Poland",
+      "freq_hz": 14105000,
+      "band": "20m",
+      "mode": "VarAC",
+      "snr": -17,
+      "epoch": 1798540843
+    },
+    {
+      "receiver": "F6JKW",
+      "locator": "JN23RO",
+      "lat": 43.6042,
+      "lon": 5.4583,
+      "dxcc": "France",
+      "freq_hz": 14105000,
+      "band": "20m",
+      "mode": "VarAC",
+      "snr": -9,
+      "epoch": 1798540844
+    },
+    {
+      "receiver": "G4ZJH",
+      "locator": "JO02RF",
+      "lat": 52.2292,
+      "lon": 1.4583,
+      "dxcc": "England",
+      "freq_hz": 14105000,
+      "band": "20m",
+      "mode": "VarAC",
+      "snr": -20,
+      "epoch": 1798540844
+    },
+    {
+      "receiver": "OH1GGJ",
+      "locator": "KP11EC",
+      "lat": 61.1042,
+      "lon": 22.375,
+      "dxcc": "Finland",
+      "freq_hz": 7105000,
+      "band": "40m",
+      "mode": "VarAC",
+      "snr": -9,
+      "epoch": 1798540916
+    },
+    {
+      "receiver": "DL0EL",
+      "locator": "JO43FF68",
+      "lat": 53.2292,
+      "lon": 8.4583,
+      "dxcc": "Fed. Rep. of Germany",
+      "freq_hz": 7105000,
+      "band": "40m",
+      "mode": "VarAC",
+      "snr": -11,
+      "epoch": 1798540917
+    },
+    {
+      "receiver": "SP6TK",
+      "locator": "JO80QU",
+      "lat": 50.8542,
+      "lon": 17.375,
+      "dxcc": "Poland",
+      "freq_hz": 14105000,
+      "band": "20m",
+      "mode": "VarAC",
+      "snr": -8,
+      "epoch": 1798541033
     }
   ]
 }
