@@ -6,10 +6,10 @@
     "grid": "JP70RM",
     "qth": "Borlänge"
   },
-  "updated": "2026-12-29T12:18:56Z",
+  "updated": "2026-12-29T13:49:41Z",
   "window_days": 7,
   "summary": {
-    "reports": 176,
+    "reports": 177,
     "stations": 63,
     "countries": 27,
     "bands": [
@@ -2135,6 +2135,18 @@
       "mode": "CW",
       "snr": 4,
       "epoch": 1798544389
+    },
+    {
+      "receiver": "MM0ZBH",
+      "locator": "IO86IB",
+      "lat": 56.0625,
+      "lon": -3.2917,
+      "dxcc": "Scotland",
+      "freq_hz": 7003088,
+      "band": "40m",
+      "mode": "CW",
+      "snr": 4,
+      "epoch": 1798550665
     }
   ]
 }
