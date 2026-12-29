@@ -178,7 +178,7 @@ PROPER_NOUNS = {
     "mora", "märta", "maya", "new york", "nils", "nora", "norrvik", "oak lane",
     "olaf", "olle", "olof", "orion", "osaka", "oslo", "per", "peter", "petra",
     "river road", "ruth", "sam", "saturn", "sara", "signe", "siljan", "soot", "tom", "tomas",
-    "willow creek", "christmas eve", "midsummer eve", "new year's eve",
+    "willow creek", "vermont", "montpelier", "christmas eve", "midsummer eve", "new year's eve",
 }
 
 # "named x", "heter x" and similar: the next word is a name.

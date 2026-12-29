@@ -8,6 +8,46 @@
 # video steps through several speeds. Both can be inferred from the title.
 
 videos:
+  - id: 9g_AXphYcK8
+    date: 2026-12-29
+    title: "Today's Jokes (27 WPM)"
+    category: morsenovell
+    lang: en
+    wpm: 27
+    length: 3:28
+    text: |
+      A sailor was asked, where did your father die? At sea. And your grandfather? At sea too. Are you not afraid to go to sea? The sailor asked, where did your father die? In bed. And your grandfather? In bed. Then are you not afraid to go to bed?
+
+      A driver in Vermont asked a farmer, does it matter which road I take to Montpelier? Not to me, said the farmer.
+
+      A man told his doctor, I snore so loud that I wake myself up. Then sleep in another room, said the doctor.
+  - id: jTbFOtWi_CI
+    date: 2026-12-29
+    title: "The Ice Road Driver (30 WPM)"
+    category: morsenovell
+    lang: en
+    wpm: 30
+    length: 4:01
+    text: |
+      Every January the lake froze so thick that the town opened an ice road to the island village of Norrvik. Nora drove the supply truck across it twice a week, carrying flour, medicine, mail and spare parts for the old generator. Before each trip she drilled a hole near the shore and measured the ice with a marked stick. Forty centimeters meant go. On the road she kept her speed low and her window open, listening for the deep booming sound of the ice settling in the cold. One evening a snowstorm hid the marker poles. Nora stopped, called the village on her radio, and waited. Soon she saw a line of lanterns coming toward her across the ice. The villagers walked beside the truck all the way to the harbor.
+  - id: F4E3lrBRKIU
+    date: 2026-12-29
+    title: "The Ice Road Driver"
+    category: morsenovell
+    lang: en
+    wpm: 25
+    length: 4:49
+    text: |
+      Every January the lake froze so thick that the town opened an ice road to the island village of Norrvik. Nora drove the supply truck across it twice a week, carrying flour, medicine, mail and spare parts for the old generator. Before each trip she drilled a hole near the shore and measured the ice with a marked stick. Forty centimeters meant go. On the road she kept her speed low and her window open, listening for the deep booming sound of the ice settling in the cold. One evening a snowstorm hid the marker poles. Nora stopped, called the village on her radio, and waited. Soon she saw a line of lanterns coming toward her across the ice. The villagers walked beside the truck all the way to the harbor.
+  - id: cbm2a_tEQeU
+    date: 2026-12-29
+    title: "Mjölkbilen i gryningen (svenska, 20 WPM)"
+    category: morsenovell
+    lang: sv
+    wpm: 20
+    length: 5:40
+    text: |
+      Klockan fem varje morgon svängde Olle ut med mjölkbilen från mejeriet i Leksand. Vägarna var mörka och hala, och strålkastarna lyste upp snön som yrde över dikena. På varje gård stannade han, kopplade slangen till tanken och väntade medan pumpen brummade. Hos änkan Märta fick han en nybakad bulle i en påse på tanklocket. En morgon stod en kalv mitt på vägen och vägrade flytta sig. Olle steg ur, pratade lugnt med den och ledde den tillbaka genom grinden. När han kom tillbaka till mejeriet hade solen precis gått upp över Siljan, och tanken var full.
   - id: OspS96gNM9w
     date: 2026-12-28
     title: "Today's Jokes (27 WPM)"
