@@ -6,7 +6,7 @@
     "grid": "JP70RM",
     "qth": "Borlänge"
   },
-  "updated": "2026-12-30T07:45:11Z",
+  "updated": "2026-12-30T08:43:17Z",
   "window_days": 7,
   "summary": {
     "reports": 167,
@@ -24,18 +24,6 @@
     "farthest_km": 4493
   },
   "reports": [
-    {
-      "receiver": "IZ0FKE",
-      "locator": "JN61FW",
-      "lat": 41.9375,
-      "lon": 12.4583,
-      "dxcc": "Italy",
-      "freq_hz": 7008000,
-      "band": "40m",
-      "mode": "CW",
-      "snr": 13,
-      "epoch": 1798014665
-    },
     {
       "receiver": "DL0PF",
       "locator": "JN68RN16",
@@ -2027,6 +2015,18 @@
       "mode": "CW",
       "snr": 8,
       "epoch": 1798570870
+    },
+    {
+      "receiver": "DL0PF",
+      "locator": "JN68RN16",
+      "lat": 48.5625,
+      "lon": 13.4583,
+      "dxcc": "Fed. Rep. of Germany",
+      "freq_hz": 7009000,
+      "band": "40m",
+      "mode": "CW",
+      "snr": 9,
+      "epoch": 1798618783
     }
   ]
 }
