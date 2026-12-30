@@ -8,6 +8,46 @@
 # video steps through several speeds. Both can be inferred from the title.
 
 videos:
+  - id: rWgJ6SIEPpw
+    date: 2026-12-30
+    title: "Vedbacken i mellandagarna (svenska, 20 WPM)"
+    category: morsenovell
+    lang: sv
+    wpm: 20
+    length: 5:35
+    text: |
+      I mellandagarna gick Bertil alltid ut till vedbacken bakom ladan. Snön låg djup, och luften var så kall att yxan klingade när den träffade kubben. Han klöv björk till kakelugnen och gran till bastun, och staplade veden i prydliga travar under taket. Barnbarnet Elsa kom ut med en termos kaffe och två pepparkakor. Hon fick bära stickor i en korg och räknade högt varje gång hon fyllde den. När skymningen kom satte de sig på sågbocken och lyssnade på tystnaden. Bertil sa att nu var det bara en dag kvar till nyår. Sedan gick de in till värmen.
+  - id: s6rDslbi1NU
+    date: 2026-12-30
+    title: "Today's Jokes (27 WPM)"
+    category: morsenovell
+    lang: en
+    wpm: 27
+    length: 3:18
+    text: |
+      A visitor asked an old man, what is the secret of your long life? I never argue, said the old man. Surely that is not all. You are probably right.
+
+      Abraham lincoln asked a friend, if you call a tail a leg, how many legs does a dog have? Five. No, said lincoln, four. Calling a tail a leg does not make it one.
+
+      A boy said, I saved a dollar today by running behind the bus. His father said, why not run behind a taxi and save ten?
+  - id: KU1p5qEOKnQ
+    date: 2026-12-30
+    title: "The Snow Sculptor (30 WPM)"
+    category: morsenovell
+    lang: en
+    wpm: 30
+    length: 4:29
+    text: |
+      Every winter, Anna built a snow sculpture in the square of her small town. She started the day after Christmas, when the plows had piled the snow high beside the church. With a shovel, a bread knife and a bucket of water, she worked from dawn until her fingers ached. At night she covered her work with a sheet so the wind would not ruin it. This year she carved an old steam train, with a round boiler, a tall chimney and three small cars behind it. Children came to watch and brought her hot cocoa in a thermos. An old man who had once driven trains told her how the wheels should look, and she carved them again. On new years eve the town lit candles inside the windows of the cars. When the fireworks started, the little train glowed in the dark, and for one night it seemed ready to leave the station.
+  - id: MXPzekq2PmU
+    date: 2026-12-30
+    title: "The Snow Sculptor"
+    category: morsenovell
+    lang: en
+    wpm: 25
+    length: 5:23
+    text: |
+      Every winter, Anna built a snow sculpture in the square of her small town. She started the day after Christmas, when the plows had piled the snow high beside the church. With a shovel, a bread knife and a bucket of water, she worked from dawn until her fingers ached. At night she covered her work with a sheet so the wind would not ruin it. This year she carved an old steam train, with a round boiler, a tall chimney and three small cars behind it. Children came to watch and brought her hot cocoa in a thermos. An old man who had once driven trains told her how the wheels should look, and she carved them again. On new years eve the town lit candles inside the windows of the cars. When the fireworks started, the little train glowed in the dark, and for one night it seemed ready to leave the station.
   - id: 9g_AXphYcK8
     date: 2026-12-29
     title: "Today's Jokes (27 WPM)"
