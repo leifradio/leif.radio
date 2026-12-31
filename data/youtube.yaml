@@ -8,6 +8,50 @@
 # video steps through several speeds. Both can be inferred from the title.
 
 videos:
+  - id: -0rQ3MxxgRc
+    date: 2026-12-31
+    title: "Today's Jokes (27 WPM)"
+    category: morsenovell
+    lang: en
+    wpm: 27
+    length: 2:44
+    text: |
+      A man heard that a raven can live for two hundred years. So he bought one to see if it was true.
+
+      A salesman told a farmer, this new stove will save half your firewood. Fine, said the farmer, then I will take two and save it all.
+
+      Why is a river so rich? Because it has two banks.
+
+      What gets wetter the more it dries? A towel.
+
+      What has a neck but no head? A bottle.
+  - id: MPEV53DD_fg
+    date: 2026-12-31
+    title: "The Clockmaker's Last Hour (30 WPM)"
+    category: morsenovell
+    lang: en
+    wpm: 30
+    length: 4:37
+    text: |
+      In the tower above the market hall, old Martin kept the town clock running. He had wound it every Sunday for forty years, oiled the gears in spring and scraped ice from the hands in winter. On new years eve he climbed the narrow stairs with a lantern, a small radio and a flask of tea. At ten oclock he tuned the radio to the time signal and listened to the short beeps. The clock was twelve seconds slow. Carefully he moved the pendulum weight a little higher and waited. By eleven the clock was only two seconds behind. Down in the square people gathered with scarves and sparklers. At a quarter to twelve the clock and the radio agreed perfectly. Martin opened the small window and looked down. When the big bell struck midnight, the crowd cheered, and he raised his cup to a new year that had started exactly on time.
+  - id: iSEtHyyANLs
+    date: 2026-12-31
+    title: "The Clockmaker's Last Hour"
+    category: morsenovell
+    lang: en
+    wpm: 25
+    length: 5:32
+    text: |
+      In the tower above the market hall, old Martin kept the town clock running. He had wound it every Sunday for forty years, oiled the gears in spring and scraped ice from the hands in winter. On new years eve he climbed the narrow stairs with a lantern, a small radio and a flask of tea. At ten oclock he tuned the radio to the time signal and listened to the short beeps. The clock was twelve seconds slow. Carefully he moved the pendulum weight a little higher and waited. By eleven the clock was only two seconds behind. Down in the square people gathered with scarves and sparklers. At a quarter to twelve the clock and the radio agreed perfectly. Martin opened the small window and looked down. When the big bell struck midnight, the crowd cheered, and he raised his cup to a new year that had started exactly on time.
+  - id: 2gdJAYvBtAs
+    date: 2026-12-31
+    title: "Nyårsnatt vid radion (svenska, 20 WPM)"
+    category: morsenovell
+    lang: sv
+    wpm: 20
+    length: 5:45
+    text: |
+      På nyårsafton satt Gunnar i radiorummet på vinden. Utanför fönstret föll snön tyst över gården. Han hade lagt fram en lista med vänner som han brukade höra på bandet, från norrland till tyskland. Strax före midnatt satte han på sig lurarna och lyssnade. Han svarade en gammal vän i umeå och skickade gott nytt år med nyckeln. Sedan hörde han en ung operatör som sände långsamt och lite osäkert. Gunnar sänkte takten och svarade tålmodigt. När raketerna smällde över byn loggade han årets första kontakt. Det var den unga operatören, som tackade och lovade att höras igen.
   - id: rWgJ6SIEPpw
     date: 2026-12-30
     title: "Vedbacken i mellandagarna (svenska, 20 WPM)"
