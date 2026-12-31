@@ -6,10 +6,10 @@
     "grid": "JP70RM",
     "qth": "Borlänge"
   },
-  "updated": "2026-12-31T16:49:00Z",
+  "updated": "2026-12-31T17:14:33Z",
   "window_days": 7,
   "summary": {
-    "reports": 186,
+    "reports": 191,
     "stations": 64,
     "countries": 27,
     "bands": [
@@ -2255,6 +2255,66 @@
       "mode": "CW",
       "snr": 12,
       "epoch": 1798735300
+    },
+    {
+      "receiver": "DL2AKT",
+      "locator": "JO50NV40",
+      "lat": 50.8958,
+      "lon": 11.125,
+      "dxcc": "Fed. Rep. of Germany",
+      "freq_hz": 7004500,
+      "band": "40m",
+      "mode": "CW",
+      "snr": 19,
+      "epoch": 1798735884
+    },
+    {
+      "receiver": "EI4HQ",
+      "locator": "IO51UU43",
+      "lat": 51.8542,
+      "lon": -8.2917,
+      "dxcc": "Ireland",
+      "freq_hz": 7005982,
+      "band": "40m",
+      "mode": "CW",
+      "snr": 16,
+      "epoch": 1798736865
+    },
+    {
+      "receiver": "G4ZFE",
+      "locator": "IO91PK",
+      "lat": 51.4375,
+      "lon": -0.7083,
+      "dxcc": "England",
+      "freq_hz": 7005987,
+      "band": "40m",
+      "mode": "CW",
+      "snr": 8,
+      "epoch": 1798736865
+    },
+    {
+      "receiver": "STUEY3D",
+      "locator": "IO92NH",
+      "lat": 52.3125,
+      "lon": -0.875,
+      "dxcc": "Sudan",
+      "freq_hz": 7005980,
+      "band": "40m",
+      "mode": "CW",
+      "snr": 2,
+      "epoch": 1798736865
+    },
+    {
+      "receiver": "WESSEX",
+      "locator": "IO80QR",
+      "lat": 50.7292,
+      "lon": -2.625,
+      "dxcc": "",
+      "freq_hz": 7005984,
+      "band": "40m",
+      "mode": "CW",
+      "snr": 23,
+      "epoch": 1798736865
     }
   ]
 }
