@@ -6,11 +6,11 @@
     "grid": "JP70RM",
     "qth": "Borlänge"
   },
-  "updated": "2026-12-31T08:16:22Z",
+  "updated": "2026-12-31T13:11:24Z",
   "window_days": 7,
   "summary": {
-    "reports": 157,
-    "stations": 60,
+    "reports": 160,
+    "stations": 61,
     "countries": 27,
     "bands": [
       "40m",
@@ -21,7 +21,7 @@
       "CW",
       "VarAC"
     ],
-    "farthest_km": 4493
+    "farthest_km": 7007
   },
   "reports": [
     {
@@ -1907,6 +1907,42 @@
       "mode": "CW",
       "snr": 15,
       "epoch": 1798704868
+    },
+    {
+      "receiver": "DL0PF",
+      "locator": "JN68RN16",
+      "lat": 48.5625,
+      "lon": 13.4583,
+      "dxcc": "Fed. Rep. of Germany",
+      "freq_hz": 14003000,
+      "band": "20m",
+      "mode": "CW",
+      "snr": 14,
+      "epoch": 1798722302
+    },
+    {
+      "receiver": "W2JKT",
+      "locator": "EM95FG",
+      "lat": 35.2708,
+      "lon": -81.5417,
+      "dxcc": "United States",
+      "freq_hz": 14002997,
+      "band": "20m",
+      "mode": "CW",
+      "snr": 28,
+      "epoch": 1798722397
+    },
+    {
+      "receiver": "IZ0FKE",
+      "locator": "JN61FW",
+      "lat": 41.9375,
+      "lon": 12.4583,
+      "dxcc": "Italy",
+      "freq_hz": 14003000,
+      "band": "20m",
+      "mode": "CW",
+      "snr": 13,
+      "epoch": 1798722412
     }
   ]
 }
