@@ -751,11 +751,11 @@ events:
     url: 'https://cwops.org/cwops-tests/'
     note_sv: 'CW, 1 h'
     note_en: 'CW, 1 h'
-  - id: nac-28-cw-20270401-2000
+  - id: nac-28-cw-20270401-1900
     title_sv: 'NAC 28 MHz CW'
     title_en: 'NAC 28 MHz CW'
-    start: '2027-04-01T20:00:00+02:00'
-    end: '2027-04-01T21:00:00+02:00'
+    start: '2027-04-01T19:00:00+02:00'
+    end: '2027-04-01T20:00:00+02:00'
     url: 'https://contest.ssa.se/?document=RULES-NAC-28'
     note_sv: 'CW, 1 h, lokal tid CET'
     note_en: 'CW, 1 h, local CET time'
@@ -991,11 +991,11 @@ events:
     url: 'https://cwops.org/cwops-tests/'
     note_sv: 'CW, 1 h'
     note_en: 'CW, 1 h'
-  - id: nac-28-cw-20270506-2000
+  - id: nac-28-cw-20270506-1900
     title_sv: 'NAC 28 MHz CW'
     title_en: 'NAC 28 MHz CW'
-    start: '2027-05-06T20:00:00+02:00'
-    end: '2027-05-06T21:00:00+02:00'
+    start: '2027-05-06T19:00:00+02:00'
+    end: '2027-05-06T20:00:00+02:00'
     url: 'https://contest.ssa.se/?document=RULES-NAC-28'
     note_sv: 'CW, 1 h, lokal tid CET'
     note_en: 'CW, 1 h, local CET time'
