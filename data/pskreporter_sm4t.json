@@ -6,10 +6,10 @@
     "grid": "JP70RM",
     "qth": "Borlänge"
   },
-  "updated": "2027-01-01T09:40:21Z",
+  "updated": "2027-01-01T12:13:44Z",
   "window_days": 7,
   "summary": {
-    "reports": 169,
+    "reports": 171,
     "stations": 61,
     "countries": 25,
     "bands": [
@@ -2051,6 +2051,30 @@
       "mode": "CW",
       "snr": 13,
       "epoch": 1798791381
+    },
+    {
+      "receiver": "OE6ADD",
+      "locator": "JN77PA",
+      "lat": 47.0208,
+      "lon": 15.2917,
+      "dxcc": "Austria",
+      "freq_hz": 14007100,
+      "band": "20m",
+      "mode": "CW",
+      "snr": 12,
+      "epoch": 1798805402
+    },
+    {
+      "receiver": "JN68JA",
+      "locator": "JN68JA",
+      "lat": 48.0208,
+      "lon": 12.7917,
+      "dxcc": "Japan",
+      "freq_hz": 14009900,
+      "band": "20m",
+      "mode": "CW",
+      "snr": 11,
+      "epoch": 1798805516
     }
   ]
 }
