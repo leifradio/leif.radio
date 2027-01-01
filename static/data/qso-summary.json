@@ -1,11 +1,11 @@
 {
-  "generated": "2027-01-01T12:13:44Z",
+  "generated": "2027-01-01T12:44:48Z",
   "callsign": "SM4T",
   "bookName": "SM4T Logbook",
-  "totalInLog": 273,
-  "plotted": 247,
-  "skippedNoLocation": 26,
-  "withGrid": 247,
+  "totalInLog": 277,
+  "plotted": 250,
+  "skippedNoLocation": 27,
+  "withGrid": 250,
   "confirmed": 102,
   "dxcc": 56,
   "home": {
@@ -15,14 +15,14 @@
     "label": "SM4T"
   },
   "bands": {
-    "40m": 147,
-    "20m": 74,
+    "40m": 148,
+    "20m": 77,
     "30m": 40,
     "17m": 6,
     "15m": 6
   },
   "modes": {
-    "CW": 272,
+    "CW": 276,
     "VARA HF": 1
   }
 }
