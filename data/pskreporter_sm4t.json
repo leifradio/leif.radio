@@ -6,10 +6,10 @@
     "grid": "JP70RM",
     "qth": "Borlänge"
   },
-  "updated": "2027-01-01T07:40:10Z",
+  "updated": "2027-01-01T08:09:20Z",
   "window_days": 7,
   "summary": {
-    "reports": 187,
+    "reports": 192,
     "stations": 63,
     "countries": 26,
     "bands": [
@@ -2267,6 +2267,66 @@
       "mode": "CW",
       "snr": 23,
       "epoch": 1798736865
+    },
+    {
+      "receiver": "OE6ADD",
+      "locator": "JN77PA",
+      "lat": 47.0208,
+      "lon": 15.2917,
+      "dxcc": "Austria",
+      "freq_hz": 14020000,
+      "band": "20m",
+      "mode": "CW",
+      "snr": 28,
+      "epoch": 1798790372
+    },
+    {
+      "receiver": "IK4VET",
+      "locator": "JN54MM",
+      "lat": 44.5208,
+      "lon": 11.0417,
+      "dxcc": "Italy",
+      "freq_hz": 14020000,
+      "band": "20m",
+      "mode": "CW",
+      "snr": 17,
+      "epoch": 1798790373
+    },
+    {
+      "receiver": "DL0PF",
+      "locator": "JN68RN16",
+      "lat": 48.5625,
+      "lon": 13.4583,
+      "dxcc": "Fed. Rep. of Germany",
+      "freq_hz": 10108900,
+      "band": "30m",
+      "mode": "CW",
+      "snr": 16,
+      "epoch": 1798790439
+    },
+    {
+      "receiver": "JN68JA",
+      "locator": "JN68JA",
+      "lat": 48.0208,
+      "lon": 12.7917,
+      "dxcc": "Japan",
+      "freq_hz": 14020000,
+      "band": "20m",
+      "mode": "CW",
+      "snr": 30,
+      "epoch": 1798790528
+    },
+    {
+      "receiver": "IZ0FKE",
+      "locator": "JN61FW",
+      "lat": 41.9375,
+      "lon": 12.4583,
+      "dxcc": "Italy",
+      "freq_hz": 10109000,
+      "band": "30m",
+      "mode": "CW",
+      "snr": 10,
+      "epoch": 1798790539
     }
   ]
 }
