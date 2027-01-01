@@ -8,6 +8,48 @@
 # video steps through several speeds. Both can be inferred from the title.
 
 videos:
+  - id: o3ZfyyAB8kI
+    date: 2027-01-01
+    title: "Today's Jokes (27 WPM)"
+    category: morsenovell
+    lang: en
+    wpm: 27
+    length: 2:54
+    text: |
+      A teacher asked a boy, what is the plural of mouse? Mice, said the boy. Good. And what is the plural of baby? Twins, said the boy.
+
+      A talkative barber asked a king, how shall I cut your hair, sir? In silence, said the king.
+
+      What is black and white and read all over? A newspaper.
+
+      Which is heavier, a pound of feathers or a pound of lead? Neither, they both weigh a pound.
+  - id: EGm79zjNRD0
+    date: 2027-01-01
+    title: "The First Swim of the Year (30 WPM)"
+    category: morsenovell
+    lang: en
+    wpm: 30
+    length: 4:00
+    text: |
+      On new years day the small harbor was quiet and grey. Anna walked down to the pier with a towel, a wool hat and a thermos of hot chocolate. Her neighbors had promised to join her, but only her dog followed her through the snow. The water was dark and still, with thin ice along the rocks. She counted to three, then to five, then to ten. At last she climbed down the ladder and gasped as the cold water reached her shoulders. When she looked up, she saw faces at the end of the pier. Four neighbors stood there in bathrobes, laughing and shivering. One by one they jumped in, shouting at the cold. Afterwards they shared the hot chocolate on the pier, and Anna decided that the year had started well.
+  - id: frkd1biVEvg
+    date: 2027-01-01
+    title: "The First Swim of the Year"
+    category: morsenovell
+    lang: en
+    wpm: 25
+    length: 4:48
+    text: |
+      On new years day the small harbor was quiet and grey. Anna walked down to the pier with a towel, a wool hat and a thermos of hot chocolate. Her neighbors had promised to join her, but only her dog followed her through the snow. The water was dark and still, with thin ice along the rocks. She counted to three, then to five, then to ten. At last she climbed down the ladder and gasped as the cold water reached her shoulders. When she looked up, she saw faces at the end of the pier. Four neighbors stood there in bathrobes, laughing and shivering. One by one they jumped in, shouting at the cold. Afterwards they shared the hot chocolate on the pier, and Anna decided that the year had started well.
+  - id: iB8I3_RZ1Kw
+    date: 2027-01-01
+    title: "Kartan i byrålådan (svenska, 20 WPM)"
+    category: morsenovell
+    lang: sv
+    wpm: 20
+    length: 5:49
+    text: |
+      När Elsa städade mormors byrå på nyårsdagen hittade hon en gammal karta. Den var ritad för hand med blyerts och visade byn, sjön och en stig upp på berget. Vid toppen stod ett litet kryss och orden vår plats. Elsa tog på sig kängor och gick ut i snön. Stigen var svår att se, men gamla rösen visade vägen. Efter en timme nådde hon en stor slät häll under en krokig tall. Där stod två namn inristade i stenen, mormors och morfars, med årtalet 1958. Elsa borstade bort snön och satt länge och tittade ut över sjön. Sedan gick hon hem och visade mormor bilden på mobilen.
   - id: -0rQ3MxxgRc
     date: 2026-12-31
     title: "Today's Jokes (27 WPM)"
