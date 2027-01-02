@@ -6,10 +6,10 @@
     "grid": "JP70RM",
     "qth": "Borlänge"
   },
-  "updated": "2027-01-02T08:48:49Z",
+  "updated": "2027-01-02T11:47:10Z",
   "window_days": 7,
   "summary": {
-    "reports": 193,
+    "reports": 192,
     "stations": 63,
     "countries": 25,
     "bands": [
@@ -24,18 +24,6 @@
     "farthest_km": 7793
   },
   "reports": [
-    {
-      "receiver": "DL0PF",
-      "locator": "JN68RN16",
-      "lat": 48.5625,
-      "lon": 13.4583,
-      "dxcc": "Fed. Rep. of Germany",
-      "freq_hz": 10109000,
-      "band": "30m",
-      "mode": "CW",
-      "snr": 13,
-      "epoch": 1798285097
-    },
     {
       "receiver": "DL0PF",
       "locator": "JN68RN16",
