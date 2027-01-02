@@ -6,11 +6,11 @@
     "grid": "JP70RM",
     "qth": "Borlänge"
   },
-  "updated": "2027-01-02T07:16:24Z",
+  "updated": "2027-01-02T07:48:08Z",
   "window_days": 7,
   "summary": {
-    "reports": 196,
-    "stations": 62,
+    "reports": 197,
+    "stations": 63,
     "countries": 26,
     "bands": [
       "40m",
@@ -24,18 +24,6 @@
     "farthest_km": 7007
   },
   "reports": [
-    {
-      "receiver": "IZ0FKE",
-      "locator": "JN61FW",
-      "lat": 41.9375,
-      "lon": 12.4583,
-      "dxcc": "Italy",
-      "freq_hz": 7009000,
-      "band": "40m",
-      "mode": "CW",
-      "snr": 13,
-      "epoch": 1798270126
-    },
     {
       "receiver": "IK4VET",
       "locator": "JN54MM",
@@ -2353,6 +2341,18 @@
       "epoch": 1798873878
     },
     {
+      "receiver": "KRSEPRZ",
+      "locator": "KO00XB",
+      "lat": 50.0625,
+      "lon": 21.9583,
+      "dxcc": "",
+      "freq_hz": 14032000,
+      "band": "20m",
+      "mode": "CW",
+      "snr": 14,
+      "epoch": 1798873936
+    },
+    {
       "receiver": "S59DGO",
       "locator": "JN75CN",
       "lat": 45.5625,
@@ -2375,6 +2375,18 @@
       "mode": "CW",
       "snr": 27,
       "epoch": 1798873937
+    },
+    {
+      "receiver": "DL0PF",
+      "locator": "JN68RN16",
+      "lat": 48.5625,
+      "lon": 13.4583,
+      "dxcc": "Fed. Rep. of Germany",
+      "freq_hz": 7005900,
+      "band": "40m",
+      "mode": "CW",
+      "snr": 16,
+      "epoch": 1798875763
     }
   ]
 }
