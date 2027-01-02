@@ -8,6 +8,48 @@
 # video steps through several speeds. Both can be inferred from the title.
 
 videos:
+  - id: BFlhgOAUEmQ
+    date: 2027-01-02
+    title: "Today's Jokes (27 WPM)"
+    category: morsenovell
+    lang: en
+    wpm: 27
+    length: 3:21
+    text: |
+      What is the difference between a cat and a comma? A cat has claws at the end of its paws, and a comma is a pause at the end of a clause.
+
+      When is a door not a door? When it is ajar.
+
+      A patient asked his doctor, what should I do if my temperature goes up a point? Sell, said the doctor.
+
+      A man bought a parrot that was said to repeat every word it heard. After a week it had not said a single word. The seller had not lied, though. The parrot was deaf.
+  - id: cfwgr9BKEmA
+    date: 2027-01-02
+    title: "The Sled Race on Mill Hill (30 WPM)"
+    category: morsenovell
+    lang: en
+    wpm: 30
+    length: 4:01
+    text: |
+      On the second day of January, the children of mill hill held their yearly sled race. Tom had built his sled from old barn boards and a pair of bent steel runners. His sister lucy painted a red star on the front and called it the comet. All week the snow had packed the track hard and fast. At noon, twelve sleds lined up at the top of the hill while parents stamped their feet in the cold. The miller rang an old cow bell, and they were off. The comet was slow at first, but the heavy runners found speed on the icy curve. Tom leaned low and passed three sleds before the bridge. He did not win, but he came second, and lucy cheered as if he had. That evening they waxed the runners and started planning for next year.
+  - id: dAaOCrIbkzw
+    date: 2027-01-02
+    title: "The Sled Race on Mill Hill"
+    category: morsenovell
+    lang: en
+    wpm: 25
+    length: 4:49
+    text: |
+      On the second day of January, the children of mill hill held their yearly sled race. Tom had built his sled from old barn boards and a pair of bent steel runners. His sister lucy painted a red star on the front and called it the comet. All week the snow had packed the track hard and fast. At noon, twelve sleds lined up at the top of the hill while parents stamped their feet in the cold. The miller rang an old cow bell, and they were off. The comet was slow at first, but the heavy runners found speed on the icy curve. Tom leaned low and passed three sleds before the bridge. He did not win, but he came second, and lucy cheered as if he had. That evening they waxed the runners and started planning for next year.
+  - id: NRfZo2n3c8E
+    date: 2027-01-02
+    title: "Fågelbordet i januari (svenska, 20 WPM)"
+    category: morsenovell
+    lang: sv
+    wpm: 20
+    length: 5:36
+    text: |
+      Varje morgon i januari fyller Gunnar fågelbordet utanför köksfönstret. Han strör solrosfrön och hänger upp en talgboll. Först kommer talgoxarna, snabba och pratsamma. Efter en stund dyker en nötväcka upp och jagar bort dem alla. Domherrarna sitter röda och lugna i syrenbusken, som julkulor som någon glömt. En morgon landar en hackspett på talgbollen, och Gunnar vågar knappt andas. Han skriver upp alla arter i en liten bok vid fönstret. När våren kommer har han räknat tjugotvå olika fåglar, och barnbarnen vill höra om varenda en.
   - id: o3ZfyyAB8kI
     date: 2027-01-01
     title: "Today's Jokes (27 WPM)"
